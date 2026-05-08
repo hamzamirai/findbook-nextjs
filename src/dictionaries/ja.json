@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "title": "FindMyBook — どんな本も数秒で識別",
+    "description": "表紙を撮る、バーコードをスキャン、タイトルを声で。iPhone、iPad、Mac、Apple Vision Pro、Apple TV、Apple Watch で動く AI 書籍識別アプリ。",
+    "ogAlt": "FindMyBook アプリのプレビュー"
+  },
+  "navbar": {
+    "howItWorks": "使い方",
+    "features": "機能",
+    "platforms": "対応端末",
+    "pricing": "料金",
+    "privacy": "プライバシー",
+    "download": "ダウンロード"
+  },
+  "hero": {
+    "badge": "App Store · v0.1",
+    "titleLead": "どんな本でも",
+    "titleHighlight": "数秒で識別。",
+    "subtitle": "表紙を撮る、バーコードをスキャンする、タイトルを声で。FindMyBook は背表紙も表紙もささやきも、完璧にカタログ化された一冊に変えます。",
+    "ctaPrimary": "App Store でダウンロード",
+    "ctaSecondary": "使い方を見る",
+    "scanLabel": "スキャン中…",
+    "wordTitle": "タイトル",
+    "wordAuthor": "著者",
+    "wordISBN": "ISBN",
+    "wordPublisher": "出版社"
+  },
+  "trust": {
+    "platformsLine": "すべての Apple デバイスのために。",
+    "items": ["iPhone", "iPad", "Mac", "Vision Pro", "Apple TV", "Apple Watch"]
+  },
+  "howItWorks": {
+    "kicker": "三ステップ、ストレスゼロ。",
+    "title": "一目でライブラリへ。",
+    "subtitle": "面倒な作業は FindMyBook が担当。あなたは読むことに戻れます。",
+    "steps": [
+      {
+        "number": "01",
+        "title": "撮るか、話す",
+        "desc": "カメラを表紙に向ける、バーコードをスキャンする、タイトルを声に出す — それだけ。"
+      },
+      {
+        "number": "02",
+        "title": "AI が本を識別",
+        "desc": "デバイス上の Vision OCR が文字を抽出し、Google Books と OpenLibrary を AI が照合してすべての情報を補完します。"
+      },
+      {
+        "number": "03",
+        "title": "どこでも同期",
+        "desc": "ライブラリは iCloud に。iPhone、Mac、Vision Pro、Apple Watch — どこからでも続きが。"
+      }
+    ]
+  },
+  "inputMethods": {
+    "kicker": "4 つの入口",
+    "title": "どう見つけても、こちらから取り戻せます。",
+    "subtitle": "カメラ、バーコード、ISBN、声 — その瞬間に自然なものを選べます。",
+    "items": [
+      {
+        "title": "カメラスキャン",
+        "desc": "デバイス上の Vision OCR がタイトル・著者・版を表紙から直接読み取ります。クラウドへのアップロードは不要。",
+        "tag": "OCR · オンデバイス"
+      },
+      {
+        "title": "バーコード",
+        "desc": "裏表紙にかざすだけ。リアルタイム検出がフレームに入った瞬間に版を識別します。",
+        "tag": "EAN-13 · ISBN"
+      },
+      {
+        "title": "ISBN 検索",
+        "desc": "番号を入力すると本が出てきます。Google Books と OpenLibrary によるグローバル網羅。",
+        "tag": "カタログ"
+      },
+      {
+        "title": "音声検索",
+        "desc": "手が塞がっている?覚えていることだけ言ってください。AI が部分的なタイトルでも補完します。",
+        "tag": "音声 · AI"
+      }
+    ]
+  },
+  "smartFeatures": {
+    "kicker": "もとから賢い",
+    "title": "ただのスキャナではありません。",
+    "subtitle": "FindMyBook はあなたが読むものを学習し、次の一冊を提案します。",
+    "items": [
+      {
+        "title": "パーソナライズされたおすすめ",
+        "desc": "ライブラリ・気分・最近の評価から次に読むべき本を厳選。"
+      },
+      {
+        "title": "月間トップリスト",
+        "desc": "Firestore に支えられた、毎月更新の人気ランキング。"
+      },
+      {
+        "title": "クイズミニゲーム",
+        "desc": "あなたの本棚への理解を試すミニクイズ。AI が問題を生成、難易度は 3 段階。"
+      },
+      {
+        "title": "iCloud ライブラリ",
+        "desc": "CloudKit がスキャン、お気に入り、履歴をすべての端末で完璧に同期します。"
+      },
+      {
+        "title": "読書履歴",
+        "desc": "スキャン、クイズ、おすすめ — すべてが美しいタイムラインに保存されます。"
+      },
+      {
+        "title": "オフラインファースト",
+        "desc": "OCR は端末上で動作。飛行機・地下鉄・電波圏外でもカタログ化できます。"
+      }
+    ]
+  },
+  "platforms": {
+    "kicker": "一つのライブラリを、すべての画面に。",
+    "title": "6 つの Apple プラットフォームでネイティブ。",
+    "subtitle": "SwiftUI + SwiftData で構築。各デバイスのジェスチャ、視線、没入感に最適化。",
+    "items": [
+      { "name": "iPhone", "desc": "外出先で表紙をスキャンする最速の手段。" },
+      { "name": "iPad", "desc": "本棚サイズのキャンバスでコレクションを巡る。" },
+      { "name": "Mac", "desc": "キーボードとメニューバーに最適化されたフルウィンドウ・ライブラリ。" },
+      { "name": "Vision Pro", "desc": "あなたの書庫を空間で歩く。" },
+      { "name": "Apple TV", "desc": "リビングで楽しむ読書ライフ。" },
+      { "name": "Apple Watch", "desc": "手首で次の一冊を一目で。" }
+    ]
+  },
+  "pricing": {
+    "kicker": "料金",
+    "title": "スキャンは無料。必要なときにアンロック。",
+    "subtitle": "毎月たっぷりのクレジットからスタート。アップグレードはいつでも — クレジットはサーバ側で正確に管理され、こっそり消えることはありません。",
+    "footnote": "最終価格はアプリ内をご確認ください。サブスクリプションは期間終了の 24 時間以上前に解約しない限り自動更新されます。",
+    "tiers": [
+      {
+        "name": "無料",
+        "tag": "まずは",
+        "price": "¥0",
+        "period": "永続",
+        "features": [
+          "毎日のカメラ + バーコードスキャン",
+          "ISBN 検索",
+          "個人ライブラリ + 履歴",
+          "iCloud 同期"
+        ],
+        "cta": "ダウンロード"
+      },
+      {
+        "name": "クレジットパック",
+        "tag": "使った分だけ",
+        "price": "¥250〜",
+        "period": "買い切り",
+        "features": [
+          "いつでもチャージ可能",
+          "AI のおすすめ",
+          "音声検索",
+          "クイズミニゲーム"
+        ],
+        "cta": "クレジット購入",
+        "highlight": true
+      },
+      {
+        "name": "Pro",
+        "tag": "フルアクセス",
+        "price": "¥600",
+        "period": "/月",
+        "features": [
+          "無制限のおすすめ",
+          "1 日のスキャン上限がアップ",
+          "AI プロバイダの優先ルーティング",
+          "今後のすべての Pro 機能"
+        ],
+        "cta": "Pro を開始"
+      }
+    ]
+  },
+  "privacy": {
+    "kicker": "プライバシーが標準",
+    "title": "あなたの読書ライフはあなたのもの。",
+    "subtitle": "FindMyBook は Apple のプライバシー基盤の上で作られ、App Store のプライバシー・マニフェストに沿って監査されています。",
+    "points": [
+      {
+        "title": "オンデバイス OCR",
+        "desc": "表紙の文字認識は Apple の Vision フレームワークを使ってローカルで実行。写真がアップロードされることはありません。"
+      },
+      {
+        "title": "Apple プライバシー・マニフェスト",
+        "desc": "すべてのドメイン、データ種別、用途を全プラットフォームの PrivacyInfo.xcprivacy で宣言。"
+      },
+      {
+        "title": "GDPR 対応のデータ書き出し",
+        "desc": "保有しているあなたのすべてのデータを、いつでもアプリから書き出し・削除できます。"
+      }
+    ]
+  },
+  "testimonials": {
+    "kicker": "読者に愛されて",
+    "title": "声を集めました。",
+    "items": [
+      {
+        "quote": "日曜日に 200 冊スキャンしました。それまでコレクションは謎だったんです。",
+        "author": "Léa",
+        "role": "書店員、パリ"
+      },
+      {
+        "quote": "夜中の 2 時、子どもを抱きながらの音声検索 — 最高です。",
+        "author": "Daniel",
+        "role": "2 児の親"
+      },
+      {
+        "quote": "Vision Pro のビューは本当に美しい。自分の本棚の博物館みたい。",
+        "author": "Akira",
+        "role": "デザイナー、東京"
+      }
+    ]
+  },
+  "cta": {
+    "title": "あなたの書庫を、ようやく整える。",
+    "subtitle": "無料ダウンロード。カメラを向けた瞬間から動きます。",
+    "primary": "App Store でダウンロード",
+    "secondary": "機能を見る"
+  },
+  "footer": {
+    "tagline": "すべての Apple デバイスのための AI 書籍カタロガー。",
+    "product": "プロダクト",
+    "company": "会社",
+    "legal": "法務",
+    "language": "言語",
+    "links": {
+      "features": "機能",
+      "howItWorks": "使い方",
+      "pricing": "料金",
+      "platforms": "対応端末",
+      "privacy": "プライバシーポリシー",
+      "terms": "利用規約",
+      "support": "サポート",
+      "press": "プレスキット"
+    },
+    "copyright": "© {year} FindMyBook. ソーサリートとどこかの列車で生まれました。"
+  },
+  "common": {
+    "appName": "FindMyBook",
+    "downloadOnAppStore": "App Store でダウンロード",
+    "appStoreSubtitle": "App Store で配信中"
+  }
+}

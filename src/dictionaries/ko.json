@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "title": "FindMyBook — 어떤 책이든 몇 초 만에 식별",
+    "description": "표지를 찍거나 바코드를 스캔하고, 제목을 말하세요. iPhone, iPad, Mac, Apple Vision Pro, Apple TV, Apple Watch에서 동작하는 AI 도서 식별 앱.",
+    "ogAlt": "FindMyBook 앱 미리보기"
+  },
+  "navbar": {
+    "howItWorks": "사용 방법",
+    "features": "기능",
+    "platforms": "지원 기기",
+    "pricing": "가격",
+    "privacy": "개인정보",
+    "download": "다운로드"
+  },
+  "hero": {
+    "badge": "App Store · v0.1",
+    "titleLead": "어떤 책이든",
+    "titleHighlight": "몇 초 만에 식별.",
+    "subtitle": "표지를 찍고, 바코드를 스캔하거나 제목을 말하세요. FindMyBook은 모든 책등, 모든 표지, 모든 속삭임을 완벽하게 정리된 한 권으로 바꿔드립니다.",
+    "ctaPrimary": "App Store에서 받기",
+    "ctaSecondary": "사용 방법 보기",
+    "scanLabel": "스캔 중…",
+    "wordTitle": "제목",
+    "wordAuthor": "저자",
+    "wordISBN": "ISBN",
+    "wordPublisher": "출판사"
+  },
+  "trust": {
+    "platformsLine": "모든 Apple 기기를 위해.",
+    "items": ["iPhone", "iPad", "Mac", "Vision Pro", "Apple TV", "Apple Watch"]
+  },
+  "howItWorks": {
+    "kicker": "3단계, 막힘 없이.",
+    "title": "한눈에 서재로.",
+    "subtitle": "지루한 일은 FindMyBook이 처리합니다 — 당신은 다시 읽기만 하면 됩니다.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "찍거나 말하기",
+        "desc": "카메라를 표지에 대거나 바코드를 스캔하거나, 그저 제목을 말하면 됩니다."
+      },
+      {
+        "number": "02",
+        "title": "AI가 책을 식별",
+        "desc": "기기 내 Vision OCR이 글자를 추출하고, AI가 Google Books와 OpenLibrary를 교차 확인해 모든 정보를 채웁니다."
+      },
+      {
+        "number": "03",
+        "title": "어디서나 동기화",
+        "desc": "서재는 iCloud에 살아 있습니다. iPhone, Mac, Vision Pro, Apple Watch까지 이어서 사용하세요."
+      }
+    ]
+  },
+  "inputMethods": {
+    "kicker": "네 가지 입구",
+    "title": "어떻게 찾든, 다시 찾아드립니다.",
+    "subtitle": "카메라, 바코드, ISBN, 음성 — 순간에 가장 자연스러운 방법을 고르세요.",
+    "items": [
+      {
+        "title": "카메라 스캔",
+        "desc": "기기 내 Vision OCR이 표지에서 제목·저자·판본을 바로 읽어냅니다. 클라우드 업로드가 필요 없습니다.",
+        "tag": "OCR · 온디바이스"
+      },
+      {
+        "title": "바코드",
+        "desc": "뒤표지를 비추세요. 실시간 인식이 화면에 들어오는 순간 판본을 식별합니다.",
+        "tag": "EAN-13 · ISBN"
+      },
+      {
+        "title": "ISBN 검색",
+        "desc": "숫자를 입력하면 책을 받습니다. Google Books, OpenLibrary로 전 세계 도서를 커버합니다.",
+        "tag": "카탈로그"
+      },
+      {
+        "title": "음성 검색",
+        "desc": "손이 모자라세요? 기억나는 만큼만 말하세요. AI가 부분 제목도 보완합니다.",
+        "tag": "음성 · AI"
+      }
+    ]
+  },
+  "smartFeatures": {
+    "kicker": "본디 똑똑한",
+    "title": "단순한 스캐너 그 이상.",
+    "subtitle": "FindMyBook은 당신이 읽는 것을 배우고, 다음 한 권을 제안합니다.",
+    "items": [
+      {
+        "title": "맞춤 추천",
+        "desc": "서재, 기분, 최근 평점을 바탕으로 다음에 읽을 책을 큐레이션."
+      },
+      {
+        "title": "월간 톱 리스트",
+        "desc": "Firestore 기반으로 매달 갱신되는 인기 목록."
+      },
+      {
+        "title": "퀴즈 미니 게임",
+        "desc": "내 책장을 얼마나 잘 아는지 테스트. AI가 문제를 만들고 난이도는 3단계."
+      },
+      {
+        "title": "iCloud 서재",
+        "desc": "CloudKit이 모든 스캔, 즐겨찾기, 기록을 모든 기기에서 완벽 동기화합니다."
+      },
+      {
+        "title": "독서 기록",
+        "desc": "모든 스캔, 모든 퀴즈, 모든 추천 — 아름다운 타임라인으로 저장됩니다."
+      },
+      {
+        "title": "오프라인 우선",
+        "desc": "OCR은 기기에서 실행. 비행기, 지하철, 신호 없는 곳에서도 정리할 수 있습니다."
+      }
+    ]
+  },
+  "platforms": {
+    "kicker": "하나의 서재. 모든 화면.",
+    "title": "여섯 개의 Apple 플랫폼에서 네이티브.",
+    "subtitle": "SwiftUI + SwiftData로 만들었으며, 각 기기의 제스처와 시선, 몰입감에 최적화했습니다.",
+    "items": [
+      { "name": "iPhone", "desc": "어디서나 가장 빠르게 표지를 스캔." },
+      { "name": "iPad", "desc": "책장 크기의 캔버스로 컬렉션 둘러보기." },
+      { "name": "Mac", "desc": "키보드와 메뉴 막대를 위한 풀-윈도우 서재." },
+      { "name": "Vision Pro", "desc": "공간 속에서 서재를 거닐어 보세요." },
+      { "name": "Apple TV", "desc": "거실에서 즐기는 독서 라이프." },
+      { "name": "Apple Watch", "desc": "손목에서 한눈에 다음 책 추천." }
+    ]
+  },
+  "pricing": {
+    "kicker": "가격",
+    "title": "스캔은 무료. 필요할 때 더 풀어쓰세요.",
+    "subtitle": "넉넉한 월간 크레딧으로 시작하세요. 업그레이드는 언제든지 — 크레딧은 서버에서 보증되며 조용히 사라지지 않습니다.",
+    "footnote": "최종 가격은 앱에서 확인하세요. 구독은 기간 종료 24시간 전 이전에 해지하지 않으면 자동 갱신됩니다.",
+    "tiers": [
+      {
+        "name": "무료",
+        "tag": "시작하기",
+        "price": "₩0",
+        "period": "영구",
+        "features": [
+          "매일 카메라 + 바코드 스캔",
+          "ISBN 검색",
+          "개인 서재 + 기록",
+          "iCloud 동기화"
+        ],
+        "cta": "다운로드"
+      },
+      {
+        "name": "크레딧 팩",
+        "tag": "사용한 만큼",
+        "price": "₩2,500부터",
+        "period": "1회 결제",
+        "features": [
+          "언제든지 충전",
+          "AI 추천",
+          "음성 검색",
+          "퀴즈 미니 게임"
+        ],
+        "cta": "크레딧 구매",
+        "highlight": true
+      },
+      {
+        "name": "Pro",
+        "tag": "전체 이용",
+        "price": "₩6,500",
+        "period": "/월",
+        "features": [
+          "추천 무제한",
+          "더 높은 일일 스캔 한도",
+          "AI 우선 라우팅",
+          "이후 모든 Pro 기능"
+        ],
+        "cta": "Pro 시작"
+      }
+    ]
+  },
+  "privacy": {
+    "kicker": "기본값이 프라이버시",
+    "title": "당신의 독서 인생은 당신의 것.",
+    "subtitle": "FindMyBook은 Apple의 프라이버시 프리미티브 위에 만들어졌으며, App Store 프라이버시 매니페스트에 따라 검증되었습니다.",
+    "points": [
+      {
+        "title": "온디바이스 OCR",
+        "desc": "표지 텍스트 인식은 Apple Vision 프레임워크로 기기에서 처리됩니다. 사진을 업로드하지 않습니다."
+      },
+      {
+        "title": "Apple 프라이버시 매니페스트",
+        "desc": "모든 도메인, 데이터 유형, 목적을 모든 플랫폼의 PrivacyInfo.xcprivacy에 선언했습니다."
+      },
+      {
+        "title": "GDPR 데이터 내보내기",
+        "desc": "우리가 보관 중인 당신의 모든 데이터를 앱 안에서 언제든 내보내거나 삭제할 수 있습니다."
+      }
+    ]
+  },
+  "testimonials": {
+    "kicker": "독자에게 사랑받는",
+    "title": "사람들의 한마디.",
+    "items": [
+      {
+        "quote": "일요일 하루에 200권을 스캔했어요. 그 전엔 컬렉션이 미스터리였죠.",
+        "author": "Léa",
+        "role": "서점원, 파리"
+      },
+      {
+        "quote": "새벽 2시, 잠든 아이를 안고 음성 검색 — 최고예요.",
+        "author": "Daniel",
+        "role": "두 아이의 부모"
+      },
+      {
+        "quote": "Vision Pro 뷰는 정말 아름다워요. 제 책장의 박물관 같달까.",
+        "author": "Akira",
+        "role": "디자이너, 도쿄"
+      }
+    ]
+  },
+  "cta": {
+    "title": "당신의 서재, 드디어 정리.",
+    "subtitle": "무료 다운로드. 카메라를 들이대는 순간 작동합니다.",
+    "primary": "App Store에서 받기",
+    "secondary": "기능 보기"
+  },
+  "footer": {
+    "tagline": "모든 Apple 기기를 위한 AI 도서 카탈로거.",
+    "product": "프로덕트",
+    "company": "회사",
+    "legal": "법적 고지",
+    "language": "언어",
+    "links": {
+      "features": "기능",
+      "howItWorks": "사용 방법",
+      "pricing": "가격",
+      "platforms": "지원 기기",
+      "privacy": "개인정보 처리방침",
+      "terms": "이용 약관",
+      "support": "지원",
+      "press": "프레스 키트"
+    },
+    "copyright": "© {year} FindMyBook. 사우살리토와 어딘가의 기차 안에서 만들었습니다."
+  },
+  "common": {
+    "appName": "FindMyBook",
+    "downloadOnAppStore": "App Store에서 받기",
+    "appStoreSubtitle": "App Store에서 이용 가능"
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "title": "FindMyBook — Identify any book in seconds",
+    "description": "Snap a cover, scan a barcode, or speak the title. AI-powered book identification across iPhone, iPad, Mac, Apple Vision Pro, Apple TV and Apple Watch.",
+    "ogAlt": "FindMyBook app preview"
+  },
+  "navbar": {
+    "howItWorks": "How it works",
+    "features": "Features",
+    "platforms": "Platforms",
+    "pricing": "Pricing",
+    "privacy": "Privacy",
+    "download": "Download"
+  },
+  "hero": {
+    "badge": "Apple App Store · v0.1",
+    "titleLead": "Identify any book",
+    "titleHighlight": "in seconds.",
+    "subtitle": "Snap a cover, scan a barcode, or speak the title. FindMyBook turns any spine, any cover, any whisper into a perfectly catalogued read.",
+    "ctaPrimary": "Download on the App Store",
+    "ctaSecondary": "See how it works",
+    "scanLabel": "Scanning…",
+    "wordTitle": "TITLE",
+    "wordAuthor": "AUTHOR",
+    "wordISBN": "ISBN",
+    "wordPublisher": "PUBLISHER"
+  },
+  "trust": {
+    "platformsLine": "Built for every Apple device.",
+    "items": ["iPhone", "iPad", "Mac", "Vision Pro", "Apple TV", "Apple Watch"]
+  },
+  "howItWorks": {
+    "kicker": "Three steps. Zero friction.",
+    "title": "From a glance to your library.",
+    "subtitle": "FindMyBook does the boring part — so you can get back to reading.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Capture or speak",
+        "desc": "Aim your camera at any cover, scan the barcode, or simply say the title out loud."
+      },
+      {
+        "number": "02",
+        "title": "AI identifies the book",
+        "desc": "On-device Vision OCR extracts the words, then AI cross-checks Google Books and OpenLibrary to enrich every detail."
+      },
+      {
+        "number": "03",
+        "title": "Sync everywhere",
+        "desc": "Your library lives in iCloud. Pick it up on iPhone, Mac, Vision Pro, even your Apple Watch."
+      }
+    ]
+  },
+  "inputMethods": {
+    "kicker": "Four ways in",
+    "title": "However you find a book, we find it back.",
+    "subtitle": "Camera, barcode, ISBN, or voice — pick whichever feels natural in the moment.",
+    "items": [
+      {
+        "title": "Camera scan",
+        "desc": "On-device Vision OCR reads the title, author, and edition straight off the cover. No cloud upload required.",
+        "tag": "OCR · On-device"
+      },
+      {
+        "title": "Barcode",
+        "desc": "Point at the back cover. Real-time barcode detection identifies the edition the moment it's in frame.",
+        "tag": "EAN-13 · ISBN"
+      },
+      {
+        "title": "ISBN lookup",
+        "desc": "Type a number, get the book. Backed by Google Books and OpenLibrary for global coverage.",
+        "tag": "Catalog"
+      },
+      {
+        "title": "Voice search",
+        "desc": "Hands full? Just say what you remember. AI fills in the gaps even with partial titles.",
+        "tag": "Speech · AI"
+      }
+    ]
+  },
+  "smartFeatures": {
+    "kicker": "Smart, by design",
+    "title": "More than a scanner.",
+    "subtitle": "FindMyBook learns what you read so it can suggest what to read next.",
+    "items": [
+      {
+        "title": "Personalized recommendations",
+        "desc": "Curated next-reads based on your library, mood, and recent ratings."
+      },
+      {
+        "title": "Monthly Top Lists",
+        "desc": "Discover what's trending with a Firestore-backed list refreshed every month."
+      },
+      {
+        "title": "Quiz mini-game",
+        "desc": "Test how well you know your shelves. AI-generated questions, three difficulty modes."
+      },
+      {
+        "title": "iCloud library",
+        "desc": "CloudKit keeps every scan, favorite, and history entry perfectly in sync — across all your devices."
+      },
+      {
+        "title": "Reading history",
+        "desc": "Every scan, every quiz, every recommendation — saved with a beautiful timeline view."
+      },
+      {
+        "title": "Offline-first",
+        "desc": "OCR runs on-device. Catalog while flying, riding the subway, or off the grid."
+      }
+    ]
+  },
+  "platforms": {
+    "kicker": "One library. Every screen.",
+    "title": "Native on six Apple platforms.",
+    "subtitle": "Built with SwiftUI + SwiftData. Optimized for the gestures, glances, and immersion of each device.",
+    "items": [
+      { "name": "iPhone", "desc": "The fastest way to scan a cover on the go." },
+      { "name": "iPad", "desc": "A bookshelf-sized canvas for browsing your collection." },
+      { "name": "Mac", "desc": "Full-window library, designed for the menu bar and keyboard." },
+      { "name": "Vision Pro", "desc": "Walk through your library in spatial space." },
+      { "name": "Apple TV", "desc": "Living-room-friendly view of your reading life." },
+      { "name": "Apple Watch", "desc": "Glanceable next-read suggestions on your wrist." }
+    ]
+  },
+  "pricing": {
+    "kicker": "Pricing",
+    "title": "Free to scan. Unlock more when you need it.",
+    "subtitle": "Start free with a generous monthly credit allowance. Upgrade anytime — credits are server-authoritative and never expire silently.",
+    "footnote": "Final pricing shown in-app. Subscriptions auto-renew unless cancelled at least 24h before the period ends.",
+    "tiers": [
+      {
+        "name": "Free",
+        "tag": "Get started",
+        "price": "$0",
+        "period": "forever",
+        "features": [
+          "Daily camera + barcode scans",
+          "ISBN lookup",
+          "Personal library + history",
+          "iCloud sync"
+        ],
+        "cta": "Download"
+      },
+      {
+        "name": "Credit packs",
+        "tag": "Pay as you go",
+        "price": "from $1.99",
+        "period": "one-time",
+        "features": [
+          "Top up scan credits anytime",
+          "AI-powered recommendations",
+          "Voice search",
+          "Quiz mini-game access"
+        ],
+        "cta": "Buy credits",
+        "highlight": true
+      },
+      {
+        "name": "Pro",
+        "tag": "All access",
+        "price": "$4.99",
+        "period": "/month",
+        "features": [
+          "Unlimited recommendations",
+          "Higher daily scan ceiling",
+          "Priority AI provider routing",
+          "All future Pro features"
+        ],
+        "cta": "Start Pro"
+      }
+    ]
+  },
+  "privacy": {
+    "kicker": "Privacy by default",
+    "title": "Your reading life stays yours.",
+    "subtitle": "FindMyBook is built around Apple's privacy primitives — and audited against the App Store Privacy Manifest.",
+    "points": [
+      {
+        "title": "On-device OCR",
+        "desc": "Cover text recognition runs locally with Apple's Vision framework. We never upload your photos."
+      },
+      {
+        "title": "Apple Privacy Manifest",
+        "desc": "Every domain, every data type, every purpose declared in PrivacyInfo.xcprivacy across all platforms."
+      },
+      {
+        "title": "GDPR data export",
+        "desc": "Export or delete every record we hold about you, anytime, from inside the app."
+      }
+    ]
+  },
+  "testimonials": {
+    "kicker": "Loved by readers",
+    "title": "What people are saying.",
+    "items": [
+      {
+        "quote": "I scanned 200 books in a Sunday. My collection was a mystery before this.",
+        "author": "Léa",
+        "role": "Bookseller, Paris"
+      },
+      {
+        "quote": "Voice search at 2am with a sleeping kid in my arms — chef's kiss.",
+        "author": "Daniel",
+        "role": "Parent of two"
+      },
+      {
+        "quote": "The Vision Pro view is genuinely beautiful. It's a museum of my own shelves.",
+        "author": "Akira",
+        "role": "Designer, Tokyo"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Your library, finally organized.",
+    "subtitle": "Free to download. Works the moment you point your camera.",
+    "primary": "Download on the App Store",
+    "secondary": "Browse features"
+  },
+  "footer": {
+    "tagline": "AI book cataloguer for every Apple device.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "language": "Language",
+    "links": {
+      "features": "Features",
+      "howItWorks": "How it works",
+      "pricing": "Pricing",
+      "platforms": "Platforms",
+      "privacy": "Privacy policy",
+      "terms": "Terms of service",
+      "support": "Support",
+      "press": "Press kit"
+    },
+    "copyright": "© {year} FindMyBook. Crafted in Sausalito and somewhere on a train."
+  },
+  "common": {
+    "appName": "FindMyBook",
+    "downloadOnAppStore": "Download on the App Store",
+    "appStoreSubtitle": "Available on the App Store"
+  }
+}

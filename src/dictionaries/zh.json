@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "title": "FindMyBook — 几秒钟识别任何一本书",
+    "description": "拍摄封面、扫描条码,或说出书名。在 iPhone、iPad、Mac、Apple Vision Pro、Apple TV 和 Apple Watch 上由 AI 驱动的图书识别。",
+    "ogAlt": "FindMyBook 应用预览"
+  },
+  "navbar": {
+    "howItWorks": "工作方式",
+    "features": "功能",
+    "platforms": "平台",
+    "pricing": "价格",
+    "privacy": "隐私",
+    "download": "下载"
+  },
+  "hero": {
+    "badge": "App Store · v0.1",
+    "titleLead": "识别任何一本书",
+    "titleHighlight": "只需几秒。",
+    "subtitle": "拍封面、扫条码,或说出书名。FindMyBook 把每一道书脊、每一张封面、每一句呢喃,都变成完美归档的阅读。",
+    "ctaPrimary": "在 App Store 下载",
+    "ctaSecondary": "看看怎么用",
+    "scanLabel": "扫描中…",
+    "wordTitle": "书名",
+    "wordAuthor": "作者",
+    "wordISBN": "ISBN",
+    "wordPublisher": "出版社"
+  },
+  "trust": {
+    "platformsLine": "为每一台 Apple 设备而生。",
+    "items": ["iPhone", "iPad", "Mac", "Vision Pro", "Apple TV", "Apple Watch"]
+  },
+  "howItWorks": {
+    "kicker": "三步,毫无阻力。",
+    "title": "一眼即入库。",
+    "subtitle": "FindMyBook 替你做枯燥的事 — 你只管去读。",
+    "steps": [
+      {
+        "number": "01",
+        "title": "拍摄或开口",
+        "desc": "把摄像头对准任何封面、扫描条码,或大声说出书名。"
+      },
+      {
+        "number": "02",
+        "title": "AI 识别图书",
+        "desc": "Vision OCR 在本设备上提取文字,然后 AI 与 Google Books、OpenLibrary 交叉核对,丰富每一个细节。"
+      },
+      {
+        "number": "03",
+        "title": "处处同步",
+        "desc": "你的书库在 iCloud。在 iPhone、Mac、Vision Pro 甚至 Apple Watch 上无缝接续。"
+      }
+    ]
+  },
+  "inputMethods": {
+    "kicker": "四种入口",
+    "title": "无论你怎样找一本书,我们都能找回来。",
+    "subtitle": "相机、条码、ISBN 或语音 — 哪种顺手就用哪种。",
+    "items": [
+      {
+        "title": "相机扫描",
+        "desc": "本地 Vision OCR 直接从封面读出书名、作者与版本。无需上传云端。",
+        "tag": "OCR · 设备本地"
+      },
+      {
+        "title": "条码",
+        "desc": "对准封底。实时检测在条码进入画面的瞬间识别版本。",
+        "tag": "EAN-13 · ISBN"
+      },
+      {
+        "title": "ISBN 查询",
+        "desc": "输入号码,得到图书。由 Google Books 与 OpenLibrary 提供全球覆盖。",
+        "tag": "目录"
+      },
+      {
+        "title": "语音搜索",
+        "desc": "腾不出手?说出你记得的部分。即使只是片段,AI 也能补完。",
+        "tag": "语音 · AI"
+      }
+    ]
+  },
+  "smartFeatures": {
+    "kicker": "聪明,本来就是设计的一部分",
+    "title": "不只是一个扫描器。",
+    "subtitle": "FindMyBook 学习你读什么,推荐你接下来读什么。",
+    "items": [
+      {
+        "title": "个性化推荐",
+        "desc": "基于你的书库、心情和最近评分精选下一本。"
+      },
+      {
+        "title": "每月榜单",
+        "desc": "由 Firestore 支撑、每月刷新的趋势榜单。"
+      },
+      {
+        "title": "答题小游戏",
+        "desc": "测试你对自己书架的熟悉度。AI 出题,三档难度。"
+      },
+      {
+        "title": "iCloud 书库",
+        "desc": "CloudKit 让每一次扫描、收藏与历史记录在所有设备间完美同步。"
+      },
+      {
+        "title": "阅读历史",
+        "desc": "每一次扫描、每一次答题、每一条推荐 — 都保存在精美的时间轴里。"
+      },
+      {
+        "title": "离线优先",
+        "desc": "OCR 在设备上运行。在飞机上、地铁里、无网情境下也能编目。"
+      }
+    ]
+  },
+  "platforms": {
+    "kicker": "一个书库。每一块屏幕。",
+    "title": "原生支持六大 Apple 平台。",
+    "subtitle": "用 SwiftUI + SwiftData 打造,针对每一台设备的手势、注视与沉浸体验做了优化。",
+    "items": [
+      { "name": "iPhone", "desc": "随时随地扫书最快的方式。" },
+      { "name": "iPad", "desc": "书架尺寸的画布,浏览整个收藏。" },
+      { "name": "Mac", "desc": "整窗书库,为键盘和菜单栏而设计。" },
+      { "name": "Vision Pro", "desc": "在空间中走过你的书库。" },
+      { "name": "Apple TV", "desc": "客厅里的阅读人生。" },
+      { "name": "Apple Watch", "desc": "腕间一瞥即得的下一本推荐。" }
+    ]
+  },
+  "pricing": {
+    "kicker": "价格",
+    "title": "免费扫描。需要时再解锁更多。",
+    "subtitle": "从慷慨的月度积分起步,需要时随时升级 — 积分由服务器权威发放,绝不悄悄过期。",
+    "footnote": "最终价格请以应用内为准。订阅会自动续期,除非至少在周期结束前 24 小时取消。",
+    "tiers": [
+      {
+        "name": "免费",
+        "tag": "开始",
+        "price": "¥0",
+        "period": "永久",
+        "features": [
+          "每日相机与条码扫描",
+          "ISBN 查询",
+          "个人书库与历史",
+          "iCloud 同步"
+        ],
+        "cta": "下载"
+      },
+      {
+        "name": "积分包",
+        "tag": "用多少买多少",
+        "price": "¥12 起",
+        "period": "一次性",
+        "features": [
+          "随时充值积分",
+          "AI 推荐",
+          "语音搜索",
+          "答题小游戏"
+        ],
+        "cta": "购买积分",
+        "highlight": true
+      },
+      {
+        "name": "Pro",
+        "tag": "全功能",
+        "price": "¥30",
+        "period": "/月",
+        "features": [
+          "无限推荐",
+          "更高的每日扫描上限",
+          "AI 服务优先路由",
+          "所有未来 Pro 功能"
+        ],
+        "cta": "开通 Pro"
+      }
+    ]
+  },
+  "privacy": {
+    "kicker": "默认隐私保护",
+    "title": "你的阅读人生,依然属于你。",
+    "subtitle": "FindMyBook 基于 Apple 的隐私原语构建,并按照 App Store 隐私清单接受审计。",
+    "points": [
+      {
+        "title": "本地 OCR",
+        "desc": "封面文字识别使用 Apple 的 Vision 框架在本地完成,我们绝不上传你的照片。"
+      },
+      {
+        "title": "Apple 隐私清单",
+        "desc": "在所有平台的 PrivacyInfo.xcprivacy 中声明每一个域名、数据类型与用途。"
+      },
+      {
+        "title": "GDPR 数据导出",
+        "desc": "随时在应用内导出或删除我们持有的关于你的所有数据。"
+      }
+    ]
+  },
+  "testimonials": {
+    "kicker": "深受读者喜爱",
+    "title": "他们怎么说。",
+    "items": [
+      {
+        "quote": "我一个周日扫了 200 本书。我的收藏从此不再神秘。",
+        "author": "Léa",
+        "role": "书店店主,巴黎"
+      },
+      {
+        "quote": "凌晨两点抱着熟睡的孩子用语音搜索 — 完美。",
+        "author": "Daniel",
+        "role": "两个孩子的父亲"
+      },
+      {
+        "quote": "Vision Pro 视图是真的美。像我自己书架的博物馆。",
+        "author": "Akira",
+        "role": "设计师,东京"
+      }
+    ]
+  },
+  "cta": {
+    "title": "你的书库,终于井然有序。",
+    "subtitle": "免费下载。一抬手机就开始工作。",
+    "primary": "在 App Store 下载",
+    "secondary": "浏览功能"
+  },
+  "footer": {
+    "tagline": "为每一台 Apple 设备而生的 AI 图书编目。",
+    "product": "产品",
+    "company": "关于",
+    "legal": "法律",
+    "language": "语言",
+    "links": {
+      "features": "功能",
+      "howItWorks": "工作方式",
+      "pricing": "价格",
+      "platforms": "平台",
+      "privacy": "隐私政策",
+      "terms": "服务条款",
+      "support": "支持",
+      "press": "媒体资料"
+    },
+    "copyright": "© {year} FindMyBook。 在 Sausalito 与某趟列车上打造。"
+  },
+  "common": {
+    "appName": "FindMyBook",
+    "downloadOnAppStore": "在 App Store 下载",
+    "appStoreSubtitle": "App Store 上架"
+  }
+}

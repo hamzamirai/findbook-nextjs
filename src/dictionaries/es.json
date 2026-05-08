@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "title": "FindMyBook — Identifica cualquier libro en segundos",
+    "description": "Fotografía una portada, escanea un código de barras o di el título. Identificación de libros con IA en iPhone, iPad, Mac, Apple Vision Pro, Apple TV y Apple Watch.",
+    "ogAlt": "Vista previa de la app FindMyBook"
+  },
+  "navbar": {
+    "howItWorks": "Cómo funciona",
+    "features": "Funciones",
+    "platforms": "Plataformas",
+    "pricing": "Precios",
+    "privacy": "Privacidad",
+    "download": "Descargar"
+  },
+  "hero": {
+    "badge": "App Store · v0.1",
+    "titleLead": "Identifica cualquier libro",
+    "titleHighlight": "en segundos.",
+    "subtitle": "Captura una portada, escanea un código o pronuncia el título. FindMyBook convierte cualquier lomo, portada o susurro en una lectura perfectamente catalogada.",
+    "ctaPrimary": "Descargar en App Store",
+    "ctaSecondary": "Ver cómo funciona",
+    "scanLabel": "Escaneando…",
+    "wordTitle": "TÍTULO",
+    "wordAuthor": "AUTOR",
+    "wordISBN": "ISBN",
+    "wordPublisher": "EDITORIAL"
+  },
+  "trust": {
+    "platformsLine": "Hecho para todos los dispositivos Apple.",
+    "items": ["iPhone", "iPad", "Mac", "Vision Pro", "Apple TV", "Apple Watch"]
+  },
+  "howItWorks": {
+    "kicker": "Tres pasos. Cero fricción.",
+    "title": "De un vistazo a tu biblioteca.",
+    "subtitle": "FindMyBook hace lo aburrido para que vuelvas a leer.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Captura o di",
+        "desc": "Apunta la cámara a cualquier portada, escanea el código o simplemente di el título en voz alta."
+      },
+      {
+        "number": "02",
+        "title": "La IA identifica el libro",
+        "desc": "El OCR de Vision en el dispositivo extrae las palabras y la IA cruza datos con Google Books y OpenLibrary para enriquecer cada detalle."
+      },
+      {
+        "number": "03",
+        "title": "Sincroniza en todas partes",
+        "desc": "Tu biblioteca vive en iCloud. Continúa en iPhone, Mac, Vision Pro o incluso en tu Apple Watch."
+      }
+    ]
+  },
+  "inputMethods": {
+    "kicker": "Cuatro maneras de empezar",
+    "title": "Como sea que encuentres un libro, lo encontramos por ti.",
+    "subtitle": "Cámara, código de barras, ISBN o voz: elige lo que se sienta natural en cada momento.",
+    "items": [
+      {
+        "title": "Escaneo de cámara",
+        "desc": "El OCR de Vision en el dispositivo lee título, autor y edición directamente de la portada. Sin subir nada a la nube.",
+        "tag": "OCR · En el dispositivo"
+      },
+      {
+        "title": "Código de barras",
+        "desc": "Apunta a la contraportada. La detección en tiempo real identifica la edición en cuanto aparece en cuadro.",
+        "tag": "EAN-13 · ISBN"
+      },
+      {
+        "title": "Búsqueda por ISBN",
+        "desc": "Escribe un número y obtén el libro. Con el respaldo de Google Books y OpenLibrary para cobertura global.",
+        "tag": "Catálogo"
+      },
+      {
+        "title": "Búsqueda por voz",
+        "desc": "¿Manos ocupadas? Solo di lo que recuerdes. La IA completa los huecos incluso con títulos parciales.",
+        "tag": "Voz · IA"
+      }
+    ]
+  },
+  "smartFeatures": {
+    "kicker": "Inteligente por diseño",
+    "title": "Más que un escáner.",
+    "subtitle": "FindMyBook aprende lo que lees para sugerir qué leer después.",
+    "items": [
+      {
+        "title": "Recomendaciones personalizadas",
+        "desc": "Próximas lecturas seleccionadas según tu biblioteca, tu ánimo y tus calificaciones recientes."
+      },
+      {
+        "title": "Top mensual",
+        "desc": "Descubre lo que está de moda con una lista respaldada por Firestore que se actualiza cada mes."
+      },
+      {
+        "title": "Mini juego de quiz",
+        "desc": "Pon a prueba qué tan bien conoces tus estanterías. Preguntas generadas por IA, tres dificultades."
+      },
+      {
+        "title": "Biblioteca en iCloud",
+        "desc": "CloudKit mantiene cada escaneo, favorito y entrada del historial sincronizados en todos tus dispositivos."
+      },
+      {
+        "title": "Historial de lectura",
+        "desc": "Cada escaneo, cada quiz, cada recomendación — todo guardado con una hermosa línea de tiempo."
+      },
+      {
+        "title": "Funciona sin conexión",
+        "desc": "El OCR corre en tu dispositivo. Cataloga en el avión, en el metro o sin red."
+      }
+    ]
+  },
+  "platforms": {
+    "kicker": "Una biblioteca. Cada pantalla.",
+    "title": "Nativa en seis plataformas Apple.",
+    "subtitle": "Hecha con SwiftUI + SwiftData. Optimizada para los gestos, vistazos e inmersión de cada dispositivo.",
+    "items": [
+      { "name": "iPhone", "desc": "La forma más rápida de escanear una portada en cualquier lugar." },
+      { "name": "iPad", "desc": "Un lienzo del tamaño de una librería para navegar tu colección." },
+      { "name": "Mac", "desc": "Biblioteca a pantalla completa, pensada para teclado y barra de menú." },
+      { "name": "Vision Pro", "desc": "Camina por tu biblioteca en el espacio." },
+      { "name": "Apple TV", "desc": "Vista para la sala de tu vida lectora." },
+      { "name": "Apple Watch", "desc": "Sugerencias de próxima lectura de un vistazo en tu muñeca." }
+    ]
+  },
+  "pricing": {
+    "kicker": "Precios",
+    "title": "Gratis para escanear. Desbloquea más cuando lo necesites.",
+    "subtitle": "Empieza gratis con un generoso saldo mensual de créditos. Mejora cuando quieras — los créditos los autoriza el servidor y nunca caducan en silencio.",
+    "footnote": "El precio final se muestra en la app. Las suscripciones se renuevan automáticamente salvo que se cancelen al menos 24 h antes del fin del periodo.",
+    "tiers": [
+      {
+        "name": "Gratis",
+        "tag": "Empieza ya",
+        "price": "0 €",
+        "period": "para siempre",
+        "features": [
+          "Escaneos diarios de cámara y código",
+          "Búsqueda por ISBN",
+          "Biblioteca e historial personales",
+          "Sincronización iCloud"
+        ],
+        "cta": "Descargar"
+      },
+      {
+        "name": "Packs de créditos",
+        "tag": "Paga lo que uses",
+        "price": "desde 1,99 €",
+        "period": "pago único",
+        "features": [
+          "Recarga créditos cuando quieras",
+          "Recomendaciones con IA",
+          "Búsqueda por voz",
+          "Acceso al mini juego de quiz"
+        ],
+        "cta": "Comprar créditos",
+        "highlight": true
+      },
+      {
+        "name": "Pro",
+        "tag": "Acceso total",
+        "price": "4,99 €",
+        "period": "/mes",
+        "features": [
+          "Recomendaciones ilimitadas",
+          "Tope diario de escaneos más alto",
+          "Enrutado prioritario de IA",
+          "Todas las funciones Pro futuras"
+        ],
+        "cta": "Empezar Pro"
+      }
+    ]
+  },
+  "privacy": {
+    "kicker": "Privacidad por defecto",
+    "title": "Tu vida lectora sigue siendo tuya.",
+    "subtitle": "FindMyBook se construye sobre las primitivas de privacidad de Apple — y se audita contra el Privacy Manifest del App Store.",
+    "points": [
+      {
+        "title": "OCR en el dispositivo",
+        "desc": "El reconocimiento de texto en portadas se hace localmente con el framework Vision de Apple. Nunca subimos tus fotos."
+      },
+      {
+        "title": "Privacy Manifest de Apple",
+        "desc": "Cada dominio, cada tipo de dato y cada propósito declarado en PrivacyInfo.xcprivacy en todas las plataformas."
+      },
+      {
+        "title": "Exportación GDPR",
+        "desc": "Exporta o elimina cualquier dato que tengamos sobre ti, cuando quieras, desde la app."
+      }
+    ]
+  },
+  "testimonials": {
+    "kicker": "Querida por lectores",
+    "title": "Lo que dice la gente.",
+    "items": [
+      {
+        "quote": "Escaneé 200 libros un domingo. Mi colección era un misterio antes de esto.",
+        "author": "Léa",
+        "role": "Librera, París"
+      },
+      {
+        "quote": "Búsqueda por voz a las 2 a.m. con un niño dormido en brazos — perfecto.",
+        "author": "Daniel",
+        "role": "Padre de dos"
+      },
+      {
+        "quote": "La vista en Vision Pro es genuinamente preciosa. Es un museo de mis propias estanterías.",
+        "author": "Akira",
+        "role": "Diseñador, Tokio"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Tu biblioteca, por fin organizada.",
+    "subtitle": "Descarga gratuita. Funciona en cuanto apuntes la cámara.",
+    "primary": "Descargar en App Store",
+    "secondary": "Ver funciones"
+  },
+  "footer": {
+    "tagline": "Catalogador de libros con IA para todos los dispositivos Apple.",
+    "product": "Producto",
+    "company": "Empresa",
+    "legal": "Legal",
+    "language": "Idioma",
+    "links": {
+      "features": "Funciones",
+      "howItWorks": "Cómo funciona",
+      "pricing": "Precios",
+      "platforms": "Plataformas",
+      "privacy": "Política de privacidad",
+      "terms": "Términos del servicio",
+      "support": "Soporte",
+      "press": "Kit de prensa"
+    },
+    "copyright": "© {year} FindMyBook. Hecho en Sausalito y en algún tren."
+  },
+  "common": {
+    "appName": "FindMyBook",
+    "downloadOnAppStore": "Descargar en App Store",
+    "appStoreSubtitle": "Disponible en App Store"
+  }
+}
