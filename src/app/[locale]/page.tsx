@@ -1,4 +1,5 @@
 import { getDictionary } from "@/lib/dictionaries";
+import type { Locale } from "@/lib/locales";
 import Hero from "@/components/sections/Hero";
 import HowItWorks from "@/components/sections/HowItWorks";
 import InputMethods from "@/components/sections/InputMethods";
@@ -24,7 +25,7 @@ export default async function LocalePage({
       <InputMethods dict={dict} />
       <SmartFeatures dict={dict} />
       <Platforms dict={dict} />
-      <Pricing dict={dict} locale={locale} />
+      <Pricing dict={dict} locale={locale as Locale} />
       <PrivacyStrip dict={dict} />
       <Testimonials dict={dict} />
       <CTA dict={dict} />

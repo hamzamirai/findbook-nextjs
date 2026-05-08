@@ -1,0 +1,45 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { useInView } from "react-intersection-observer";
+import { Quote } from "lucide-react";
+import { SectionHeader } from "./HowItWorks";
+
+export default function Testimonials({ dict }: { dict: any }) {
+  const h = dict.testimonials;
+  const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.15 });
+
+  return (
+    <section ref={ref} className="relative py-28">
+      <div className="mx-auto max-w-7xl px-6 sm:px-8">
+        <SectionHeader kicker={h.kicker} title={h.title} />
+
+        <div className="mt-14 grid gap-5 md:grid-cols-3">
+          {h.items.map((t: any, i: number) => (
+            <motion.figure
+              key={t.author + i}
+              initial={{ opacity: 0, y: 18 }}
+              animate={inView ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.5, delay: i * 0.08 }}
+              className="glass-card flex flex-col gap-5 rounded-3xl p-7"
+            >
+              <Quote size={20} className="text-brand-glow" />
+              <blockquote className="text-display text-lg leading-snug text-foreground/90">
+                “{t.quote}”
+              </blockquote>
+              <figcaption className="mt-auto flex items-center gap-3">
+                <span className="grid h-9 w-9 place-items-center rounded-full bg-gradient-spine bg-[length:200%_200%] text-sm font-semibold text-white animate-gradient-shift">
+                  {t.author.slice(0, 1)}
+                </span>
+                <span className="flex flex-col text-xs">
+                  <span className="font-semibold text-foreground">{t.author}</span>
+                  <span className="text-muted-foreground">{t.role}</span>
+                </span>
+              </figcaption>
+            </motion.figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
