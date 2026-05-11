@@ -58,7 +58,7 @@ export async function generateMetadata({
       images: ["/og-image.png"],
     },
     icons: {
-      icon: "/favicon.svg",
+      icon: "/favicon.png",
       apple: "/apple-touch-icon.png",
     },
   };
