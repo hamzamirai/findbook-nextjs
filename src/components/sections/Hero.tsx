@@ -2,8 +2,7 @@
 
 import { ArrowRight, Sparkles } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
-import PhoneFrame from "@/components/ui/PhoneFrame";
-import ScanAnimation from "@/components/ui/ScanAnimation";
+import DeviceFrame from "@/components/ui/DeviceFrame";
 import AppStoreBadge from "@/components/ui/AppStoreBadge";
 import { cn } from "@/lib/utils";
 
@@ -11,8 +10,6 @@ export default function Hero({ dict }: { dict: any }) {
   const h = dict.hero;
   const t = dict.trust;
   const reduce = useReducedMotion();
-
-  const words = [h.wordTitle, h.wordAuthor, h.wordISBN, h.wordPublisher];
 
   return (
     <section className="aurora-canvas book-grid relative flex min-h-screen items-center pt-28 pb-24">
@@ -90,78 +87,49 @@ export default function Hero({ dict }: { dict: any }) {
           {/* Glow */}
           <div className="absolute left-1/2 top-1/2 -z-0 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-glow/30 blur-3xl" />
 
-          {/* Back-left phone */}
+          {/* Back-left — History */}
           <motion.div
             initial={reduce ? false : { opacity: 0, x: -30, rotate: -12 }}
             animate={{ opacity: 1, x: 0, rotate: -10 }}
             transition={{ duration: 0.7, delay: 0.2 }}
             className="absolute left-2 top-12 z-10 sm:left-6 sm:top-16"
           >
-            <PhoneFrame size="sm" className="animate-float-slow opacity-80">
-              <div className="flex h-full w-full flex-col bg-gradient-to-b from-[#fbf9f4] to-[#e8e4da] p-4 dark:from-[#181349] dark:to-[#0d0a30]">
-                <div className="text-[10px] font-semibold uppercase tracking-widest text-foreground/60">
-                  Library
-                </div>
-                <div className="mt-2 grid grid-cols-3 gap-2">
-                  {[
-                    "from-rose-400 to-rose-600",
-                    "from-amber-400 to-orange-500",
-                    "from-emerald-400 to-emerald-700",
-                    "from-sky-400 to-indigo-600",
-                    "from-violet-400 to-fuchsia-600",
-                    "from-stone-400 to-stone-700",
-                    "from-cyan-400 to-blue-700",
-                    "from-yellow-400 to-amber-700",
-                    "from-pink-400 to-rose-700",
-                  ].map((g, i) => (
-                    <div
-                      key={i}
-                      className={cn("aspect-[2/3] rounded-md bg-gradient-to-br shadow-md", g)}
-                    />
-                  ))}
-                </div>
-              </div>
-            </PhoneFrame>
+            <DeviceFrame
+              size="sm"
+              screenshot="/screens/history.png"
+              alt={h.deviceAltHistory ?? "Scan history"}
+              className="animate-float-slow opacity-90"
+            />
           </motion.div>
 
-          {/* Front-center phone (scan animation) */}
+          {/* Front-center — Home */}
           <motion.div
             initial={reduce ? false : { opacity: 0, y: 20, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.7, delay: 0.1 }}
             className="relative z-30 animate-float"
           >
-            <PhoneFrame size="md">
-              <ScanAnimation scanLabel={h.scanLabel} words={words} />
-            </PhoneFrame>
+            <DeviceFrame
+              size="md"
+              screenshot="/screens/home.png"
+              alt={h.deviceAltHome ?? "FindMyBook home screen"}
+              priority
+            />
           </motion.div>
 
-          {/* Back-right phone */}
+          {/* Back-right — TopListBooks */}
           <motion.div
             initial={reduce ? false : { opacity: 0, x: 30, rotate: 12 }}
             animate={{ opacity: 1, x: 0, rotate: 10 }}
             transition={{ duration: 0.7, delay: 0.25 }}
             className="absolute right-2 bottom-8 z-10 sm:right-6 sm:bottom-12"
           >
-            <PhoneFrame size="sm" className="animate-float-slow opacity-80">
-              <div className="flex h-full w-full flex-col gap-3 bg-gradient-to-b from-[#fbf9f4] to-[#e8e4da] p-4 dark:from-[#181349] dark:to-[#0d0a30]">
-                <div className="text-[10px] font-semibold uppercase tracking-widest text-foreground/60">
-                  Next read
-                </div>
-                <div className="rounded-lg bg-foreground/5 p-3 dark:bg-foreground/10">
-                  <div className="text-sm font-semibold leading-tight">Solenoid</div>
-                  <div className="mt-1 text-[10px] text-foreground/60">M. Cărtărescu</div>
-                </div>
-                <div className="rounded-lg bg-foreground/5 p-3 dark:bg-foreground/10">
-                  <div className="text-sm font-semibold leading-tight">Pachinko</div>
-                  <div className="mt-1 text-[10px] text-foreground/60">Min Jin Lee</div>
-                </div>
-                <div className="rounded-lg bg-foreground/5 p-3 dark:bg-foreground/10">
-                  <div className="text-sm font-semibold leading-tight">A Brief History</div>
-                  <div className="mt-1 text-[10px] text-foreground/60">S. Hawking</div>
-                </div>
-              </div>
-            </PhoneFrame>
+            <DeviceFrame
+              size="sm"
+              screenshot="/screens/toplist.png"
+              alt={h.deviceAltTopList ?? "Top book list"}
+              className="animate-float-slow opacity-90"
+            />
           </motion.div>
         </div>
       </div>
