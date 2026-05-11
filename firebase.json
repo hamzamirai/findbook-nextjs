@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "findmybook-aiscanner",
     "public": "out",
     "cleanUrls": true,
     "trailingSlash": false,

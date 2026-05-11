@@ -1,6 +1,6 @@
 {
   "name": "findmybook-nextjs",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev -p 3015",
@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "clsx": "^2.1.1",
+    "firebase-admin": "^13.9.0",
     "framer-motion": "^12.33.0",
     "lucide-react": "^0.562.0",
     "next": "16.2.6",
