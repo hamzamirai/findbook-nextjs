@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BookOpen } from "lucide-react";
+import Image from "next/image";
 import LanguageSelector from "./LanguageSelector";
 import ThemeToggle from "./ThemeToggle";
 import type { Locale } from "@/lib/locales";
@@ -29,9 +29,13 @@ export default function Footer({ dict, locale }: { dict: any; locale: Locale }) 
         <div className="grid gap-10 md:grid-cols-[2fr_1fr_1fr_1fr_auto]">
           <div>
             <Link href={`/${locale}`} className="inline-flex items-center gap-2">
-              <span className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-spine bg-[length:200%_200%] animate-gradient-shift">
-                <BookOpen size={16} className="text-white" />
-              </span>
+              <Image
+                src="/icons/findmybook-icon.png"
+                alt={dict.common.appName}
+                width={32}
+                height={32}
+                className="h-8 w-8"
+              />
               <span className="text-display text-[17px] font-semibold">{dict.common.appName}</span>
             </Link>
             <p className="mt-4 max-w-xs text-sm text-muted-foreground">{f.tagline}</p>
@@ -46,7 +50,7 @@ export default function Footer({ dict, locale }: { dict: any; locale: Locale }) 
               {f.language}
             </span>
             <div className="flex items-center gap-2">
-              <LanguageSelector />
+              <LanguageSelector placement="top" />
               <ThemeToggle />
             </div>
           </div>
@@ -54,7 +58,7 @@ export default function Footer({ dict, locale }: { dict: any; locale: Locale }) 
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
           <span>{f.copyright.replace("{year}", String(year))}</span>
-          <span className="font-medium">FindMyBook · v0.1</span>
+          <span className="font-medium">FindMyBook · v1</span>
         </div>
       </div>
     </footer>

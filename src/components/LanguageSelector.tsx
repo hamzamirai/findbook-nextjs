@@ -7,11 +7,16 @@ import { motion, AnimatePresence } from "framer-motion";
 import { LOCALE_LIST, LOCALES, type Locale } from "@/lib/locales";
 import { cn } from "@/lib/utils";
 
-export default function LanguageSelector() {
+export default function LanguageSelector({
+  placement = "bottom",
+}: {
+  placement?: "bottom" | "top";
+}) {
   const router = useRouter();
   const pathname = usePathname() ?? "/en";
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
+  const dropUp = placement === "top";
 
   const segments = pathname.split("/");
   const currentLocale = (LOCALES as readonly string[]).includes(segments[1])
@@ -59,13 +64,14 @@ export default function LanguageSelector() {
         {open && (
           <motion.ul
             role="listbox"
-            initial={{ opacity: 0, y: 8, scale: 0.96 }}
+            initial={{ opacity: 0, y: dropUp ? -8 : 8, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 8, scale: 0.96 }}
+            exit={{ opacity: 0, y: dropUp ? -8 : 8, scale: 0.96 }}
             transition={{ duration: 0.18, ease: "easeOut" }}
             className={cn(
-              "absolute end-0 mt-2 w-48 overflow-hidden rounded-2xl border border-border",
+              "absolute end-0 w-48 overflow-hidden rounded-2xl border border-border",
               "bg-background/85 backdrop-blur-xl shadow-2xl z-[60]",
+              dropUp ? "bottom-full mb-2" : "top-full mt-2",
             )}
           >
             <div className="max-h-[70vh] overflow-y-auto py-1">
