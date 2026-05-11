@@ -13,7 +13,7 @@
     "download": "تنزيل"
   },
   "hero": {
-    "badge": "App Store · v0.1",
+    "badge": "App Store · v1",
     "titleLead": "تعرّف على أيّ كتاب",
     "titleHighlight": "في ثوانٍ.",
     "subtitle": "صوّر الغلاف، أو امسح الباركود، أو انطق العنوان. يحوّل FindMyBook كل كعب وكل غلاف وكل همسة إلى قراءة مفهرسة بشكل مثالي.",
@@ -27,7 +27,14 @@
   },
   "trust": {
     "platformsLine": "صُمم لكل جهاز Apple.",
-    "items": ["iPhone", "iPad", "Mac", "Vision Pro", "Apple TV", "Apple Watch"]
+    "items": [
+      "iPhone",
+      "iPad",
+      "Mac",
+      "Vision Pro",
+      "Apple TV",
+      "Apple Watch"
+    ]
   },
   "howItWorks": {
     "kicker": "ثلاث خطوات. بلا احتكاك.",
@@ -112,14 +119,32 @@
   "platforms": {
     "kicker": "مكتبة واحدة. كل الشاشات.",
     "title": "أصلية على ست منصات Apple.",
-    "subtitle": "مبني بـ SwiftUI + SwiftData. مُحسَّن لإيماءات وغمضات وانغماس كل جهاز.",
+    "subtitle": "مُحسَّن لإيماءات كل جهاز ولمحاته وانغماسه، ليناسب كل لحظة قراءة.",
     "items": [
-      { "name": "iPhone", "desc": "أسرع طريقة لمسح الغلاف وأنت تتحرك." },
-      { "name": "iPad", "desc": "لوحة بحجم رفّ كتب لتصفح مجموعتك." },
-      { "name": "Mac", "desc": "مكتبة بكامل النافذة، مهيأة للوحة المفاتيح وشريط القوائم." },
-      { "name": "Vision Pro", "desc": "تجوّل في مكتبتك في الفضاء." },
-      { "name": "Apple TV", "desc": "إطلالة من غرفة المعيشة على حياتك القرائية." },
-      { "name": "Apple Watch", "desc": "اقتراح الكتاب التالي على معصمك بنظرة واحدة." }
+      {
+        "name": "iPhone",
+        "desc": "أسرع طريقة لمسح الغلاف وأنت تتحرك."
+      },
+      {
+        "name": "iPad",
+        "desc": "لوحة بحجم رفّ كتب لتصفح مجموعتك."
+      },
+      {
+        "name": "Mac",
+        "desc": "مكتبة بكامل النافذة، مهيأة للوحة المفاتيح وشريط القوائم."
+      },
+      {
+        "name": "Vision Pro",
+        "desc": "تجوّل في مكتبتك في الفضاء."
+      },
+      {
+        "name": "Apple TV",
+        "desc": "إطلالة من غرفة المعيشة على حياتك القرائية."
+      },
+      {
+        "name": "Apple Watch",
+        "desc": "اقتراح الكتاب التالي على معصمك بنظرة واحدة."
+      }
     ]
   },
   "pricing": {
@@ -232,7 +257,7 @@
       "support": "الدعم",
       "press": "ملف الصحافة"
     },
-    "copyright": "© {year} FindMyBook. صُمم في سوساليتو وعلى متن قطار ما."
+    "copyright": "© {year} FindMyBook. مصنوع للقراء في كل مكان."
   },
   "common": {
     "appName": "FindMyBook",

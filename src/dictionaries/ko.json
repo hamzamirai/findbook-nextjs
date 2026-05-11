@@ -13,7 +13,7 @@
     "download": "다운로드"
   },
   "hero": {
-    "badge": "App Store · v0.1",
+    "badge": "App Store · v1",
     "titleLead": "어떤 책이든",
     "titleHighlight": "몇 초 만에 식별.",
     "subtitle": "표지를 찍고, 바코드를 스캔하거나 제목을 말하세요. FindMyBook은 모든 책등, 모든 표지, 모든 속삭임을 완벽하게 정리된 한 권으로 바꿔드립니다.",
@@ -27,7 +27,14 @@
   },
   "trust": {
     "platformsLine": "모든 Apple 기기를 위해.",
-    "items": ["iPhone", "iPad", "Mac", "Vision Pro", "Apple TV", "Apple Watch"]
+    "items": [
+      "iPhone",
+      "iPad",
+      "Mac",
+      "Vision Pro",
+      "Apple TV",
+      "Apple Watch"
+    ]
   },
   "howItWorks": {
     "kicker": "3단계, 막힘 없이.",
@@ -112,14 +119,32 @@
   "platforms": {
     "kicker": "하나의 서재. 모든 화면.",
     "title": "여섯 개의 Apple 플랫폼에서 네이티브.",
-    "subtitle": "SwiftUI + SwiftData로 만들었으며, 각 기기의 제스처와 시선, 몰입감에 최적화했습니다.",
+    "subtitle": "각 기기 고유의 제스처와 시선, 몰입감에 맞춰 다듬었습니다.",
     "items": [
-      { "name": "iPhone", "desc": "어디서나 가장 빠르게 표지를 스캔." },
-      { "name": "iPad", "desc": "책장 크기의 캔버스로 컬렉션 둘러보기." },
-      { "name": "Mac", "desc": "키보드와 메뉴 막대를 위한 풀-윈도우 서재." },
-      { "name": "Vision Pro", "desc": "공간 속에서 서재를 거닐어 보세요." },
-      { "name": "Apple TV", "desc": "거실에서 즐기는 독서 라이프." },
-      { "name": "Apple Watch", "desc": "손목에서 한눈에 다음 책 추천." }
+      {
+        "name": "iPhone",
+        "desc": "어디서나 가장 빠르게 표지를 스캔."
+      },
+      {
+        "name": "iPad",
+        "desc": "책장 크기의 캔버스로 컬렉션 둘러보기."
+      },
+      {
+        "name": "Mac",
+        "desc": "키보드와 메뉴 막대를 위한 풀-윈도우 서재."
+      },
+      {
+        "name": "Vision Pro",
+        "desc": "공간 속에서 서재를 거닐어 보세요."
+      },
+      {
+        "name": "Apple TV",
+        "desc": "거실에서 즐기는 독서 라이프."
+      },
+      {
+        "name": "Apple Watch",
+        "desc": "손목에서 한눈에 다음 책 추천."
+      }
     ]
   },
   "pricing": {
@@ -232,7 +257,7 @@
       "support": "지원",
       "press": "프레스 키트"
     },
-    "copyright": "© {year} FindMyBook. 사우살리토와 어딘가의 기차 안에서 만들었습니다."
+    "copyright": "© {year} FindMyBook. 어디에서나 책을 사랑하는 모두를 위해."
   },
   "common": {
     "appName": "FindMyBook",

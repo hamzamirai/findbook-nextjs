@@ -13,7 +13,7 @@
     "download": "下载"
   },
   "hero": {
-    "badge": "App Store · v0.1",
+    "badge": "App Store · v1",
     "titleLead": "识别任何一本书",
     "titleHighlight": "只需几秒。",
     "subtitle": "拍封面、扫条码,或说出书名。FindMyBook 把每一道书脊、每一张封面、每一句呢喃,都变成完美归档的阅读。",
@@ -27,7 +27,14 @@
   },
   "trust": {
     "platformsLine": "为每一台 Apple 设备而生。",
-    "items": ["iPhone", "iPad", "Mac", "Vision Pro", "Apple TV", "Apple Watch"]
+    "items": [
+      "iPhone",
+      "iPad",
+      "Mac",
+      "Vision Pro",
+      "Apple TV",
+      "Apple Watch"
+    ]
   },
   "howItWorks": {
     "kicker": "三步,毫无阻力。",
@@ -112,14 +119,32 @@
   "platforms": {
     "kicker": "一个书库。每一块屏幕。",
     "title": "原生支持六大 Apple 平台。",
-    "subtitle": "用 SwiftUI + SwiftData 打造,针对每一台设备的手势、注视与沉浸体验做了优化。",
+    "subtitle": "为每一台设备独有的手势、注视与沉浸体验精心调校。",
     "items": [
-      { "name": "iPhone", "desc": "随时随地扫书最快的方式。" },
-      { "name": "iPad", "desc": "书架尺寸的画布,浏览整个收藏。" },
-      { "name": "Mac", "desc": "整窗书库,为键盘和菜单栏而设计。" },
-      { "name": "Vision Pro", "desc": "在空间中走过你的书库。" },
-      { "name": "Apple TV", "desc": "客厅里的阅读人生。" },
-      { "name": "Apple Watch", "desc": "腕间一瞥即得的下一本推荐。" }
+      {
+        "name": "iPhone",
+        "desc": "随时随地扫书最快的方式。"
+      },
+      {
+        "name": "iPad",
+        "desc": "书架尺寸的画布,浏览整个收藏。"
+      },
+      {
+        "name": "Mac",
+        "desc": "整窗书库,为键盘和菜单栏而设计。"
+      },
+      {
+        "name": "Vision Pro",
+        "desc": "在空间中走过你的书库。"
+      },
+      {
+        "name": "Apple TV",
+        "desc": "客厅里的阅读人生。"
+      },
+      {
+        "name": "Apple Watch",
+        "desc": "腕间一瞥即得的下一本推荐。"
+      }
     ]
   },
   "pricing": {
@@ -232,7 +257,7 @@
       "support": "支持",
       "press": "媒体资料"
     },
-    "copyright": "© {year} FindMyBook。 在 Sausalito 与某趟列车上打造。"
+    "copyright": "© {year} FindMyBook。为每一位读者而生。"
   },
   "common": {
     "appName": "FindMyBook",

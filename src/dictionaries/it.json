@@ -13,7 +13,7 @@
     "download": "Scarica"
   },
   "hero": {
-    "badge": "App Store · v0.1",
+    "badge": "App Store · v1",
     "titleLead": "Identifica qualsiasi libro",
     "titleHighlight": "in pochi secondi.",
     "subtitle": "Cattura una copertina, scansiona un codice o pronuncia il titolo. FindMyBook trasforma ogni dorso, ogni copertina, ogni sussurro in una lettura perfettamente catalogata.",
@@ -27,7 +27,14 @@
   },
   "trust": {
     "platformsLine": "Pensata per ogni dispositivo Apple.",
-    "items": ["iPhone", "iPad", "Mac", "Vision Pro", "Apple TV", "Apple Watch"]
+    "items": [
+      "iPhone",
+      "iPad",
+      "Mac",
+      "Vision Pro",
+      "Apple TV",
+      "Apple Watch"
+    ]
   },
   "howItWorks": {
     "kicker": "Tre passi. Zero attriti.",
@@ -112,14 +119,32 @@
   "platforms": {
     "kicker": "Una libreria. Ogni schermo.",
     "title": "Nativa su sei piattaforme Apple.",
-    "subtitle": "Costruita con SwiftUI + SwiftData. Ottimizzata per i gesti, gli sguardi e l'immersione di ogni dispositivo.",
+    "subtitle": "Pensata per i gesti, gli sguardi e l'immersione che rendono unico ogni dispositivo.",
     "items": [
-      { "name": "iPhone", "desc": "Il modo più rapido di scansionare una copertina in movimento." },
-      { "name": "iPad", "desc": "Una tela grande come una libreria per sfogliare la collezione." },
-      { "name": "Mac", "desc": "Libreria a tutto schermo, pensata per tastiera e barra dei menu." },
-      { "name": "Vision Pro", "desc": "Cammina nella tua libreria nello spazio." },
-      { "name": "Apple TV", "desc": "Vista da soggiorno della tua vita di lettore." },
-      { "name": "Apple Watch", "desc": "Suggerimenti di lettura al polso, in un colpo d'occhio." }
+      {
+        "name": "iPhone",
+        "desc": "Il modo più rapido di scansionare una copertina in movimento."
+      },
+      {
+        "name": "iPad",
+        "desc": "Una tela grande come una libreria per sfogliare la collezione."
+      },
+      {
+        "name": "Mac",
+        "desc": "Libreria a tutto schermo, pensata per tastiera e barra dei menu."
+      },
+      {
+        "name": "Vision Pro",
+        "desc": "Cammina nella tua libreria nello spazio."
+      },
+      {
+        "name": "Apple TV",
+        "desc": "Vista da soggiorno della tua vita di lettore."
+      },
+      {
+        "name": "Apple Watch",
+        "desc": "Suggerimenti di lettura al polso, in un colpo d'occhio."
+      }
     ]
   },
   "pricing": {
@@ -232,7 +257,7 @@
       "support": "Assistenza",
       "press": "Press kit"
     },
-    "copyright": "© {year} FindMyBook. Realizzato a Sausalito e in qualche treno."
+    "copyright": "© {year} FindMyBook. Pensato per chi legge, ovunque."
   },
   "common": {
     "appName": "FindMyBook",

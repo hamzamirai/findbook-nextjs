@@ -13,7 +13,7 @@
     "download": "Télécharger"
   },
   "hero": {
-    "badge": "App Store · v0.1",
+    "badge": "App Store · v1",
     "titleLead": "Identifiez n'importe quel livre",
     "titleHighlight": "en quelques secondes.",
     "subtitle": "Capturez une couverture, scannez un code-barres ou dites le titre. FindMyBook transforme chaque dos, chaque couverture, chaque murmure en lecture parfaitement cataloguée.",
@@ -27,7 +27,14 @@
   },
   "trust": {
     "platformsLine": "Conçu pour chaque appareil Apple.",
-    "items": ["iPhone", "iPad", "Mac", "Vision Pro", "Apple TV", "Apple Watch"]
+    "items": [
+      "iPhone",
+      "iPad",
+      "Mac",
+      "Vision Pro",
+      "Apple TV",
+      "Apple Watch"
+    ]
   },
   "howItWorks": {
     "kicker": "Trois étapes. Zéro friction.",
@@ -112,14 +119,32 @@
   "platforms": {
     "kicker": "Une bibliothèque. Chaque écran.",
     "title": "Native sur six plateformes Apple.",
-    "subtitle": "Conçue avec SwiftUI + SwiftData. Optimisée pour les gestes, regards et immersion de chaque appareil.",
+    "subtitle": "Pensée pour les gestes, regards et immersion qui rendent chaque appareil unique.",
     "items": [
-      { "name": "iPhone", "desc": "La façon la plus rapide de scanner une couverture en déplacement." },
-      { "name": "iPad", "desc": "Une étagère grandeur nature pour parcourir votre collection." },
-      { "name": "Mac", "desc": "Bibliothèque plein écran, pensée pour clavier et barre de menus." },
-      { "name": "Vision Pro", "desc": "Marchez à travers votre bibliothèque en spatial." },
-      { "name": "Apple TV", "desc": "Une vue salon de votre vie de lecteur." },
-      { "name": "Apple Watch", "desc": "Suggestions de prochaine lecture en un coup d'œil au poignet." }
+      {
+        "name": "iPhone",
+        "desc": "La façon la plus rapide de scanner une couverture en déplacement."
+      },
+      {
+        "name": "iPad",
+        "desc": "Une étagère grandeur nature pour parcourir votre collection."
+      },
+      {
+        "name": "Mac",
+        "desc": "Bibliothèque plein écran, pensée pour clavier et barre de menus."
+      },
+      {
+        "name": "Vision Pro",
+        "desc": "Marchez à travers votre bibliothèque en spatial."
+      },
+      {
+        "name": "Apple TV",
+        "desc": "Une vue salon de votre vie de lecteur."
+      },
+      {
+        "name": "Apple Watch",
+        "desc": "Suggestions de prochaine lecture en un coup d'œil au poignet."
+      }
     ]
   },
   "pricing": {
@@ -232,7 +257,7 @@
       "support": "Support",
       "press": "Kit presse"
     },
-    "copyright": "© {year} FindMyBook. Conçu à Sausalito et quelque part dans un train."
+    "copyright": "© {year} FindMyBook. Fait pour les lecteurs, partout."
   },
   "common": {
     "appName": "FindMyBook",

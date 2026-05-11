@@ -13,7 +13,7 @@
     "download": "ダウンロード"
   },
   "hero": {
-    "badge": "App Store · v0.1",
+    "badge": "App Store · v1",
     "titleLead": "どんな本でも",
     "titleHighlight": "数秒で識別。",
     "subtitle": "表紙を撮る、バーコードをスキャンする、タイトルを声で。FindMyBook は背表紙も表紙もささやきも、完璧にカタログ化された一冊に変えます。",
@@ -27,7 +27,14 @@
   },
   "trust": {
     "platformsLine": "すべての Apple デバイスのために。",
-    "items": ["iPhone", "iPad", "Mac", "Vision Pro", "Apple TV", "Apple Watch"]
+    "items": [
+      "iPhone",
+      "iPad",
+      "Mac",
+      "Vision Pro",
+      "Apple TV",
+      "Apple Watch"
+    ]
   },
   "howItWorks": {
     "kicker": "三ステップ、ストレスゼロ。",
@@ -112,14 +119,32 @@
   "platforms": {
     "kicker": "一つのライブラリを、すべての画面に。",
     "title": "6 つの Apple プラットフォームでネイティブ。",
-    "subtitle": "SwiftUI + SwiftData で構築。各デバイスのジェスチャ、視線、没入感に最適化。",
+    "subtitle": "各デバイスならではのジェスチャ、視線、没入感に合わせてチューニング。",
     "items": [
-      { "name": "iPhone", "desc": "外出先で表紙をスキャンする最速の手段。" },
-      { "name": "iPad", "desc": "本棚サイズのキャンバスでコレクションを巡る。" },
-      { "name": "Mac", "desc": "キーボードとメニューバーに最適化されたフルウィンドウ・ライブラリ。" },
-      { "name": "Vision Pro", "desc": "あなたの書庫を空間で歩く。" },
-      { "name": "Apple TV", "desc": "リビングで楽しむ読書ライフ。" },
-      { "name": "Apple Watch", "desc": "手首で次の一冊を一目で。" }
+      {
+        "name": "iPhone",
+        "desc": "外出先で表紙をスキャンする最速の手段。"
+      },
+      {
+        "name": "iPad",
+        "desc": "本棚サイズのキャンバスでコレクションを巡る。"
+      },
+      {
+        "name": "Mac",
+        "desc": "キーボードとメニューバーに最適化されたフルウィンドウ・ライブラリ。"
+      },
+      {
+        "name": "Vision Pro",
+        "desc": "あなたの書庫を空間で歩く。"
+      },
+      {
+        "name": "Apple TV",
+        "desc": "リビングで楽しむ読書ライフ。"
+      },
+      {
+        "name": "Apple Watch",
+        "desc": "手首で次の一冊を一目で。"
+      }
     ]
   },
   "pricing": {
@@ -232,7 +257,7 @@
       "support": "サポート",
       "press": "プレスキット"
     },
-    "copyright": "© {year} FindMyBook. ソーサリートとどこかの列車で生まれました。"
+    "copyright": "© {year} FindMyBook. すべての読書家のために。"
   },
   "common": {
     "appName": "FindMyBook",
