@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindMyBook — Jedes Buch in Sekunden erkennen",
+    "title": "FindBook · Jedes Buch in Sekunden erkennen",
     "description": "Cover fotografieren, Barcode scannen oder Titel sprechen. KI-gestützte Bucherkennung auf iPhone, iPad, Mac, Apple Vision Pro, Apple TV und Apple Watch.",
-    "ogAlt": "FindMyBook App-Vorschau"
+    "ogAlt": "FindBook App-Vorschau"
   },
   "navbar": {
     "howItWorks": "So geht's",
@@ -16,7 +16,7 @@
     "badge": "App Store · v1",
     "titleLead": "Jedes Buch erkennen",
     "titleHighlight": "in Sekunden.",
-    "subtitle": "Cover fotografieren, Barcode scannen oder den Titel sagen. FindMyBook verwandelt jeden Buchrücken, jedes Cover, jedes Wort in eine perfekt katalogisierte Lektüre.",
+    "subtitle": "Cover fotografieren, Barcode scannen oder den Titel sagen. FindBook verwandelt jeden Buchrücken, jedes Cover, jedes Wort in eine perfekt katalogisierte Lektüre.",
     "ctaPrimary": "Im App Store laden",
     "ctaSecondary": "So funktioniert's",
     "scanLabel": "Scannt …",
@@ -39,7 +39,7 @@
   "howItWorks": {
     "kicker": "Drei Schritte. Null Reibung.",
     "title": "Vom Blick zur Bibliothek.",
-    "subtitle": "FindMyBook übernimmt das Lästige – damit du wieder lesen kannst.",
+    "subtitle": "FindBook übernimmt das Lästige – damit du wieder lesen kannst.",
     "steps": [
       {
         "number": "01",
@@ -88,7 +88,7 @@
   "smartFeatures": {
     "kicker": "Klug von Haus aus",
     "title": "Mehr als ein Scanner.",
-    "subtitle": "FindMyBook lernt was du liest, um vorzuschlagen, was als Nächstes kommt.",
+    "subtitle": "FindBook lernt was du liest, um vorzuschlagen, was als Nächstes kommt.",
     "items": [
       {
         "title": "Persönliche Empfehlungen",
@@ -198,7 +198,7 @@
   "privacy": {
     "kicker": "Datenschutz von Haus aus",
     "title": "Dein Leseleben bleibt deins.",
-    "subtitle": "FindMyBook setzt auf Apples Privacy-Primitiven – und ist gegen das App-Store-Privacy-Manifest geprüft.",
+    "subtitle": "FindBook setzt auf Apples Privacy-Primitiven – und ist gegen das App-Store-Privacy-Manifest geprüft.",
     "points": [
       {
         "title": "On-Device-OCR",
@@ -257,10 +257,10 @@
       "support": "Support",
       "press": "Pressemappe"
     },
-    "copyright": "© {year} FindMyBook. Für Leser überall gemacht."
+    "copyright": "© {year} FindBook. Für Leser überall gemacht."
   },
   "common": {
-    "appName": "FindMyBook",
+    "appName": "FindBook",
     "downloadOnAppStore": "Im App Store laden",
     "appStoreSubtitle": "Verfügbar im App Store"
   }

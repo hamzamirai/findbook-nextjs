@@ -56,7 +56,7 @@ export default function Platforms({ dict }: { dict: any }) {
                   <div className="flex items-center gap-2">
                     <h3 className="text-display text-lg font-semibold">{item.name}</h3>
                     {featured && (
-                      <span className="rounded-full bg-brand-glow/15 px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-brand-glow">
+                      <span className="rounded-full bg-brand-glow/15 px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-brand-glow dark:bg-brand-gold/15 dark:text-brand-gold">
                         spatial
                       </span>
                     )}

@@ -28,7 +28,14 @@ export default function Testimonials({ dict }: { dict: any }) {
                 “{t.quote}”
               </blockquote>
               <figcaption className="mt-auto flex items-center gap-3">
-                <span className="grid h-9 w-9 place-items-center rounded-full bg-gradient-spine bg-[length:200%_200%] text-sm font-semibold text-white animate-gradient-shift">
+                <span
+                  className="grid h-9 w-9 place-items-center rounded-full text-sm font-semibold text-white animate-gradient-shift"
+                  style={{
+                    backgroundImage:
+                      "linear-gradient(135deg, #7c6dff 0%, #181349 50%, #d4af37 100%)",
+                    backgroundSize: "200% 200%",
+                  }}
+                >
                   {t.author.slice(0, 1)}
                 </span>
                 <span className="flex flex-col text-xs">

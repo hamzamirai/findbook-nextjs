@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindMyBook — Identifiez n'importe quel livre en quelques secondes",
+    "title": "FindBook · Identifiez n'importe quel livre en quelques secondes",
     "description": "Photographiez une couverture, scannez un code-barres ou prononcez le titre. Identification de livres par IA sur iPhone, iPad, Mac, Apple Vision Pro, Apple TV et Apple Watch.",
-    "ogAlt": "Aperçu de l'application FindMyBook"
+    "ogAlt": "Aperçu de l'application FindBook"
   },
   "navbar": {
     "howItWorks": "Fonctionnement",
@@ -16,7 +16,7 @@
     "badge": "App Store · v1",
     "titleLead": "Identifiez n'importe quel livre",
     "titleHighlight": "en quelques secondes.",
-    "subtitle": "Capturez une couverture, scannez un code-barres ou dites le titre. FindMyBook transforme chaque dos, chaque couverture, chaque murmure en lecture parfaitement cataloguée.",
+    "subtitle": "Capturez une couverture, scannez un code-barres ou dites le titre. FindBook transforme chaque dos, chaque couverture, chaque murmure en lecture parfaitement cataloguée.",
     "ctaPrimary": "Télécharger sur l'App Store",
     "ctaSecondary": "Voir comment ça marche",
     "scanLabel": "Numérisation…",
@@ -39,7 +39,7 @@
   "howItWorks": {
     "kicker": "Trois étapes. Zéro friction.",
     "title": "D'un coup d'œil à votre bibliothèque.",
-    "subtitle": "FindMyBook s'occupe des tâches fastidieuses pour que vous puissiez retourner à la lecture.",
+    "subtitle": "FindBook s'occupe des tâches fastidieuses pour que vous puissiez retourner à la lecture.",
     "steps": [
       {
         "number": "01",
@@ -61,7 +61,7 @@
   "inputMethods": {
     "kicker": "Quatre entrées",
     "title": "Quelle que soit la manière de trouver un livre, on le retrouve pour vous.",
-    "subtitle": "Caméra, code-barres, ISBN ou voix — choisissez ce qui semble naturel sur le moment.",
+    "subtitle": "Caméra, code-barres, ISBN ou voix. Choisissez ce qui semble naturel sur le moment.",
     "items": [
       {
         "title": "Scan caméra",
@@ -88,7 +88,7 @@
   "smartFeatures": {
     "kicker": "Intelligent par conception",
     "title": "Plus qu'un scanner.",
-    "subtitle": "FindMyBook apprend ce que vous lisez pour suggérer la suite.",
+    "subtitle": "FindBook apprend ce que vous lisez pour suggérer la suite.",
     "items": [
       {
         "title": "Recommandations personnalisées",
@@ -108,7 +108,7 @@
       },
       {
         "title": "Historique de lecture",
-        "desc": "Chaque scan, chaque quiz, chaque recommandation — sauvegardé dans une superbe chronologie."
+        "desc": "Chaque scan, chaque quiz, chaque recommandation, sauvegardé dans une superbe chronologie."
       },
       {
         "title": "Hors-ligne d'abord",
@@ -150,7 +150,7 @@
   "pricing": {
     "kicker": "Tarifs",
     "title": "Gratuit pour scanner. Débloquez plus quand il le faut.",
-    "subtitle": "Commencez gratuitement avec une généreuse allocation mensuelle de crédits. Passez à l'offre supérieure quand vous voulez — les crédits sont validés côté serveur et n'expirent jamais en silence.",
+    "subtitle": "Commencez gratuitement avec une généreuse allocation mensuelle de crédits. Passez à l'offre supérieure quand vous voulez. Les crédits sont validés côté serveur et n'expirent jamais en silence.",
     "footnote": "Le tarif final s'affiche dans l'app. Les abonnements se renouvellent automatiquement sauf annulation au moins 24 h avant la fin de la période.",
     "tiers": [
       {
@@ -198,7 +198,7 @@
   "privacy": {
     "kicker": "Confidentialité par défaut",
     "title": "Votre vie de lecteur reste la vôtre.",
-    "subtitle": "FindMyBook s'appuie sur les primitives de confidentialité d'Apple — et est audité contre le Privacy Manifest de l'App Store.",
+    "subtitle": "FindBook s'appuie sur les primitives de confidentialité d'Apple et est audité contre le Privacy Manifest de l'App Store.",
     "points": [
       {
         "title": "OCR sur l'appareil",
@@ -224,7 +224,7 @@
         "role": "Libraire, Paris"
       },
       {
-        "quote": "Recherche vocale à 2 h du matin avec un enfant endormi dans les bras — parfait.",
+        "quote": "Recherche vocale à 2 h du matin avec un enfant endormi dans les bras. Parfait.",
         "author": "Daniel",
         "role": "Parent de deux"
       },
@@ -257,10 +257,10 @@
       "support": "Support",
       "press": "Kit presse"
     },
-    "copyright": "© {year} FindMyBook. Fait pour les lecteurs, partout."
+    "copyright": "© {year} FindBook. Fait pour les lecteurs, partout."
   },
   "common": {
-    "appName": "FindMyBook",
+    "appName": "FindBook",
     "downloadOnAppStore": "Télécharger sur l'App Store",
     "appStoreSubtitle": "Disponible sur l'App Store"
   }

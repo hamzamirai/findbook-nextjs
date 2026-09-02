@@ -12,7 +12,7 @@ export default async function TermsPage({
     <article className="mx-auto max-w-3xl px-6 py-32 prose prose-neutral dark:prose-invert sm:px-8">
       <h1 className="text-display">{dict.footer.links.terms}</h1>
       <p className="text-foreground/70">
-        These terms govern your use of the FindMyBook iOS / iPadOS / macOS / visionOS / tvOS / watchOS
+        These terms govern your use of the FindBook iOS / iPadOS / macOS / visionOS / tvOS / watchOS
         application and any related online services.
       </p>
 
@@ -31,7 +31,7 @@ export default async function TermsPage({
 
       <h2>Acceptable use</h2>
       <p>
-        Don&apos;t use FindMyBook to scan or distribute copyrighted content you don&apos;t have rights to.
+        Don&apos;t use FindBook to scan or distribute copyrighted content you don&apos;t have rights to.
         Don&apos;t attempt to reverse-engineer the app, scrape the AI provider responses, or abuse rate limits.
       </p>
 

@@ -51,7 +51,7 @@ export default function DeviceFrame(props: Props) {
             alt={props.alt ?? ""}
             fill
             sizes={`${w}px`}
-            className="object-cover"
+            className="object-cover object-top"
             priority={priority}
           />
         ) : (

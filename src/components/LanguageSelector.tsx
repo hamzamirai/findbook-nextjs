@@ -36,7 +36,7 @@ export default function LanguageSelector({
     const next = [...segments];
     next[1] = code;
     try {
-      localStorage.setItem("findmybook_locale", code);
+      localStorage.setItem("findbook_locale", code);
     } catch {}
     router.push(next.join("/") || `/${code}`);
     setOpen(false);

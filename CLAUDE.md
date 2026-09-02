@@ -1,6 +1,6 @@
 @AGENTS.md
 
-# FindMyBook Landing Page — Claude Notes
+# FindBook Landing Page — Claude Notes
 
 ## Project basics
 
@@ -19,11 +19,11 @@ Locales: `en ar de es fr it ja ko pt zh` — defined in `src/lib/locales.ts`.
 - Loaded via `getDictionary(locale)` (dynamic import, code-split per locale)
 - Routing: `src/app/[locale]/` segment — `generateStaticParams` must be on **both** `layout.tsx` AND `page.tsx`
 - RTL: Arabic only — set via `document.documentElement.dir = 'rtl'`
-- Root redirect: `src/app/(root)/page.tsx` — detects `localStorage('findmybook-locale')`, falls back to `navigator.languages`, then `'en'`
+- Root redirect: `src/app/(root)/page.tsx` — detects `localStorage('findbook_locale')`, falls back to `navigator.languages`, then `'en'`
 
 ## Theme
 
-- Tailwind dark mode (`class` strategy), localStorage key `findmybook-theme` (values: `'dark'` | `'light'` | `'system'`)
+- Tailwind dark mode (`class` strategy), localStorage key `findbook-theme` (values: `'dark'` | `'light'` | `'system'`)
 - Flash-prevention inline script in `layout.tsx` runs before React hydrates
 - `ThemeContext` + `ThemeToggle` component
 

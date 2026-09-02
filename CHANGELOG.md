@@ -1,4 +1,4 @@
-# Changelog — FindMyBook Landing Page
+# Changelog — FindBook Landing Page
 
 All notable changes to this project will be documented here.
 Format: `## [version] — YYYY-MM-DD`
@@ -6,6 +6,9 @@ Format: `## [version] — YYYY-MM-DD`
 ---
 
 ## [Unreleased]
+
+### Changed
+- **App renamed from FindMyBook to FindBook** across all UI copy, metadata, and localization dictionaries (all 10 locales). `localStorage` keys `findmybook-theme` and `findmybook_locale` renamed to `findbook-theme` and `findbook_locale`. Domain (`findmybook.app`), Firebase hosting site (`findmybook-aiscanner`), and the App Store URL remain unchanged.
 
 ---
 

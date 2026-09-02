@@ -29,7 +29,7 @@ export default function ScanAnimation({
         }}
       />
       <div className="absolute inset-x-0 top-0 z-20 px-6 pt-14">
-        <p className="text-[10px] font-semibold uppercase tracking-widest text-white/70">FINDMYBOOK</p>
+        <p className="text-[10px] font-semibold uppercase tracking-widest text-white/70">FINDBOOK</p>
         <h3 className="text-display mt-2 text-2xl font-semibold leading-tight text-white">
           The Library
           <br />

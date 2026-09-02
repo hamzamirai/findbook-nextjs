@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindMyBook — Identify any book in seconds",
+    "title": "FindBook · Identify any book in seconds",
     "description": "Snap a cover, scan a barcode, or speak the title. AI-powered book identification across iPhone, iPad, Mac, Apple Vision Pro, Apple TV and Apple Watch.",
-    "ogAlt": "FindMyBook app preview"
+    "ogAlt": "FindBook app preview"
   },
   "navbar": {
     "howItWorks": "How it works",
@@ -16,7 +16,7 @@
     "badge": "Apple App Store · v1",
     "titleLead": "Identify any book",
     "titleHighlight": "in seconds.",
-    "subtitle": "Snap a cover, scan a barcode, or speak the title. FindMyBook turns any spine, any cover, any whisper into a perfectly catalogued read.",
+    "subtitle": "Snap a cover, scan a barcode, or speak the title. FindBook turns any spine, any cover, any whisper into a perfectly catalogued read.",
     "ctaPrimary": "Download on the App Store",
     "ctaSecondary": "See how it works",
     "scanLabel": "Scanning…",
@@ -39,7 +39,7 @@
   "howItWorks": {
     "kicker": "Three steps. Zero friction.",
     "title": "From a glance to your library.",
-    "subtitle": "FindMyBook does the boring part — so you can get back to reading.",
+    "subtitle": "FindBook does the boring part, so you can get back to reading.",
     "steps": [
       {
         "number": "01",
@@ -61,7 +61,7 @@
   "inputMethods": {
     "kicker": "Four ways in",
     "title": "However you find a book, we find it back.",
-    "subtitle": "Camera, barcode, ISBN, or voice — pick whichever feels natural in the moment.",
+    "subtitle": "Camera, barcode, ISBN, or voice. Pick whichever feels natural in the moment.",
     "items": [
       {
         "title": "Camera scan",
@@ -88,7 +88,7 @@
   "smartFeatures": {
     "kicker": "Smart, by design",
     "title": "More than a scanner.",
-    "subtitle": "FindMyBook learns what you read so it can suggest what to read next.",
+    "subtitle": "FindBook learns what you read so it can suggest what to read next.",
     "items": [
       {
         "title": "Personalized recommendations",
@@ -104,11 +104,11 @@
       },
       {
         "title": "iCloud library",
-        "desc": "CloudKit keeps every scan, favorite, and history entry perfectly in sync — across all your devices."
+        "desc": "CloudKit keeps every scan, favorite, and history entry perfectly in sync across all your devices."
       },
       {
         "title": "Reading history",
-        "desc": "Every scan, every quiz, every recommendation — saved with a beautiful timeline view."
+        "desc": "Every scan, every quiz, every recommendation, saved with a beautiful timeline view."
       },
       {
         "title": "Offline-first",
@@ -150,7 +150,7 @@
   "pricing": {
     "kicker": "Pricing",
     "title": "Free to scan. Unlock more when you need it.",
-    "subtitle": "Start free with a generous monthly credit allowance. Upgrade anytime — credits are server-authoritative and never expire silently.",
+    "subtitle": "Start free with a generous monthly credit allowance. Upgrade anytime. Credits are server-authoritative and never expire silently.",
     "footnote": "Final pricing shown in-app. Subscriptions auto-renew unless cancelled at least 24h before the period ends.",
     "tiers": [
       {
@@ -198,7 +198,7 @@
   "privacy": {
     "kicker": "Privacy by default",
     "title": "Your reading life stays yours.",
-    "subtitle": "FindMyBook is built around Apple's privacy primitives — and audited against the App Store Privacy Manifest.",
+    "subtitle": "FindBook is built around Apple's privacy primitives and audited against the App Store Privacy Manifest.",
     "points": [
       {
         "title": "On-device OCR",
@@ -224,7 +224,7 @@
         "role": "Bookseller, Paris"
       },
       {
-        "quote": "Voice search at 2am with a sleeping kid in my arms — chef's kiss.",
+        "quote": "Voice search at 2am with a sleeping kid in my arms. Chef's kiss.",
         "author": "Daniel",
         "role": "Parent of two"
       },
@@ -257,10 +257,10 @@
       "support": "Support",
       "press": "Press kit"
     },
-    "copyright": "© {year} FindMyBook. Made for readers, everywhere."
+    "copyright": "© {year} FindBook. Made for readers, everywhere."
   },
   "common": {
-    "appName": "FindMyBook",
+    "appName": "FindBook",
     "downloadOnAppStore": "Download on the App Store",
     "appStoreSubtitle": "Available on the App Store"
   }

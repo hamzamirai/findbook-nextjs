@@ -12,7 +12,7 @@ export default async function PrivacyPage({
     <article className="mx-auto max-w-3xl px-6 py-32 prose prose-neutral dark:prose-invert sm:px-8">
       <h1 className="text-display">{dict.footer.links.privacy}</h1>
       <p className="text-foreground/70">
-        FindMyBook is built around Apple&apos;s privacy primitives. This document outlines what we collect,
+        FindBook is built around Apple&apos;s privacy primitives. This document outlines what we collect,
         why, and how to control it. The full privacy details are also declared in
         <code> PrivacyInfo.xcprivacy</code> on every Apple platform target we ship.
       </p>
@@ -20,7 +20,7 @@ export default async function PrivacyPage({
       <h2>What we collect</h2>
       <ul>
         <li>Anonymous user identifier (for sync across your own Apple devices via iCloud).</li>
-        <li>Scan and quiz history — stored locally and in your private iCloud database.</li>
+        <li>Scan and quiz history, stored locally and in your private iCloud database.</li>
         <li>Crash diagnostics through Apple&apos;s native crash reporting (opt-out available).</li>
       </ul>
 

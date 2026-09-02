@@ -72,7 +72,7 @@ export function SectionHeader({
   return (
     <div className={cn(align === "center" ? "mx-auto max-w-3xl text-center" : "max-w-3xl")}>
       {kicker && (
-        <span className="inline-flex rounded-full border border-border bg-card/60 px-3 py-1 text-[11px] font-semibold uppercase tracking-widest text-brand-glow">
+        <span className="inline-flex rounded-full border border-border bg-card/60 px-3 py-1 text-[11px] font-semibold uppercase tracking-widest text-brand-glow dark:text-brand-gold">
           {kicker}
         </span>
       )}

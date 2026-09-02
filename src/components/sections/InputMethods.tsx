@@ -35,7 +35,7 @@ export default function InputMethods({ dict }: { dict: any }) {
             className="hidden lg:block"
           >
             <div className="ms-auto max-w-sm space-y-3 text-end">
-              <span className="inline-flex items-center gap-2 rounded-full border border-brand-glow/30 bg-brand-glow/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-brand-glow">
+              <span className="inline-flex items-center gap-2 rounded-full border border-brand-glow/30 bg-brand-glow/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-brand-glow dark:border-brand-gold/30 dark:bg-brand-gold/10 dark:text-brand-gold">
                 <Camera size={12} /> {h.items?.[0]?.tag ?? "Camera"}
               </span>
               <h3 className="text-display text-2xl font-semibold tracking-tight">
@@ -75,7 +75,7 @@ export default function InputMethods({ dict }: { dict: any }) {
                 </li>
                 <li className="flex gap-2">
                   <span className="mt-1.5 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-brand-glow" />
-                  <span>{h.featureOffline ?? "Works offline — no upload required."}</span>
+                  <span>{h.featureOffline ?? "Works offline. No upload required."}</span>
                 </li>
                 <li className="flex gap-2">
                   <span className="mt-1.5 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-brand-glow" />

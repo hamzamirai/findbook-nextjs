@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindMyBook — Identifica qualsiasi libro in pochi secondi",
+    "title": "FindBook · Identifica qualsiasi libro in pochi secondi",
     "description": "Fotografa una copertina, scansiona un codice a barre o pronuncia il titolo. Identificazione di libri con IA su iPhone, iPad, Mac, Apple Vision Pro, Apple TV e Apple Watch.",
-    "ogAlt": "Anteprima dell'app FindMyBook"
+    "ogAlt": "Anteprima dell'app FindBook"
   },
   "navbar": {
     "howItWorks": "Come funziona",
@@ -16,7 +16,7 @@
     "badge": "App Store · v1",
     "titleLead": "Identifica qualsiasi libro",
     "titleHighlight": "in pochi secondi.",
-    "subtitle": "Cattura una copertina, scansiona un codice o pronuncia il titolo. FindMyBook trasforma ogni dorso, ogni copertina, ogni sussurro in una lettura perfettamente catalogata.",
+    "subtitle": "Cattura una copertina, scansiona un codice o pronuncia il titolo. FindBook trasforma ogni dorso, ogni copertina, ogni sussurro in una lettura perfettamente catalogata.",
     "ctaPrimary": "Scarica su App Store",
     "ctaSecondary": "Scopri come funziona",
     "scanLabel": "Scansione…",
@@ -39,7 +39,7 @@
   "howItWorks": {
     "kicker": "Tre passi. Zero attriti.",
     "title": "Da uno sguardo alla tua libreria.",
-    "subtitle": "FindMyBook si occupa della parte noiosa — così puoi tornare a leggere.",
+    "subtitle": "FindBook si occupa della parte noiosa, così puoi tornare a leggere.",
     "steps": [
       {
         "number": "01",
@@ -61,7 +61,7 @@
   "inputMethods": {
     "kicker": "Quattro modi per iniziare",
     "title": "Comunque trovi un libro, lo ritroviamo per te.",
-    "subtitle": "Fotocamera, codice a barre, ISBN o voce — scegli quello che ti viene naturale.",
+    "subtitle": "Fotocamera, codice a barre, ISBN o voce. Scegli quello che ti viene naturale.",
     "items": [
       {
         "title": "Scansione fotocamera",
@@ -88,7 +88,7 @@
   "smartFeatures": {
     "kicker": "Intelligente per design",
     "title": "Più di uno scanner.",
-    "subtitle": "FindMyBook impara cosa leggi per suggerirti il prossimo libro.",
+    "subtitle": "FindBook impara cosa leggi per suggerirti il prossimo libro.",
     "items": [
       {
         "title": "Consigli personalizzati",
@@ -108,7 +108,7 @@
       },
       {
         "title": "Cronologia lettura",
-        "desc": "Ogni scansione, ogni quiz, ogni consiglio — salvati in una bellissima timeline."
+        "desc": "Ogni scansione, ogni quiz, ogni consiglio, salvati in una bellissima timeline."
       },
       {
         "title": "Offline-first",
@@ -150,7 +150,7 @@
   "pricing": {
     "kicker": "Prezzi",
     "title": "Gratis per scansionare. Sblocca di più quando serve.",
-    "subtitle": "Inizia gratis con un'ampia dotazione mensile di crediti. Aggiorna quando vuoi — i crediti sono validati lato server e non scadono in silenzio.",
+    "subtitle": "Inizia gratis con un'ampia dotazione mensile di crediti. Aggiorna quando vuoi. I crediti sono validati lato server e non scadono in silenzio.",
     "footnote": "Prezzo finale visibile nell'app. Gli abbonamenti si rinnovano automaticamente salvo disdetta almeno 24 h prima della fine del periodo.",
     "tiers": [
       {
@@ -198,7 +198,7 @@
   "privacy": {
     "kicker": "Privacy di base",
     "title": "La tua vita di lettore resta tua.",
-    "subtitle": "FindMyBook si poggia sulle primitive privacy di Apple — e viene auditato sul Privacy Manifest dell'App Store.",
+    "subtitle": "FindBook si poggia sulle primitive privacy di Apple e viene auditato sul Privacy Manifest dell'App Store.",
     "points": [
       {
         "title": "OCR sul dispositivo",
@@ -224,7 +224,7 @@
         "role": "Libraia, Parigi"
       },
       {
-        "quote": "Ricerca vocale alle 2 di notte con un bimbo addormentato in braccio — magia.",
+        "quote": "Ricerca vocale alle 2 di notte con un bimbo addormentato in braccio. Magia.",
         "author": "Daniel",
         "role": "Genitore di due"
       },
@@ -257,10 +257,10 @@
       "support": "Assistenza",
       "press": "Press kit"
     },
-    "copyright": "© {year} FindMyBook. Pensato per chi legge, ovunque."
+    "copyright": "© {year} FindBook. Pensato per chi legge, ovunque."
   },
   "common": {
-    "appName": "FindMyBook",
+    "appName": "FindBook",
     "downloadOnAppStore": "Scarica su App Store",
     "appStoreSubtitle": "Disponibile su App Store"
   }

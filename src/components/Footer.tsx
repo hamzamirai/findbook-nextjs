@@ -58,7 +58,7 @@ export default function Footer({ dict, locale }: { dict: any; locale: Locale }) 
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
           <span>{f.copyright.replace("{year}", String(year))}</span>
-          <span className="font-medium">FindMyBook · v1</span>
+          <span className="font-medium">FindBook · v1</span>
         </div>
       </div>
     </footer>

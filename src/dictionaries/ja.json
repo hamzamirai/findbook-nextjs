@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindMyBook — どんな本も数秒で識別",
+    "title": "FindBook · どんな本も数秒で識別",
     "description": "表紙を撮る、バーコードをスキャン、タイトルを声で。iPhone、iPad、Mac、Apple Vision Pro、Apple TV、Apple Watch で動く AI 書籍識別アプリ。",
-    "ogAlt": "FindMyBook アプリのプレビュー"
+    "ogAlt": "FindBook アプリのプレビュー"
   },
   "navbar": {
     "howItWorks": "使い方",
@@ -16,7 +16,7 @@
     "badge": "App Store · v1",
     "titleLead": "どんな本でも",
     "titleHighlight": "数秒で識別。",
-    "subtitle": "表紙を撮る、バーコードをスキャンする、タイトルを声で。FindMyBook は背表紙も表紙もささやきも、完璧にカタログ化された一冊に変えます。",
+    "subtitle": "表紙を撮る、バーコードをスキャンする、タイトルを声で。FindBook は背表紙も表紙もささやきも、完璧にカタログ化された一冊に変えます。",
     "ctaPrimary": "App Store でダウンロード",
     "ctaSecondary": "使い方を見る",
     "scanLabel": "スキャン中…",
@@ -39,12 +39,12 @@
   "howItWorks": {
     "kicker": "三ステップ、ストレスゼロ。",
     "title": "一目でライブラリへ。",
-    "subtitle": "面倒な作業は FindMyBook が担当。あなたは読むことに戻れます。",
+    "subtitle": "面倒な作業は FindBook が担当。あなたは読むことに戻れます。",
     "steps": [
       {
         "number": "01",
         "title": "撮るか、話す",
-        "desc": "カメラを表紙に向ける、バーコードをスキャンする、タイトルを声に出す — それだけ。"
+        "desc": "カメラを表紙に向ける、バーコードをスキャンする、タイトルを声に出す。それだけ。"
       },
       {
         "number": "02",
@@ -54,14 +54,14 @@
       {
         "number": "03",
         "title": "どこでも同期",
-        "desc": "ライブラリは iCloud に。iPhone、Mac、Vision Pro、Apple Watch — どこからでも続きが。"
+        "desc": "ライブラリは iCloud に。iPhone、Mac、Vision Pro、Apple Watch、どこからでも続きが。"
       }
     ]
   },
   "inputMethods": {
     "kicker": "4 つの入口",
     "title": "どう見つけても、こちらから取り戻せます。",
-    "subtitle": "カメラ、バーコード、ISBN、声 — その瞬間に自然なものを選べます。",
+    "subtitle": "カメラ、バーコード、ISBN、声。その瞬間に自然なものを選べます。",
     "items": [
       {
         "title": "カメラスキャン",
@@ -88,7 +88,7 @@
   "smartFeatures": {
     "kicker": "もとから賢い",
     "title": "ただのスキャナではありません。",
-    "subtitle": "FindMyBook はあなたが読むものを学習し、次の一冊を提案します。",
+    "subtitle": "FindBook はあなたが読むものを学習し、次の一冊を提案します。",
     "items": [
       {
         "title": "パーソナライズされたおすすめ",
@@ -108,7 +108,7 @@
       },
       {
         "title": "読書履歴",
-        "desc": "スキャン、クイズ、おすすめ — すべてが美しいタイムラインに保存されます。"
+        "desc": "スキャン、クイズ、おすすめ。すべてが美しいタイムラインに保存されます。"
       },
       {
         "title": "オフラインファースト",
@@ -150,7 +150,7 @@
   "pricing": {
     "kicker": "料金",
     "title": "スキャンは無料。必要なときにアンロック。",
-    "subtitle": "毎月たっぷりのクレジットからスタート。アップグレードはいつでも — クレジットはサーバ側で正確に管理され、こっそり消えることはありません。",
+    "subtitle": "毎月たっぷりのクレジットからスタート。アップグレードはいつでも。クレジットはサーバ側で正確に管理され、こっそり消えることはありません。",
     "footnote": "最終価格はアプリ内をご確認ください。サブスクリプションは期間終了の 24 時間以上前に解約しない限り自動更新されます。",
     "tiers": [
       {
@@ -198,7 +198,7 @@
   "privacy": {
     "kicker": "プライバシーが標準",
     "title": "あなたの読書ライフはあなたのもの。",
-    "subtitle": "FindMyBook は Apple のプライバシー基盤の上で作られ、App Store のプライバシー・マニフェストに沿って監査されています。",
+    "subtitle": "FindBook は Apple のプライバシー基盤の上で作られ、App Store のプライバシー・マニフェストに沿って監査されています。",
     "points": [
       {
         "title": "オンデバイス OCR",
@@ -224,7 +224,7 @@
         "role": "書店員、パリ"
       },
       {
-        "quote": "夜中の 2 時、子どもを抱きながらの音声検索 — 最高です。",
+        "quote": "夜中の 2 時、子どもを抱きながらの音声検索。最高です。",
         "author": "Daniel",
         "role": "2 児の親"
       },
@@ -257,10 +257,10 @@
       "support": "サポート",
       "press": "プレスキット"
     },
-    "copyright": "© {year} FindMyBook. すべての読書家のために。"
+    "copyright": "© {year} FindBook. すべての読書家のために。"
   },
   "common": {
-    "appName": "FindMyBook",
+    "appName": "FindBook",
     "downloadOnAppStore": "App Store でダウンロード",
     "appStoreSubtitle": "App Store で配信中"
   }

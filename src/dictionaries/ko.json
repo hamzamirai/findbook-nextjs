@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindMyBook — 어떤 책이든 몇 초 만에 식별",
+    "title": "FindBook · 어떤 책이든 몇 초 만에 식별",
     "description": "표지를 찍거나 바코드를 스캔하고, 제목을 말하세요. iPhone, iPad, Mac, Apple Vision Pro, Apple TV, Apple Watch에서 동작하는 AI 도서 식별 앱.",
-    "ogAlt": "FindMyBook 앱 미리보기"
+    "ogAlt": "FindBook 앱 미리보기"
   },
   "navbar": {
     "howItWorks": "사용 방법",
@@ -16,7 +16,7 @@
     "badge": "App Store · v1",
     "titleLead": "어떤 책이든",
     "titleHighlight": "몇 초 만에 식별.",
-    "subtitle": "표지를 찍고, 바코드를 스캔하거나 제목을 말하세요. FindMyBook은 모든 책등, 모든 표지, 모든 속삭임을 완벽하게 정리된 한 권으로 바꿔드립니다.",
+    "subtitle": "표지를 찍고, 바코드를 스캔하거나 제목을 말하세요. FindBook은 모든 책등, 모든 표지, 모든 속삭임을 완벽하게 정리된 한 권으로 바꿔드립니다.",
     "ctaPrimary": "App Store에서 받기",
     "ctaSecondary": "사용 방법 보기",
     "scanLabel": "스캔 중…",
@@ -39,7 +39,7 @@
   "howItWorks": {
     "kicker": "3단계, 막힘 없이.",
     "title": "한눈에 서재로.",
-    "subtitle": "지루한 일은 FindMyBook이 처리합니다 — 당신은 다시 읽기만 하면 됩니다.",
+    "subtitle": "지루한 일은 FindBook이 처리합니다. 당신은 다시 읽기만 하면 됩니다.",
     "steps": [
       {
         "number": "01",
@@ -61,7 +61,7 @@
   "inputMethods": {
     "kicker": "네 가지 입구",
     "title": "어떻게 찾든, 다시 찾아드립니다.",
-    "subtitle": "카메라, 바코드, ISBN, 음성 — 순간에 가장 자연스러운 방법을 고르세요.",
+    "subtitle": "카메라, 바코드, ISBN, 음성. 순간에 가장 자연스러운 방법을 고르세요.",
     "items": [
       {
         "title": "카메라 스캔",
@@ -88,7 +88,7 @@
   "smartFeatures": {
     "kicker": "본디 똑똑한",
     "title": "단순한 스캐너 그 이상.",
-    "subtitle": "FindMyBook은 당신이 읽는 것을 배우고, 다음 한 권을 제안합니다.",
+    "subtitle": "FindBook은 당신이 읽는 것을 배우고, 다음 한 권을 제안합니다.",
     "items": [
       {
         "title": "맞춤 추천",
@@ -108,7 +108,7 @@
       },
       {
         "title": "독서 기록",
-        "desc": "모든 스캔, 모든 퀴즈, 모든 추천 — 아름다운 타임라인으로 저장됩니다."
+        "desc": "모든 스캔, 모든 퀴즈, 모든 추천. 아름다운 타임라인으로 저장됩니다."
       },
       {
         "title": "오프라인 우선",
@@ -150,7 +150,7 @@
   "pricing": {
     "kicker": "가격",
     "title": "스캔은 무료. 필요할 때 더 풀어쓰세요.",
-    "subtitle": "넉넉한 월간 크레딧으로 시작하세요. 업그레이드는 언제든지 — 크레딧은 서버에서 보증되며 조용히 사라지지 않습니다.",
+    "subtitle": "넉넉한 월간 크레딧으로 시작하세요. 업그레이드는 언제든지. 크레딧은 서버에서 보증되며 조용히 사라지지 않습니다.",
     "footnote": "최종 가격은 앱에서 확인하세요. 구독은 기간 종료 24시간 전 이전에 해지하지 않으면 자동 갱신됩니다.",
     "tiers": [
       {
@@ -198,7 +198,7 @@
   "privacy": {
     "kicker": "기본값이 프라이버시",
     "title": "당신의 독서 인생은 당신의 것.",
-    "subtitle": "FindMyBook은 Apple의 프라이버시 프리미티브 위에 만들어졌으며, App Store 프라이버시 매니페스트에 따라 검증되었습니다.",
+    "subtitle": "FindBook은 Apple의 프라이버시 프리미티브 위에 만들어졌으며, App Store 프라이버시 매니페스트에 따라 검증되었습니다.",
     "points": [
       {
         "title": "온디바이스 OCR",
@@ -224,7 +224,7 @@
         "role": "서점원, 파리"
       },
       {
-        "quote": "새벽 2시, 잠든 아이를 안고 음성 검색 — 최고예요.",
+        "quote": "새벽 2시, 잠든 아이를 안고 음성 검색. 최고예요.",
         "author": "Daniel",
         "role": "두 아이의 부모"
       },
@@ -257,10 +257,10 @@
       "support": "지원",
       "press": "프레스 키트"
     },
-    "copyright": "© {year} FindMyBook. 어디에서나 책을 사랑하는 모두를 위해."
+    "copyright": "© {year} FindBook. 어디에서나 책을 사랑하는 모두를 위해."
   },
   "common": {
-    "appName": "FindMyBook",
+    "appName": "FindBook",
     "downloadOnAppStore": "App Store에서 받기",
     "appStoreSubtitle": "App Store에서 이용 가능"
   }

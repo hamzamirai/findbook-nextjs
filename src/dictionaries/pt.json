@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindMyBook — Identifique qualquer livro em segundos",
+    "title": "FindBook · Identifique qualquer livro em segundos",
     "description": "Fotografe uma capa, escaneie um código de barras ou diga o título. Identificação de livros com IA no iPhone, iPad, Mac, Apple Vision Pro, Apple TV e Apple Watch.",
-    "ogAlt": "Pré-visualização do app FindMyBook"
+    "ogAlt": "Pré-visualização do app FindBook"
   },
   "navbar": {
     "howItWorks": "Como funciona",
@@ -16,7 +16,7 @@
     "badge": "App Store · v1",
     "titleLead": "Identifique qualquer livro",
     "titleHighlight": "em segundos.",
-    "subtitle": "Capture uma capa, escaneie um código ou pronuncie o título. O FindMyBook transforma qualquer lombada, qualquer capa, qualquer sussurro em leitura perfeitamente catalogada.",
+    "subtitle": "Capture uma capa, escaneie um código ou pronuncie o título. O FindBook transforma qualquer lombada, qualquer capa, qualquer sussurro em leitura perfeitamente catalogada.",
     "ctaPrimary": "Baixar na App Store",
     "ctaSecondary": "Ver como funciona",
     "scanLabel": "Escaneando…",
@@ -39,7 +39,7 @@
   "howItWorks": {
     "kicker": "Três passos. Zero atrito.",
     "title": "De um olhar à sua biblioteca.",
-    "subtitle": "O FindMyBook cuida da parte chata — para você voltar a ler.",
+    "subtitle": "O FindBook cuida da parte chata, para você voltar a ler.",
     "steps": [
       {
         "number": "01",
@@ -61,7 +61,7 @@
   "inputMethods": {
     "kicker": "Quatro entradas",
     "title": "Como quer que você ache um livro, a gente acha de volta.",
-    "subtitle": "Câmera, código de barras, ISBN ou voz — escolha o que parecer natural na hora.",
+    "subtitle": "Câmera, código de barras, ISBN ou voz. Escolha o que parecer natural na hora.",
     "items": [
       {
         "title": "Câmera",
@@ -88,7 +88,7 @@
   "smartFeatures": {
     "kicker": "Inteligente por padrão",
     "title": "Mais que um scanner.",
-    "subtitle": "O FindMyBook aprende o que você lê para sugerir o próximo livro.",
+    "subtitle": "O FindBook aprende o que você lê para sugerir o próximo livro.",
     "items": [
       {
         "title": "Recomendações personalizadas",
@@ -108,7 +108,7 @@
       },
       {
         "title": "Histórico de leitura",
-        "desc": "Cada scan, cada quiz, cada recomendação — salvos em uma bela linha do tempo."
+        "desc": "Cada scan, cada quiz, cada recomendação, salvos em uma bela linha do tempo."
       },
       {
         "title": "Offline primeiro",
@@ -150,7 +150,7 @@
   "pricing": {
     "kicker": "Preços",
     "title": "Grátis para escanear. Desbloqueie mais quando precisar.",
-    "subtitle": "Comece de graça com uma cota mensal generosa de créditos. Faça upgrade quando quiser — os créditos são validados pelo servidor e não somem em silêncio.",
+    "subtitle": "Comece de graça com uma cota mensal generosa de créditos. Faça upgrade quando quiser. Os créditos são validados pelo servidor e não somem em silêncio.",
     "footnote": "Preço final exibido no app. Assinaturas renovam automaticamente, salvo cancelamento ao menos 24h antes do fim do ciclo.",
     "tiers": [
       {
@@ -198,7 +198,7 @@
   "privacy": {
     "kicker": "Privacidade por padrão",
     "title": "Sua vida de leitor continua sua.",
-    "subtitle": "O FindMyBook foi feito sobre as primitivas de privacidade da Apple — e auditado contra o Privacy Manifest da App Store.",
+    "subtitle": "O FindBook foi feito sobre as primitivas de privacidade da Apple e auditado contra o Privacy Manifest da App Store.",
     "points": [
       {
         "title": "OCR no dispositivo",
@@ -224,7 +224,7 @@
         "role": "Livreira, Paris"
       },
       {
-        "quote": "Busca por voz às 2 da manhã com criança dormindo no colo — perfeito.",
+        "quote": "Busca por voz às 2 da manhã com criança dormindo no colo. Perfeito.",
         "author": "Daniel",
         "role": "Pai de dois"
       },
@@ -257,10 +257,10 @@
       "support": "Suporte",
       "press": "Kit de imprensa"
     },
-    "copyright": "© {year} FindMyBook. Feito para leitores, em qualquer lugar."
+    "copyright": "© {year} FindBook. Feito para leitores, em qualquer lugar."
   },
   "common": {
-    "appName": "FindMyBook",
+    "appName": "FindBook",
     "downloadOnAppStore": "Baixar na App Store",
     "appStoreSubtitle": "Disponível na App Store"
   }

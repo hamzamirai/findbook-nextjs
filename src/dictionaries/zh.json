@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindMyBook — 几秒钟识别任何一本书",
+    "title": "FindBook · 几秒钟识别任何一本书",
     "description": "拍摄封面、扫描条码,或说出书名。在 iPhone、iPad、Mac、Apple Vision Pro、Apple TV 和 Apple Watch 上由 AI 驱动的图书识别。",
-    "ogAlt": "FindMyBook 应用预览"
+    "ogAlt": "FindBook 应用预览"
   },
   "navbar": {
     "howItWorks": "工作方式",
@@ -16,7 +16,7 @@
     "badge": "App Store · v1",
     "titleLead": "识别任何一本书",
     "titleHighlight": "只需几秒。",
-    "subtitle": "拍封面、扫条码,或说出书名。FindMyBook 把每一道书脊、每一张封面、每一句呢喃,都变成完美归档的阅读。",
+    "subtitle": "拍封面、扫条码,或说出书名。FindBook 把每一道书脊、每一张封面、每一句呢喃,都变成完美归档的阅读。",
     "ctaPrimary": "在 App Store 下载",
     "ctaSecondary": "看看怎么用",
     "scanLabel": "扫描中…",
@@ -39,7 +39,7 @@
   "howItWorks": {
     "kicker": "三步,毫无阻力。",
     "title": "一眼即入库。",
-    "subtitle": "FindMyBook 替你做枯燥的事 — 你只管去读。",
+    "subtitle": "FindBook 替你做枯燥的事，你只管去读。",
     "steps": [
       {
         "number": "01",
@@ -61,7 +61,7 @@
   "inputMethods": {
     "kicker": "四种入口",
     "title": "无论你怎样找一本书,我们都能找回来。",
-    "subtitle": "相机、条码、ISBN 或语音 — 哪种顺手就用哪种。",
+    "subtitle": "相机、条码、ISBN 或语音，哪种顺手就用哪种。",
     "items": [
       {
         "title": "相机扫描",
@@ -88,7 +88,7 @@
   "smartFeatures": {
     "kicker": "聪明,本来就是设计的一部分",
     "title": "不只是一个扫描器。",
-    "subtitle": "FindMyBook 学习你读什么,推荐你接下来读什么。",
+    "subtitle": "FindBook 学习你读什么,推荐你接下来读什么。",
     "items": [
       {
         "title": "个性化推荐",
@@ -108,7 +108,7 @@
       },
       {
         "title": "阅读历史",
-        "desc": "每一次扫描、每一次答题、每一条推荐 — 都保存在精美的时间轴里。"
+        "desc": "每一次扫描、每一次答题、每一条推荐，都保存在精美的时间轴里。"
       },
       {
         "title": "离线优先",
@@ -150,7 +150,7 @@
   "pricing": {
     "kicker": "价格",
     "title": "免费扫描。需要时再解锁更多。",
-    "subtitle": "从慷慨的月度积分起步,需要时随时升级 — 积分由服务器权威发放,绝不悄悄过期。",
+    "subtitle": "从慷慨的月度积分起步，需要时随时升级，积分由服务器权威发放，绝不悄悄过期。",
     "footnote": "最终价格请以应用内为准。订阅会自动续期,除非至少在周期结束前 24 小时取消。",
     "tiers": [
       {
@@ -198,7 +198,7 @@
   "privacy": {
     "kicker": "默认隐私保护",
     "title": "你的阅读人生,依然属于你。",
-    "subtitle": "FindMyBook 基于 Apple 的隐私原语构建,并按照 App Store 隐私清单接受审计。",
+    "subtitle": "FindBook 基于 Apple 的隐私原语构建,并按照 App Store 隐私清单接受审计。",
     "points": [
       {
         "title": "本地 OCR",
@@ -224,7 +224,7 @@
         "role": "书店店主,巴黎"
       },
       {
-        "quote": "凌晨两点抱着熟睡的孩子用语音搜索 — 完美。",
+        "quote": "凌晨两点抱着熟睡的孩子用语音搜索，完美。",
         "author": "Daniel",
         "role": "两个孩子的父亲"
       },
@@ -257,10 +257,10 @@
       "support": "支持",
       "press": "媒体资料"
     },
-    "copyright": "© {year} FindMyBook。为每一位读者而生。"
+    "copyright": "© {year} FindBook。为每一位读者而生。"
   },
   "common": {
-    "appName": "FindMyBook",
+    "appName": "FindBook",
     "downloadOnAppStore": "在 App Store 下载",
     "appStoreSubtitle": "App Store 上架"
   }

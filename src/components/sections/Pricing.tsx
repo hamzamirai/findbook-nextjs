@@ -27,12 +27,12 @@ export default function Pricing({ dict, locale }: { dict: any; locale: Locale })
               className={cn(
                 "relative flex flex-col rounded-3xl border p-8",
                 tier.highlight
-                  ? "border-brand-glow/40 bg-card shadow-[0_30px_80px_-30px_rgba(124,109,255,0.45)]"
+                  ? "border-brand-glow/40 bg-card shadow-[0_30px_80px_-30px_rgba(124,109,255,0.45)] dark:border-brand-gold/40 dark:shadow-[0_30px_80px_-30px_rgba(212,175,55,0.35)]"
                   : "glass-card",
               )}
             >
               {tier.highlight && (
-                <span className="absolute -top-3 start-6 rounded-full bg-gradient-to-r from-brand-glow to-brand-ink px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-white">
+                <span className="absolute -top-3 start-6 rounded-full bg-gradient-to-r from-brand-glow to-brand-ink px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-white dark:from-brand-gold dark:to-brand-gold dark:text-brand-ink">
                   {tier.tag}
                 </span>
               )}
