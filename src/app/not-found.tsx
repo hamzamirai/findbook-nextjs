@@ -1,22 +1,25 @@
-"use client";
+import LocaleRedirect from "@/components/LocaleRedirect";
+import { DEFAULT_LOCALE, LOCALES } from "@/lib/locales";
 
-import Link from "next/link";
-import { useEffect, useState } from "react";
+const LOCALE_LIST_JSON = JSON.stringify(LOCALES);
 
+// Points the "Go home" link at the locale already present in the URL, so a real
+// 404 under /fr/... sends the visitor back to /fr and not to /en.
+const homeLinkScript = `(function(){try{var s=${LOCALE_LIST_JSON};var seg=window.location.pathname.split("/").filter(Boolean)[0];if(s.indexOf(seg)!==-1){var a=document.getElementById("notfound-home");if(a){a.setAttribute("href","/"+seg);}}}catch(e){}})();`;
+
+// This page lives outside the [locale] segment, so it renders inside Next's
+// built-in root layout and must NOT declare its own <html>/<body>. Doing so
+// nests them inside the layout's and breaks hydration. Styles are inline
+// because globals.css is only loaded by the [locale] layout.
 export default function NotFound() {
-  const [locale, setLocale] = useState("en");
-
-  useEffect(() => {
-    const pathLocale = window.location.pathname.split("/")[1];
-    const validLocales = ["en", "es", "fr", "de", "it", "pt", "zh", "ja", "ko", "ar"];
-    if (validLocales.includes(pathLocale)) setLocale(pathLocale);
-  }, []);
-
   return (
-    <html lang="en">
-      <body
+    <>
+      <LocaleRedirect mode="catch-all" />
+      {/* The root layout's <body> is shared, so reset its margin from here
+          instead of rendering a nested <body> of our own. */}
+      <style dangerouslySetInnerHTML={{ __html: "body{margin:0}" }} />
+      <div
         style={{
-          margin: 0,
           minHeight: "100vh",
           display: "flex",
           alignItems: "center",
@@ -43,8 +46,9 @@ export default function NotFound() {
           <p style={{ color: "#666", marginTop: ".5rem", marginBottom: "2rem" }}>
             The page you&apos;re looking for doesn&apos;t exist.
           </p>
-          <Link
-            href={`/${locale}`}
+          <a
+            id="notfound-home"
+            href={`/${DEFAULT_LOCALE}`}
             style={{
               display: "inline-flex",
               alignItems: "center",
@@ -58,9 +62,14 @@ export default function NotFound() {
             }}
           >
             ← Go home
-          </Link>
+          </a>
         </div>
-      </body>
-    </html>
+      </div>
+      <script
+        dangerouslySetInnerHTML={{
+          __html: homeLinkScript,
+        }}
+      />
+    </>
   );
 }

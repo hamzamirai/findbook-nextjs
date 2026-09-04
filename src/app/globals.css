@@ -240,6 +240,61 @@ h1, h2, h3, h4, h5, h6 {
   background-image: var(--gradient-spine);
 }
 
+/* Editorial bookplate icons */
+.bookplate-icon {
+  display: block;
+  overflow: visible;
+  transition: transform 0.25s ease;
+}
+.bookplate-icon .bookplate-lift,
+.bookplate-icon .bookplate-twinkle,
+.bookplate-icon .bookplate-sync,
+.bookplate-icon .bookplate-pulse,
+.bookplate-icon .bookplate-scan {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.group:hover .bookplate-icon,
+.group:focus-within .bookplate-icon {
+  transform: translateY(-1px);
+}
+.group:hover .bookplate-lift,
+.group:focus-within .bookplate-lift {
+  animation: bookplate-lift 0.7s ease-out both;
+}
+.group:hover .bookplate-twinkle,
+.group:focus-within .bookplate-twinkle {
+  animation: bookplate-twinkle 0.9s ease-out both;
+}
+.group:hover .bookplate-sync,
+.group:focus-within .bookplate-sync {
+  animation: bookplate-sync 0.9s ease-out both;
+}
+.group:hover .bookplate-pulse,
+.group:focus-within .bookplate-pulse {
+  animation: bookplate-pulse 0.8s ease-out both;
+}
+.group:hover .bookplate-scan,
+.group:focus-within .bookplate-scan {
+  animation: bookplate-scan 0.8s ease-out both;
+}
+
+@keyframes bookplate-lift {
+  50% { transform: translateY(-2px) rotate(5deg); }
+}
+@keyframes bookplate-twinkle {
+  50% { transform: scale(1.12) rotate(8deg); }
+}
+@keyframes bookplate-sync {
+  50% { transform: rotate(8deg); }
+}
+@keyframes bookplate-pulse {
+  50% { transform: scale(1.22); }
+}
+@keyframes bookplate-scan {
+  50% { transform: translateX(3px); }
+}
+
 /* Phone scan */
 .scan-line {
   position: absolute;
@@ -256,8 +311,11 @@ h1, h2, h3, h4, h5, h6 {
 @media (prefers-reduced-motion: reduce) {
   .scan-line,
   .aurora-canvas::before,
-  [class*="animate-"] {
+  [class*="animate-"],
+  .bookplate-icon,
+  .bookplate-icon * {
     animation: none !important;
+    transition: none !important;
   }
   html { scroll-behavior: auto; }
 }

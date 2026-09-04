@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Camera } from "lucide-react";
+import { ScanFrameIcon } from "@/components/ui/BookplateIcons";
 
 const FALLBACK_WORDS = ["TITLE", "AUTHOR", "ISBN", "PUBLISHER"];
 
@@ -40,7 +40,7 @@ export default function ScanAnimation({
 
       <div className="absolute inset-x-6 bottom-6 z-20 rounded-2xl border border-white/15 bg-white/10 p-3 backdrop-blur-md">
         <div className="flex items-center gap-2">
-          <Camera size={14} className="text-white" />
+          <ScanFrameIcon size={17} className="text-white" />
           <span className="text-xs font-medium text-white">{scanLabel}</span>
           <span className="ms-auto inline-flex h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
         </div>

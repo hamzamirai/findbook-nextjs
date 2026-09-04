@@ -2,8 +2,8 @@
 
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { Quote } from "lucide-react";
 import { SectionHeader } from "./HowItWorks";
+import { QuoteMarkIcon } from "@/components/ui/BookplateIcons";
 
 export default function Testimonials({ dict }: { dict: any }) {
   const h = dict.testimonials;
@@ -23,7 +23,7 @@ export default function Testimonials({ dict }: { dict: any }) {
               transition={{ duration: 0.5, delay: i * 0.08 }}
               className="glass-card flex flex-col gap-5 rounded-3xl p-7"
             >
-              <Quote size={20} className="text-brand-glow" />
+              <QuoteMarkIcon size={27} className="text-brand-glow" />
               <blockquote className="text-display text-lg leading-snug text-foreground/90">
                 “{t.quote}”
               </blockquote>

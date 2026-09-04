@@ -7,7 +7,17 @@ Format: `## [version] — YYYY-MM-DD`
 
 ## [Unreleased]
 
+### Added
+- **Locale fallback for locale-less URLs.** `/privacy` and `/terms` are now real prerendered entry points that resolve the visitor's locale (saved preference, then browser language, then `en`) and forward to `/<locale>/privacy` and `/<locale>/terms`. They answer with `200` instead of `404`, so crawlers and App Store reviewers following a bare link land on real content.
+- **Catch-all locale recovery on the 404 page.** Any path whose first segment is not a supported locale is rewritten to the visitor's locale, e.g. `/privacy` and `/xx/privacy` both reach `/en/privacy` for an English visitor. Paths already under a valid locale render a genuine 404, so there is no redirect loop.
+- `src/components/LocaleRedirect.tsx`, a shared locale detection script used by the root, `/privacy`, `/terms`, and 404 pages, plus a `<noscript>` meta refresh fallback to the default locale.
+
+### Fixed
+- **Hydration mismatch on the 404 page.** `not-found.tsx` rendered its own `<html>`/`<body>`, which Next 16 nested inside its built-in root layout. `out/404.html` shipped two `<html>` and two `<body>` tags, and React reported mismatched `lang` and `style` attributes. The page now renders a plain wrapper and resets the shared body margin through a hoisted `<style>` tag.
+- Static export of `/`, `/privacy`, and `/terms` emitted HTML with no `<!DOCTYPE>` and no opening `<html>`/`<body>` tags, because those pages rendered nothing but a `<script>`. They now declare their own document shell.
+
 ### Changed
+- Removed the dead `/` to `/en/index.html` Firebase rewrite. A rewrite only fires when no static file matches, and `out/index.html` always exists, so it never applied.
 - **App renamed from FindMyBook to FindBook** across all UI copy, metadata, and localization dictionaries (all 10 locales). `localStorage` keys `findmybook-theme` and `findmybook_locale` renamed to `findbook-theme` and `findbook_locale`. Domain (`findmybook.app`), Firebase hosting site (`findmybook-aiscanner`), and the App Store URL remain unchanged.
 
 ---

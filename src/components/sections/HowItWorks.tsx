@@ -2,10 +2,10 @@
 
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { Camera, Cpu, CloudCog } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { CloudSyncIcon, OcrPageIcon, ScanFrameIcon } from "@/components/ui/BookplateIcons";
 
-const ICONS = [Camera, Cpu, CloudCog];
+const STEP_ICONS = [ScanFrameIcon, OcrPageIcon, CloudSyncIcon];
 
 export default function HowItWorks({ dict }: { dict: any }) {
   const h = dict.howItWorks;
@@ -18,7 +18,7 @@ export default function HowItWorks({ dict }: { dict: any }) {
 
         <ol className="mt-16 grid gap-6 md:grid-cols-3">
           {h.steps.map((step: any, i: number) => {
-            const Icon = ICONS[i] ?? Camera;
+            const Icon = STEP_ICONS[i] ?? ScanFrameIcon;
             return (
               <motion.li
                 key={step.number}
@@ -26,7 +26,7 @@ export default function HowItWorks({ dict }: { dict: any }) {
                 animate={inView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.5, delay: i * 0.12 }}
                 className={cn(
-                  "glass-card relative flex flex-col gap-5 rounded-3xl p-7",
+                  "glass-card group relative flex flex-col gap-5 rounded-3xl p-7",
                   "hover:-translate-y-1 transition-transform duration-300",
                 )}
               >
@@ -35,7 +35,7 @@ export default function HowItWorks({ dict }: { dict: any }) {
                     {step.number}
                   </span>
                   <span className="grid h-10 w-10 place-items-center rounded-2xl bg-brand-glow/10 text-brand-glow">
-                    <Icon size={18} />
+                    <Icon size={23} />
                   </span>
                 </div>
                 <div>

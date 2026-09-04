@@ -2,12 +2,17 @@
 
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { Camera, Barcode, Hash, Mic } from "lucide-react";
 import { SectionHeader } from "./HowItWorks";
 import DeviceFrame from "@/components/ui/DeviceFrame";
 import ScanAnimation from "@/components/ui/ScanAnimation";
+import {
+  BarcodeSearchIcon,
+  ScanFrameIcon,
+  TextSearchIcon,
+  VoiceSearchIcon,
+} from "@/components/ui/BookplateIcons";
 
-const ICONS = [Camera, Barcode, Hash, Mic];
+const INPUT_ICONS = [ScanFrameIcon, BarcodeSearchIcon, TextSearchIcon, VoiceSearchIcon];
 
 export default function InputMethods({ dict }: { dict: any }) {
   const h = dict.inputMethods;
@@ -36,7 +41,7 @@ export default function InputMethods({ dict }: { dict: any }) {
           >
             <div className="ms-auto max-w-sm space-y-3 text-end">
               <span className="inline-flex items-center gap-2 rounded-full border border-brand-glow/30 bg-brand-glow/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-brand-glow dark:border-brand-gold/30 dark:bg-brand-gold/10 dark:text-brand-gold">
-                <Camera size={12} /> {h.items?.[0]?.tag ?? "Camera"}
+                <ScanFrameIcon size={15} /> {h.items?.[0]?.tag ?? "Camera"}
               </span>
               <h3 className="text-display text-2xl font-semibold tracking-tight">
                 {h.items?.[0]?.title ?? "Point and scan"}
@@ -134,17 +139,17 @@ export default function InputMethods({ dict }: { dict: any }) {
         {/* 4-card grid below */}
         <div className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {h.items.map((item: any, i: number) => {
-            const Icon = ICONS[i] ?? Camera;
+            const Icon = INPUT_ICONS[i] ?? ScanFrameIcon;
             return (
               <motion.div
                 key={item.title}
                 initial={{ opacity: 0, y: 18 }}
                 animate={inView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.5, delay: i * 0.08 }}
-                className="glass-card relative flex flex-col gap-5 overflow-hidden rounded-3xl p-6"
+                className="glass-card group relative flex flex-col gap-5 overflow-hidden rounded-3xl p-6"
               >
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-brand-glow/10 text-brand-glow">
-                  <Icon size={22} />
+                  <Icon size={27} />
                 </span>
                 <div>
                   <h3 className="text-display text-xl font-semibold tracking-tight">{item.title}</h3>
@@ -165,4 +170,3 @@ export default function InputMethods({ dict }: { dict: any }) {
     </section>
   );
 }
-
