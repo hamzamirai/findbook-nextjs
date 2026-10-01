@@ -7,6 +7,11 @@ Format: `## [version] — YYYY-MM-DD`
 
 ## [Unreleased]
 
+### Changed
+- Updated the shared support contact email to `hamzachaouki23@gmail.com`.
+- Updated all app download CTAs to point to the live App Store listing at `https://apps.apple.com/us/app/id6747615982`.
+- **PageSpeed performance pass (mobile 85 to 95, desktop 100).** Hero text and the front phone now paint from static HTML instead of waiting for framer-motion to fade them in. Screenshots, phone frame and app icon are resized WebP (about 1 MB of PNG down to about 235 KB). framer-motion loads through `LazyMotion` (`MotionProvider`) and the hero no longer uses it. Removed the non-composited `background-position` and blur-filter animations. Firebase Hosting now sends long `immutable` cache headers for `_next/static`, `/screens` and `/icons`. Added a modern `browserslist`.
+
 ### Added
 - **Locale fallback for locale-less URLs.** `/privacy` and `/terms` are now real prerendered entry points that resolve the visitor's locale (saved preference, then browser language, then `en`) and forward to `/<locale>/privacy` and `/<locale>/terms`. They answer with `200` instead of `404`, so crawlers and App Store reviewers following a bare link land on real content.
 - **Catch-all locale recovery on the 404 page.** Any path whose first segment is not a supported locale is rewritten to the visitor's locale, e.g. `/privacy` and `/xx/privacy` both reach `/en/privacy` for an English visitor. Paths already under a valid locale render a genuine 404, so there is no redirect loop.

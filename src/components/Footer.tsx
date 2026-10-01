@@ -3,6 +3,7 @@ import Image from "next/image";
 import LanguageSelector from "./LanguageSelector";
 import ThemeToggle from "./ThemeToggle";
 import type { Locale } from "@/lib/locales";
+import { SUPPORT_EMAIL } from "@/lib/utils";
 
 export default function Footer({ dict, locale }: { dict: any; locale: Locale }) {
   const f = dict.footer;
@@ -19,7 +20,7 @@ export default function Footer({ dict, locale }: { dict: any; locale: Locale }) 
     { href: `/${locale}/terms`, label: f.links.terms },
   ];
   const company = [
-    { href: `mailto:support@findmybook.app`, label: f.links.support },
+    { href: `mailto:${SUPPORT_EMAIL}`, label: f.links.support },
     { href: `/${locale}#press`, label: f.links.press },
   ];
 
@@ -30,7 +31,7 @@ export default function Footer({ dict, locale }: { dict: any; locale: Locale }) 
           <div>
             <Link href={`/${locale}`} className="inline-flex items-center gap-2">
               <Image
-                src="/icons/findmybook-icon.png"
+                src="/icons/findmybook-icon.webp"
                 alt={dict.common.appName}
                 width={32}
                 height={32}

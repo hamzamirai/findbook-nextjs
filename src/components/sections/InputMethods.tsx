@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { m as motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { SectionHeader } from "./HowItWorks";
 import DeviceFrame from "@/components/ui/DeviceFrame";
@@ -109,7 +109,7 @@ export default function InputMethods({ dict }: { dict: any }) {
           >
             <DeviceFrame
               size="sm"
-              screenshot="/screens/book-details.png"
+              screenshot="/screens/book-details.webp"
               alt={h.bookDetailsLabel ?? "Book details"}
             />
             <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-border bg-background/80 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-foreground/70 backdrop-blur">
@@ -127,7 +127,7 @@ export default function InputMethods({ dict }: { dict: any }) {
           >
             <DeviceFrame
               size="sm"
-              screenshot="/screens/next-read.png"
+              screenshot="/screens/next-read.webp"
               alt={h.nextReadLabel ?? "Next read"}
             />
             <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-border bg-background/80 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-foreground/70 backdrop-blur">

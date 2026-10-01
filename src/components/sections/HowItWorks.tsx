@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { m as motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { cn } from "@/lib/utils";
 import { CloudSyncIcon, OcrPageIcon, ScanFrameIcon } from "@/components/ui/BookplateIcons";

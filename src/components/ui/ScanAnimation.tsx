@@ -24,8 +24,6 @@ export default function ScanAnimation({
         style={{
           backgroundImage:
             "linear-gradient(135deg, transparent 0%, rgba(255,255,255,0.18) 35%, transparent 70%)",
-          backgroundSize: "200% 200%",
-          animation: "gradient-shift 6s ease infinite",
         }}
       />
       <div className="absolute inset-x-0 top-0 z-20 px-6 pt-14">

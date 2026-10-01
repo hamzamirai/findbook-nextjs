@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, m as motion } from "framer-motion";
 import LanguageSelector from "./LanguageSelector";
 import ThemeToggle from "./ThemeToggle";
 import { APP_STORE_URL } from "@/lib/utils";
@@ -28,7 +28,7 @@ export default function Navbar({ dict, locale }: { dict: any; locale: Locale }) 
         <div className="mx-auto flex h-14 max-w-7xl items-center justify-between px-5 sm:px-8">
           <Link href={`/${locale}`} className="flex items-center gap-2">
             <Image
-              src="/icons/findmybook-icon.png"
+              src="/icons/findmybook-icon.webp"
               alt={dict.common.appName}
               width={32}
               height={32}
@@ -70,7 +70,7 @@ export default function Navbar({ dict, locale }: { dict: any; locale: Locale }) 
             aria-label={dict.common.appName}
           >
             <Image
-              src="/icons/findmybook-icon.png"
+              src="/icons/findmybook-icon.webp"
               alt={dict.common.appName}
               width={36}
               height={36}

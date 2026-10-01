@@ -61,7 +61,7 @@ export default function DeviceFrame(props: Props) {
 
       {/* Frame on top */}
       <Image
-        src="/screens/iphone-frame.png"
+        src="/screens/iphone-frame.webp"
         alt=""
         fill
         sizes={`${w}px`}

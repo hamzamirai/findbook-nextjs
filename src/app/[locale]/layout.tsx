@@ -3,6 +3,7 @@ import "../globals.css";
 import { ThemeProvider } from "@/contexts/ThemeContext";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import MotionProvider from "@/components/MotionProvider";
 import { getDictionary } from "@/lib/dictionaries";
 import { LOCALES, isRtlLocale, type Locale } from "@/lib/locales";
 
@@ -77,11 +78,13 @@ export default async function LocaleLayout({
       </head>
       <body suppressHydrationWarning>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem storageKey="findbook-theme">
-          <div className="flex min-h-screen flex-col">
-            <Navbar dict={dict} locale={locale as Locale} />
-            <main className="flex-grow">{children}</main>
-            <Footer dict={dict} locale={locale as Locale} />
-          </div>
+          <MotionProvider>
+            <div className="flex min-h-screen flex-col">
+              <Navbar dict={dict} locale={locale as Locale} />
+              <main className="flex-grow">{children}</main>
+              <Footer dict={dict} locale={locale as Locale} />
+            </div>
+          </MotionProvider>
         </ThemeProvider>
       </body>
     </html>

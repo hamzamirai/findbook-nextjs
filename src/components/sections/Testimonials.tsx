@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { m as motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { SectionHeader } from "./HowItWorks";
 import { QuoteMarkIcon } from "@/components/ui/BookplateIcons";
@@ -29,7 +29,7 @@ export default function Testimonials({ dict }: { dict: any }) {
               </blockquote>
               <figcaption className="mt-auto flex items-center gap-3">
                 <span
-                  className="grid h-9 w-9 place-items-center rounded-full text-sm font-semibold text-white animate-gradient-shift"
+                  className="grid h-9 w-9 place-items-center rounded-full text-sm font-semibold text-white"
                   style={{
                     backgroundImage:
                       "linear-gradient(135deg, #7c6dff 0%, #181349 50%, #d4af37 100%)",

@@ -61,6 +61,7 @@
   --animate-float-slow: float-slow 9s ease-in-out infinite;
   --animate-gradient-shift: gradient-shift 8s ease infinite;
   --animate-spotlight: spotlight 14s ease-in-out infinite alternate;
+  --animate-fade-in: fade-in 0.7s ease-out 0.2s both;
 
   @keyframes scan-line {
     0% { transform: translateY(0%); opacity: 0; }
@@ -84,6 +85,10 @@
   @keyframes gradient-shift {
     0%, 100% { background-position: 0% 50%; }
     50% { background-position: 100% 50%; }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
   }
   @keyframes spotlight {
     0%, 100% { transform: translate(0, 0) scale(1); }
@@ -133,7 +138,7 @@ h1, h2, h3, h4, h5, h6 {
     radial-gradient(ellipse 60% 50% at 20% 10%, rgba(124, 109, 255, 0.18), transparent 60%),
     radial-gradient(ellipse 40% 40% at 80% 20%, rgba(212, 175, 55, 0.12), transparent 65%),
     radial-gradient(ellipse 50% 60% at 50% 90%, rgba(124, 109, 255, 0.14), transparent 60%);
-  filter: blur(60px);
+  will-change: transform;
   animation: aurora-drift 18s ease-in-out infinite alternate;
 }
 .dark .aurora-canvas::before {
@@ -233,7 +238,6 @@ h1, h2, h3, h4, h5, h6 {
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: gradient-shift 8s ease infinite;
 }
 
 .bg-gradient-spine {
