@@ -1,4 +1,5 @@
 import { getDictionary } from "@/lib/dictionaries";
+import { SUPPORT_EMAIL } from "@/lib/utils";
 
 export default async function PrivacyPage({
   params,
@@ -37,7 +38,7 @@ export default async function PrivacyPage({
       </p>
 
       <p className="text-xs text-muted-foreground">
-        For questions, write to <a href="mailto:support@findmybook.app">support@findmybook.app</a>.
+        For questions, write to <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
       </p>
     </article>
   );

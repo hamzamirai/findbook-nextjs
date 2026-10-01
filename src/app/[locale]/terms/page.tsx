@@ -1,4 +1,5 @@
 import { getDictionary } from "@/lib/dictionaries";
+import { SUPPORT_EMAIL } from "@/lib/utils";
 
 export default async function TermsPage({
   params,
@@ -36,7 +37,7 @@ export default async function TermsPage({
       </p>
 
       <p className="text-xs text-muted-foreground">
-        Updated 2026-05-08. Contact <a href="mailto:support@findmybook.app">support@findmybook.app</a>.
+        Updated 2026-05-08. Contact <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
       </p>
     </article>
   );
