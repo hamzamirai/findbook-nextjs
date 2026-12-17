@@ -1,6 +1,6 @@
 @AGENTS.md
 
-# FindBook Landing Page — Claude Notes
+# Find Book Landing Page — Claude Notes
 
 ## Project basics
 
@@ -31,12 +31,16 @@ Locales: `en ar de es fr it ja ko pt zh` — defined in `src/lib/locales.ts`.
 
 With `output: 'export'` + Turbopack, `generateStaticParams` must be exported from **both** `[locale]/layout.tsx` and `[locale]/page.tsx`. The layout alone is not enough — Turbopack requires it on the page too.
 
-## OG metadata
+## SEO
 
-`generateMetadata` in `[locale]/layout.tsx` sets:
-- `alternates.languages` for all 10 locales + `x-default → /en`
-- `metadataBase: https://findmybook.app`
-- OG image: `/og-image.png` (1024×1024, square icon — Twitter card `summary`)
+- The live domain is `https://findbook.app`. It is defined once as `SITE_URL` in `src/lib/utils.ts`. `findmybook.app` does not resolve; never hardcode a host
+- Brand is written "Find Book" (two words), matching the App Store name
+- `src/lib/seo.ts` builds page metadata (`pageMetadata`: canonical, hreflang for all 10 locales + `x-default`, Open Graph, Twitter, Smart App Banner) and JSON-LD (`appJsonLd`, `faqJsonLd`)
+- Every page under `[locale]/` exports its own `generateMetadata` through `pageMetadata`, so each has its own canonical
+- OG image: `/og-image.webp` (1200×630), Twitter card `summary_large_image`
+- Prices, credit figures and platform names in the dictionaries must match the app. Source: `FindMyBook/Docs/Description/README.md`. Shipped platforms are iPhone, iPad, Mac and Vision Pro only
+- No testimonials, ratings or download counts until real App Store reviews exist. No `aggregateRating` in JSON-LD
+- The app links to `/{locale}/support`, `/{locale}/privacy` and `/{locale}/terms`. These routes must keep existing
 
 ## Favicon assets (all in `public/`)
 
@@ -44,7 +48,7 @@ With `output: 'export'` + Turbopack, `generateStaticParams` must be exported fro
 |---|---|---|
 | `favicon.png` | 64×64 | Browser tab |
 | `apple-touch-icon.png` | 180×180 | iOS home screen |
-| `og-image.png` | 1024×1024 | Link preview (WhatsApp, iMessage, etc.) |
+| `og-image.webp` | 1200×630 | Link preview (WhatsApp, iMessage, etc.) |
 
 Source: iOS `BookScannerIcon.png` (1024×1024). Regenerate with:
 ```bash

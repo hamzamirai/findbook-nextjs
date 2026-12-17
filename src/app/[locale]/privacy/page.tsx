@@ -1,5 +1,28 @@
+import type { Metadata } from "next";
 import { getDictionary } from "@/lib/dictionaries";
-import { SUPPORT_EMAIL } from "@/lib/utils";
+import { LOCALES } from "@/lib/locales";
+import { pageMetadata } from "@/lib/seo";
+import { APP_NAME, SUPPORT_EMAIL } from "@/lib/utils";
+
+export function generateStaticParams() {
+  return LOCALES.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const dict = await getDictionary(locale);
+  return pageMetadata({
+    locale,
+    path: "/privacy",
+    title: `${dict.footer.links.privacy} · ${APP_NAME}`,
+    description: dict.meta.description,
+    ogAlt: dict.meta.ogAlt,
+  });
+}
 
 export default async function PrivacyPage({
   params,
@@ -13,7 +36,7 @@ export default async function PrivacyPage({
     <article className="mx-auto max-w-3xl px-6 py-32 prose prose-neutral dark:prose-invert sm:px-8">
       <h1 className="text-display">{dict.footer.links.privacy}</h1>
       <p className="text-foreground/70">
-        FindBook is built around Apple&apos;s privacy primitives. This document outlines what we collect,
+        Find Book is built around Apple&apos;s privacy primitives. This document outlines what we collect,
         why, and how to control it. The full privacy details are also declared in
         <code> PrivacyInfo.xcprivacy</code> on every Apple platform target we ship.
       </p>

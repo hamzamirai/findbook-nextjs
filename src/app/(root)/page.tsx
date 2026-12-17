@@ -1,25 +1,28 @@
 import type { Metadata } from "next";
 import LocaleRedirect from "@/components/LocaleRedirect";
+import { SITE_URL } from "@/lib/utils";
+
+const TITLE = "Find Book: AI Book Scanner and Book Identifier";
+const DESCRIPTION =
+  "Scan a book cover, spine or ISBN barcode and Find Book identifies it in seconds. A private home library for iPhone, iPad, Mac and Apple Vision Pro.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://findmybook-aiscanner.web.app"),
-  title: "FindBook – AI Book Scanner",
-  description:
-    "Scan any book cover with your camera. FindBook instantly identifies it and adds it to your personal library.",
+  metadataBase: new URL(SITE_URL),
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: `${SITE_URL}/en` },
   openGraph: {
-    title: "FindBook – AI Book Scanner",
-    description:
-      "Scan any book cover with your camera. FindBook instantly identifies it and adds it to your personal library.",
-    url: "https://findmybook-aiscanner.web.app/",
-    siteName: "FindBook",
+    title: TITLE,
+    description: DESCRIPTION,
+    url: `${SITE_URL}/`,
+    siteName: "Find Book",
     type: "website",
-    images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "FindBook app" }],
+    images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "Find Book app" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "FindBook – AI Book Scanner",
-    description:
-      "Scan any book cover with your camera. FindBook instantly identifies it and adds it to your personal library.",
+    title: TITLE,
+    description: DESCRIPTION,
     images: ["/og-image.webp"],
   },
 };

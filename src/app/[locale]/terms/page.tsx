@@ -1,5 +1,28 @@
+import type { Metadata } from "next";
 import { getDictionary } from "@/lib/dictionaries";
-import { SUPPORT_EMAIL } from "@/lib/utils";
+import { LOCALES } from "@/lib/locales";
+import { pageMetadata } from "@/lib/seo";
+import { APP_NAME, SUPPORT_EMAIL } from "@/lib/utils";
+
+export function generateStaticParams() {
+  return LOCALES.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const dict = await getDictionary(locale);
+  return pageMetadata({
+    locale,
+    path: "/terms",
+    title: `${dict.footer.links.terms} · ${APP_NAME}`,
+    description: dict.meta.description,
+    ogAlt: dict.meta.ogAlt,
+  });
+}
 
 export default async function TermsPage({
   params,
@@ -13,7 +36,7 @@ export default async function TermsPage({
     <article className="mx-auto max-w-3xl px-6 py-32 prose prose-neutral dark:prose-invert sm:px-8">
       <h1 className="text-display">{dict.footer.links.terms}</h1>
       <p className="text-foreground/70">
-        These terms govern your use of the FindBook iOS / iPadOS / macOS / visionOS / tvOS / watchOS
+        These terms govern your use of the Find Book iOS / iPadOS / macOS / visionOS
         application and any related online services.
       </p>
 
@@ -32,7 +55,7 @@ export default async function TermsPage({
 
       <h2>Acceptable use</h2>
       <p>
-        Don&apos;t use FindBook to scan or distribute copyrighted content you don&apos;t have rights to.
+        Don&apos;t use Find Book to scan or distribute copyrighted content you don&apos;t have rights to.
         Don&apos;t attempt to reverse-engineer the app, scrape the AI provider responses, or abuse rate limits.
       </p>
 

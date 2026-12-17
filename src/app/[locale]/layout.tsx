@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import MotionProvider from "@/components/MotionProvider";
 import { getDictionary } from "@/lib/dictionaries";
 import { LOCALES, isRtlLocale, type Locale } from "@/lib/locales";
+import { appJsonLd, jsonLdScript, pageMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -20,40 +21,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const dict = await getDictionary(locale);
-  const url = `https://findmybook.app/${locale}`;
-  const languages: Record<string, string> = Object.fromEntries(
-    LOCALES.map((l) => [l, `https://findmybook.app/${l}`]),
-  );
-  languages["x-default"] = `https://findmybook.app/en`;
-
-  return {
-    metadataBase: new URL("https://findmybook.app"),
+  return pageMetadata({
+    locale,
+    path: "",
     title: dict.meta.title,
     description: dict.meta.description,
-    alternates: {
-      canonical: url,
-      languages,
-    },
-    openGraph: {
-      title: dict.meta.title,
-      description: dict.meta.description,
-      url,
-      siteName: "FindBook",
-      locale,
-      type: "website",
-      images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: dict.meta.ogAlt }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: dict.meta.title,
-      description: dict.meta.description,
-      images: ["/og-image.webp"],
-    },
-    icons: {
-      icon: "/favicon.png",
-      apple: "/apple-touch-icon.png",
-    },
-  };
+    ogAlt: dict.meta.ogAlt,
+  });
 }
 
 export default async function LocaleLayout({
@@ -75,6 +49,10 @@ export default async function LocaleLayout({
     <html lang={locale} dir={isRtl ? "rtl" : "ltr"} suppressHydrationWarning className="scroll-smooth">
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLdScript(appJsonLd(dict, locale)) }}
+        />
       </head>
       <body suppressHydrationWarning>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem storageKey="findbook-theme">
