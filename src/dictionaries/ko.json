@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindBook · 어떤 책이든 몇 초 만에 식별",
-    "description": "표지를 찍거나 바코드를 스캔하고, 제목을 말하세요. iPhone, iPad, Mac, Apple Vision Pro, Apple TV, Apple Watch에서 동작하는 AI 도서 식별 앱.",
-    "ogAlt": "FindBook 앱 미리보기"
+    "title": "Find Book: AI 책 스캐너와 도서 식별",
+    "description": "표지, 책등 또는 ISBN 바코드를 스캔하면 Find Book이 몇 초 만에 책을 알아냅니다. iPhone, iPad, Mac, Apple Vision Pro에서 쓰는 나만의 서재와 책장 정리 앱.",
+    "ogAlt": "Find Book 앱 미리보기"
   },
   "navbar": {
     "howItWorks": "사용 방법",
@@ -14,16 +14,19 @@
   },
   "hero": {
     "badge": "App Store · v1",
-    "titleLead": "어떤 책이든",
-    "titleHighlight": "몇 초 만에 식별.",
-    "subtitle": "표지를 찍고, 바코드를 스캔하거나 제목을 말하세요. FindBook은 모든 책등, 모든 표지, 모든 속삭임을 완벽하게 정리된 한 권으로 바꿔드립니다.",
+    "titleLead": "AI 책 스캐너로",
+    "titleHighlight": "어떤 책이든 알아냅니다.",
+    "subtitle": "표지를 찍고, 바코드를 스캔하거나 제목을 말하세요. Find Book은 모든 책등, 모든 표지, 모든 속삭임을 완벽하게 정리된 한 권으로 바꿔드립니다.",
     "ctaPrimary": "App Store에서 받기",
     "ctaSecondary": "사용 방법 보기",
     "scanLabel": "스캔 중…",
     "wordTitle": "제목",
     "wordAuthor": "저자",
     "wordISBN": "ISBN",
-    "wordPublisher": "출판사"
+    "wordPublisher": "출판사",
+    "deviceAltHistory": "Find Book의 스캔 기록",
+    "deviceAltHome": "Find Book 홈 화면",
+    "deviceAltTopList": "Find Book의 인기 도서 목록"
   },
   "trust": {
     "platformsLine": "모든 Apple 기기를 위해.",
@@ -31,15 +34,13 @@
       "iPhone",
       "iPad",
       "Mac",
-      "Vision Pro",
-      "Apple TV",
-      "Apple Watch"
+      "Vision Pro"
     ]
   },
   "howItWorks": {
     "kicker": "3단계, 막힘 없이.",
     "title": "한눈에 서재로.",
-    "subtitle": "지루한 일은 FindBook이 처리합니다. 당신은 다시 읽기만 하면 됩니다.",
+    "subtitle": "지루한 일은 Find Book이 처리합니다. 당신은 다시 읽기만 하면 됩니다.",
     "steps": [
       {
         "number": "01",
@@ -54,7 +55,7 @@
       {
         "number": "03",
         "title": "어디서나 동기화",
-        "desc": "서재는 iCloud에 살아 있습니다. iPhone, Mac, Vision Pro, Apple Watch까지 이어서 사용하세요."
+        "desc": "서재는 iPhone, iPad, Mac, Apple Vision Pro 사이에서 동기화됩니다."
       }
     ]
   },
@@ -65,7 +66,7 @@
     "items": [
       {
         "title": "카메라 스캔",
-        "desc": "기기 내 Vision OCR이 표지에서 제목·저자·판본을 바로 읽어냅니다. 클라우드 업로드가 필요 없습니다.",
+        "desc": "기기 내 텍스트 인식이 표지를 읽고, AI가 제목, 저자, 판, ISBN을 채웁니다.",
         "tag": "OCR · 온디바이스"
       },
       {
@@ -88,7 +89,7 @@
   "smartFeatures": {
     "kicker": "본디 똑똑한",
     "title": "단순한 스캐너 그 이상.",
-    "subtitle": "FindBook은 당신이 읽는 것을 배우고, 다음 한 권을 제안합니다.",
+    "subtitle": "Find Book은 당신이 읽는 것을 배우고, 다음 한 권을 제안합니다.",
     "items": [
       {
         "title": "맞춤 추천",
@@ -111,14 +112,14 @@
         "desc": "모든 스캔, 모든 퀴즈, 모든 추천. 아름다운 타임라인으로 저장됩니다."
       },
       {
-        "title": "오프라인 우선",
-        "desc": "OCR은 기기에서 실행. 비행기, 지하철, 신호 없는 곳에서도 정리할 수 있습니다."
+        "title": "오프라인 서재",
+        "desc": "서재는 기기에 저장되므로 신호가 없어도 볼 수 있습니다. 새 책을 식별하려면 연결이 필요합니다."
       }
     ]
   },
   "platforms": {
     "kicker": "하나의 서재. 모든 화면.",
-    "title": "여섯 개의 Apple 플랫폼에서 네이티브.",
+    "title": "iPhone, iPad, Mac, Vision Pro 네이티브 지원.",
     "subtitle": "각 기기 고유의 제스처와 시선, 몰입감에 맞춰 다듬었습니다.",
     "items": [
       {
@@ -135,78 +136,67 @@
       },
       {
         "name": "Vision Pro",
-        "desc": "공간 속에서 서재를 거닐어 보세요."
-      },
-      {
-        "name": "Apple TV",
-        "desc": "거실에서 즐기는 독서 라이프."
-      },
-      {
-        "name": "Apple Watch",
-        "desc": "손목에서 한눈에 다음 책 추천."
+        "desc": "원하는 곳에 둘 수 있는 큰 창에서 서재를 봅니다."
       }
     ]
   },
   "pricing": {
     "kicker": "가격",
-    "title": "스캔은 무료. 필요할 때 더 풀어쓰세요.",
-    "subtitle": "넉넉한 월간 크레딧으로 시작하세요. 업그레이드는 언제든지. 크레딧은 서버에서 보증되며 조용히 사라지지 않습니다.",
-    "footnote": "최종 가격은 앱에서 확인하세요. 구독은 기간 종료 24시간 전 이전에 해지하지 않으면 자동 갱신됩니다.",
+    "title": "무료로 시작하고, 필요할 때 구독하세요.",
+    "subtitle": "새 계정에는 무료 크레딧 5개를 드립니다. 표지 스캔은 0.5 크레딧이고 바코드 조회는 무료입니다.",
+    "footnote": "크레딧 팩은 150 크레딧에 $1.99부터. 가격은 USD 기준이며 App Store에 현지 가격이 표시됩니다. 구독은 기간 종료 최소 24시간 전에 해지하지 않으면 자동으로 갱신됩니다.",
     "tiers": [
       {
         "name": "무료",
         "tag": "시작하기",
-        "price": "₩0",
-        "period": "영구",
+        "price": "$0",
+        "period": "",
         "features": [
-          "매일 카메라 + 바코드 스캔",
-          "ISBN 검색",
-          "개인 서재 + 기록",
-          "iCloud 동기화"
+          "시작할 때 무료 크레딧 5개",
+          "ISBN 바코드 조회 무료",
+          "개인 서재와 기록"
         ],
         "cta": "다운로드"
       },
       {
-        "name": "크레딧 팩",
-        "tag": "사용한 만큼",
-        "price": "₩2,500부터",
-        "period": "1회 결제",
+        "name": "Plus",
+        "tag": "독자용",
+        "price": "$7.99",
+        "period": "/월, 또는 연 $69.99",
         "features": [
-          "언제든지 충전",
-          "AI 추천",
-          "음성 검색",
-          "퀴즈 미니 게임"
+          "매달 300 크레딧",
+          "추천, 퀴즈, 인기 목록",
+          "기기 간 동기화"
         ],
-        "cta": "크레딧 구매",
+        "cta": "Plus 구독",
         "highlight": true
       },
       {
         "name": "Pro",
-        "tag": "전체 이용",
-        "price": "₩6,500",
-        "period": "/월",
+        "tag": "수집가용",
+        "price": "$14.99",
+        "period": "/월, 또는 연 $129.99",
         "features": [
-          "추천 무제한",
-          "더 높은 일일 스캔 한도",
-          "AI 우선 라우팅",
-          "이후 모든 Pro 기능"
+          "매달 600 크레딧",
+          "Plus의 모든 기능",
+          "가장 높은 사용 한도"
         ],
-        "cta": "Pro 시작"
+        "cta": "Pro 구독"
       }
     ]
   },
   "privacy": {
     "kicker": "기본값이 프라이버시",
     "title": "당신의 독서 인생은 당신의 것.",
-    "subtitle": "FindBook은 Apple의 프라이버시 프리미티브 위에 만들어졌으며, App Store 프라이버시 매니페스트에 따라 검증되었습니다.",
+    "subtitle": "Find Book이 수집하는 내용은 Apple 개인정보 매니페스트와 App Store 개인정보 라벨에 명시되어 있습니다.",
     "points": [
       {
-        "title": "온디바이스 OCR",
-        "desc": "표지 텍스트 인식은 Apple Vision 프레임워크로 기기에서 처리됩니다. 사진을 업로드하지 않습니다."
+        "title": "기기 내 텍스트 인식",
+        "desc": "표지의 글자는 먼저 기기에서 읽습니다. 책을 식별할 때는 AI 서비스를 사용하며, 그 텍스트와 필요한 경우 사진이 전달됩니다."
       },
       {
-        "title": "Apple 프라이버시 매니페스트",
-        "desc": "모든 도메인, 데이터 유형, 목적을 모든 플랫폼의 PrivacyInfo.xcprivacy에 선언했습니다."
+        "title": "광고 없음",
+        "desc": "앱에 광고 SDK도 광고 네트워크도 없습니다."
       },
       {
         "title": "GDPR 데이터 내보내기",
@@ -214,24 +204,33 @@
       }
     ]
   },
-  "testimonials": {
-    "kicker": "독자에게 사랑받는",
-    "title": "사람들의 한마디.",
+  "faq": {
+    "kicker": "자주 묻는 질문",
+    "title": "책 스캔에 대한 질문",
     "items": [
       {
-        "quote": "일요일 하루에 200권을 스캔했어요. 그 전엔 컬렉션이 미스터리였죠.",
-        "author": "Léa",
-        "role": "서점원, 파리"
+        "q": "표지로 책을 어떻게 식별하나요?",
+        "a": "Find Book을 열고 카메라를 표지, 책등 또는 속표지에 맞춘 뒤 촬영하세요. 앱이 글자를 읽고 AI가 제목, 저자, 출판사, 출간 연도, ISBN을 알려 줍니다."
       },
       {
-        "quote": "새벽 2시, 잠든 아이를 안고 음성 검색. 최고예요.",
-        "author": "Daniel",
-        "role": "두 아이의 부모"
+        "q": "바코드가 없는 책도 스캔할 수 있나요?",
+        "a": "네. AI 책 스캐너가 바로 그런 책을 위한 기능입니다. 오래된 문고본, 손상된 커버, 바코드 이전에 인쇄된 판도 됩니다."
       },
       {
-        "quote": "Vision Pro 뷰는 정말 아름다워요. 제 책장의 박물관 같달까.",
-        "author": "Akira",
-        "role": "디자이너, 도쿄"
+        "q": "ISBN 바코드 스캐너가 있나요?",
+        "a": "있습니다. 뒤표지의 바코드를 스캔하면 ISBN으로 책을 조회합니다. 바코드 조회에는 크레딧이 들지 않습니다."
+      },
+      {
+        "q": "Find Book은 무료인가요?",
+        "a": "다운로드는 무료이고 새 계정에는 크레딧 5개가 제공됩니다. 표지 스캔은 0.5 크레딧입니다. Plus와 Pro 구독은 매달 크레딧을 제공합니다."
+      },
+      {
+        "q": "어떤 기기에서 쓸 수 있나요?",
+        "a": "iPhone, iPad, Mac, Apple Vision Pro입니다. 구독하면 서재가 기기 간에 동기화됩니다."
+      },
+      {
+        "q": "집에 있는 책을 정리할 수 있나요?",
+        "a": "네. 식별한 책은 즐겨찾기와 기록과 함께 책장에 저장할 수 있어 도서 목록과 독서 기록 앱으로도 쓸 수 있습니다."
       }
     ]
   },
@@ -242,7 +241,7 @@
     "secondary": "기능 보기"
   },
   "footer": {
-    "tagline": "모든 Apple 기기를 위한 AI 도서 카탈로거.",
+    "tagline": "iPhone, iPad, Mac, Vision Pro를 위한 AI 책 스캐너와 나만의 서재.",
     "product": "프로덕트",
     "company": "회사",
     "legal": "법적 고지",
@@ -255,13 +254,19 @@
       "privacy": "개인정보 처리방침",
       "terms": "이용 약관",
       "support": "지원",
-      "press": "프레스 키트"
+      "faq": "자주 묻는 질문"
     },
-    "copyright": "© {year} FindBook. 어디에서나 책을 사랑하는 모두를 위해."
+    "copyright": "© {year} Find Book. 어디에서나 책을 사랑하는 모두를 위해."
   },
   "common": {
-    "appName": "FindBook",
+    "appName": "Find Book",
     "downloadOnAppStore": "App Store에서 받기",
     "appStoreSubtitle": "App Store에서 이용 가능"
+  },
+  "support": {
+    "title": "지원",
+    "intro": "궁금한 점이 있거나 스캔 또는 구독에 문제가 있나요? 메일을 보내 주시면 이메일로 답변드립니다.",
+    "email": "지원팀에 메일 보내기",
+    "faq": "자주 묻는 질문 보기"
   }
 }

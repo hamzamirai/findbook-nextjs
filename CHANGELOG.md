@@ -7,7 +7,25 @@ Format: `## [version] — YYYY-MM-DD`
 
 ## [Unreleased]
 
+### Added
+- FAQ section on the home page (6 questions, 10 locales) with `FAQPage` structured data.
+- `MobileApplication` and `Organization` JSON-LD on every localized page.
+- Safari Smart App Banner (`apple-itunes-app`).
+- `/{locale}/support` page. The app and the App Store description already linked to it and it returned 404.
+- `src/lib/seo.ts`: one place for canonical, hreflang, Open Graph and JSON-LD.
+- Own title and canonical for the privacy, terms and support pages, and hreflang alternates in the sitemap.
+
+### Fixed
+- Canonical, hreflang, Open Graph URLs, the sitemap and `robots.txt` pointed at `findmybook.app`, a domain that does not resolve. They now use `https://findbook.app` through a single `SITE_URL` constant.
+- Pricing showed Pro at $4.99 a month. It now shows the real plans: Free with 5 credits, Plus $7.99 a month or $69.99 a year, Pro $14.99 or $129.99, packs from $1.99.
+- Removed claims the app does not meet: "we never upload your photos", "no cloud upload required", offline identification, and the Apple TV and Apple Watch platforms.
+- Removed the testimonials section. The three quotes had no source and the app has no App Store ratings yet.
+- Footer "Press kit" link pointed at an anchor that does not exist.
+
 ### Changed
+- Title, description and hero headline now lead with "AI book scanner", the term with measured App Store search volume (Astro export, 2026-10-10).
+- Brand is written "Find Book" everywhere, matching the App Store name.
+- App Store links no longer force the US storefront.
 - Updated the shared support contact email to `hamzachaouki23@gmail.com`.
 - Updated all app download CTAs to point to the live App Store listing at `https://apps.apple.com/us/app/id6747615982`.
 - **PageSpeed performance pass (mobile 85 to 95, desktop 100).** Hero text and the front phone now paint from static HTML instead of waiting for framer-motion to fade them in. Screenshots, phone frame and app icon are resized WebP (about 1 MB of PNG down to about 235 KB). framer-motion loads through `LazyMotion` (`MotionProvider`) and the hero no longer uses it. Removed the non-composited `background-position` and blur-filter animations. Firebase Hosting now sends long `immutable` cache headers for `_next/static`, `/screens` and `/icons`. Added a modern `browserslist`.

@@ -1,5 +1,6 @@
 import { getDictionary } from "@/lib/dictionaries";
-import type { Locale } from "@/lib/locales";
+import { LOCALES, type Locale } from "@/lib/locales";
+import { faqJsonLd, jsonLdScript } from "@/lib/seo";
 import Hero from "@/components/sections/Hero";
 import HowItWorks from "@/components/sections/HowItWorks";
 import InputMethods from "@/components/sections/InputMethods";
@@ -7,8 +8,12 @@ import SmartFeatures from "@/components/sections/SmartFeatures";
 import Platforms from "@/components/sections/Platforms";
 import Pricing from "@/components/sections/Pricing";
 import PrivacyStrip from "@/components/sections/PrivacyStrip";
-import Testimonials from "@/components/sections/Testimonials";
+import FAQ from "@/components/sections/FAQ";
 import CTA from "@/components/sections/CTA";
+
+export function generateStaticParams() {
+  return LOCALES.map((locale) => ({ locale }));
+}
 
 export default async function LocalePage({
   params,
@@ -20,6 +25,10 @@ export default async function LocalePage({
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(faqJsonLd(dict)) }}
+      />
       <Hero dict={dict} />
       <HowItWorks dict={dict} />
       <InputMethods dict={dict} />
@@ -27,7 +36,7 @@ export default async function LocalePage({
       <Platforms dict={dict} />
       <Pricing dict={dict} locale={locale as Locale} />
       <PrivacyStrip dict={dict} />
-      <Testimonials dict={dict} />
+      <FAQ dict={dict} />
       <CTA dict={dict} />
     </>
   );

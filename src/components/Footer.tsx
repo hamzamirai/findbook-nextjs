@@ -3,7 +3,6 @@ import Image from "next/image";
 import LanguageSelector from "./LanguageSelector";
 import ThemeToggle from "./ThemeToggle";
 import type { Locale } from "@/lib/locales";
-import { SUPPORT_EMAIL } from "@/lib/utils";
 
 export default function Footer({ dict, locale }: { dict: any; locale: Locale }) {
   const f = dict.footer;
@@ -20,8 +19,8 @@ export default function Footer({ dict, locale }: { dict: any; locale: Locale }) 
     { href: `/${locale}/terms`, label: f.links.terms },
   ];
   const company = [
-    { href: `mailto:${SUPPORT_EMAIL}`, label: f.links.support },
-    { href: `/${locale}#press`, label: f.links.press },
+    { href: `/${locale}/support`, label: f.links.support },
+    { href: `/${locale}#faq`, label: f.links.faq },
   ];
 
   return (
@@ -59,7 +58,7 @@ export default function Footer({ dict, locale }: { dict: any; locale: Locale }) 
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
           <span>{f.copyright.replace("{year}", String(year))}</span>
-          <span className="font-medium">FindBook · v1</span>
+          <span className="font-medium">{dict.common.appName}</span>
         </div>
       </div>
     </footer>

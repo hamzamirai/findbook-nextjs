@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindBook · どんな本も数秒で識別",
-    "description": "表紙を撮る、バーコードをスキャン、タイトルを声で。iPhone、iPad、Mac、Apple Vision Pro、Apple TV、Apple Watch で動く AI 書籍識別アプリ。",
-    "ogAlt": "FindBook アプリのプレビュー"
+    "title": "Find Book：AI 本スキャナーと書籍判別",
+    "description": "表紙、背表紙、ISBN バーコードをスキャンすると、Find Book が数秒で本を判別します。iPhone、iPad、Mac、Apple Vision Pro で使えるプライベートな本棚と蔵書管理。",
+    "ogAlt": "Find Book アプリのプレビュー"
   },
   "navbar": {
     "howItWorks": "使い方",
@@ -14,16 +14,19 @@
   },
   "hero": {
     "badge": "App Store · v1",
-    "titleLead": "どんな本でも",
-    "titleHighlight": "数秒で識別。",
-    "subtitle": "表紙を撮る、バーコードをスキャンする、タイトルを声で。FindBook は背表紙も表紙もささやきも、完璧にカタログ化された一冊に変えます。",
+    "titleLead": "AI 本スキャナーで",
+    "titleHighlight": "どんな本も判別。",
+    "subtitle": "表紙を撮る、バーコードをスキャンする、タイトルを声で。Find Book は背表紙も表紙もささやきも、完璧にカタログ化された一冊に変えます。",
     "ctaPrimary": "App Store でダウンロード",
     "ctaSecondary": "使い方を見る",
     "scanLabel": "スキャン中…",
     "wordTitle": "タイトル",
     "wordAuthor": "著者",
     "wordISBN": "ISBN",
-    "wordPublisher": "出版社"
+    "wordPublisher": "出版社",
+    "deviceAltHistory": "Find Book のスキャン履歴",
+    "deviceAltHome": "Find Book のホーム画面",
+    "deviceAltTopList": "Find Book の人気書籍リスト"
   },
   "trust": {
     "platformsLine": "すべての Apple デバイスのために。",
@@ -31,15 +34,13 @@
       "iPhone",
       "iPad",
       "Mac",
-      "Vision Pro",
-      "Apple TV",
-      "Apple Watch"
+      "Vision Pro"
     ]
   },
   "howItWorks": {
     "kicker": "三ステップ、ストレスゼロ。",
     "title": "一目でライブラリへ。",
-    "subtitle": "面倒な作業は FindBook が担当。あなたは読むことに戻れます。",
+    "subtitle": "面倒な作業は Find Book が担当。あなたは読むことに戻れます。",
     "steps": [
       {
         "number": "01",
@@ -54,7 +55,7 @@
       {
         "number": "03",
         "title": "どこでも同期",
-        "desc": "ライブラリは iCloud に。iPhone、Mac、Vision Pro、Apple Watch、どこからでも続きが。"
+        "desc": "ライブラリは iPhone、iPad、Mac、Apple Vision Pro の間で同期します。"
       }
     ]
   },
@@ -65,7 +66,7 @@
     "items": [
       {
         "title": "カメラスキャン",
-        "desc": "デバイス上の Vision OCR がタイトル・著者・版を表紙から直接読み取ります。クラウドへのアップロードは不要。",
+        "desc": "デバイス上の文字認識が表紙を読み取り、AI がタイトル、著者、版、ISBN を補います。",
         "tag": "OCR · オンデバイス"
       },
       {
@@ -88,7 +89,7 @@
   "smartFeatures": {
     "kicker": "もとから賢い",
     "title": "ただのスキャナではありません。",
-    "subtitle": "FindBook はあなたが読むものを学習し、次の一冊を提案します。",
+    "subtitle": "Find Book はあなたが読むものを学習し、次の一冊を提案します。",
     "items": [
       {
         "title": "パーソナライズされたおすすめ",
@@ -111,14 +112,14 @@
         "desc": "スキャン、クイズ、おすすめ。すべてが美しいタイムラインに保存されます。"
       },
       {
-        "title": "オフラインファースト",
-        "desc": "OCR は端末上で動作。飛行機・地下鉄・電波圏外でもカタログ化できます。"
+        "title": "オフラインのライブラリ",
+        "desc": "ライブラリはデバイスに保存されるので、電波がなくても閲覧できます。新しい本の判別には接続が必要です。"
       }
     ]
   },
   "platforms": {
     "kicker": "一つのライブラリを、すべての画面に。",
-    "title": "6 つの Apple プラットフォームでネイティブ。",
+    "title": "iPhone、iPad、Mac、Vision Pro にネイティブ対応。",
     "subtitle": "各デバイスならではのジェスチャ、視線、没入感に合わせてチューニング。",
     "items": [
       {
@@ -135,78 +136,67 @@
       },
       {
         "name": "Vision Pro",
-        "desc": "あなたの書庫を空間で歩く。"
-      },
-      {
-        "name": "Apple TV",
-        "desc": "リビングで楽しむ読書ライフ。"
-      },
-      {
-        "name": "Apple Watch",
-        "desc": "手首で次の一冊を一目で。"
+        "desc": "好きな場所に置ける大きなウインドウでライブラリを眺められます。"
       }
     ]
   },
   "pricing": {
     "kicker": "料金",
-    "title": "スキャンは無料。必要なときにアンロック。",
-    "subtitle": "毎月たっぷりのクレジットからスタート。アップグレードはいつでも。クレジットはサーバ側で正確に管理され、こっそり消えることはありません。",
-    "footnote": "最終価格はアプリ内をご確認ください。サブスクリプションは期間終了の 24 時間以上前に解約しない限り自動更新されます。",
+    "title": "無料で始めて、必要になったら登録。",
+    "subtitle": "新規アカウントには 5 クレジットを無料で付与。表紙スキャンは 1 回 0.5 クレジット、バーコード検索は無料です。",
+    "footnote": "クレジットパックは 150 クレジットで $1.99 から。価格は米ドル表記で、App Store にはお住まいの地域の価格が表示されます。サブスクリプションは、期間終了の 24 時間前までに解約しない限り自動更新されます。",
     "tiers": [
       {
         "name": "無料",
-        "tag": "まずは",
-        "price": "¥0",
-        "period": "永続",
+        "tag": "まずはここから",
+        "price": "$0",
+        "period": "",
         "features": [
-          "毎日のカメラ + バーコードスキャン",
-          "ISBN 検索",
-          "個人ライブラリ + 履歴",
-          "iCloud 同期"
+          "最初に 5 クレジットを無料で付与",
+          "ISBN バーコード検索は無料",
+          "個人ライブラリと履歴"
         ],
         "cta": "ダウンロード"
       },
       {
-        "name": "クレジットパック",
-        "tag": "使った分だけ",
-        "price": "¥250〜",
-        "period": "買い切り",
+        "name": "Plus",
+        "tag": "読書家向け",
+        "price": "$7.99",
+        "period": "/月, または年額 $69.99",
         "features": [
-          "いつでもチャージ可能",
-          "AI のおすすめ",
-          "音声検索",
-          "クイズミニゲーム"
+          "毎月 300 クレジット",
+          "おすすめ、クイズ、ランキング",
+          "デバイス間の同期"
         ],
-        "cta": "クレジット購入",
+        "cta": "Plus に登録",
         "highlight": true
       },
       {
         "name": "Pro",
-        "tag": "フルアクセス",
-        "price": "¥600",
-        "period": "/月",
+        "tag": "コレクター向け",
+        "price": "$14.99",
+        "period": "/月, または年額 $129.99",
         "features": [
-          "無制限のおすすめ",
-          "1 日のスキャン上限がアップ",
-          "AI プロバイダの優先ルーティング",
-          "今後のすべての Pro 機能"
+          "毎月 600 クレジット",
+          "Plus のすべての機能",
+          "最も高い利用上限"
         ],
-        "cta": "Pro を開始"
+        "cta": "Pro に登録"
       }
     ]
   },
   "privacy": {
     "kicker": "プライバシーが標準",
     "title": "あなたの読書ライフはあなたのもの。",
-    "subtitle": "FindBook は Apple のプライバシー基盤の上で作られ、App Store のプライバシー・マニフェストに沿って監査されています。",
+    "subtitle": "Find Book が収集する内容は、Apple のプライバシーマニフェストと App Store のプライバシーラベルで申告しています。",
     "points": [
       {
-        "title": "オンデバイス OCR",
-        "desc": "表紙の文字認識は Apple の Vision フレームワークを使ってローカルで実行。写真がアップロードされることはありません。"
+        "title": "デバイス上の文字認識",
+        "desc": "表紙の文字はまずデバイス上で読み取ります。本の判別には AI サービスを使い、その文字と、必要な場合は写真が送られます。"
       },
       {
-        "title": "Apple プライバシー・マニフェスト",
-        "desc": "すべてのドメイン、データ種別、用途を全プラットフォームの PrivacyInfo.xcprivacy で宣言。"
+        "title": "広告なし",
+        "desc": "アプリに広告 SDK も広告ネットワークも入っていません。"
       },
       {
         "title": "GDPR 対応のデータ書き出し",
@@ -214,24 +204,33 @@
       }
     ]
   },
-  "testimonials": {
-    "kicker": "読者に愛されて",
-    "title": "声を集めました。",
+  "faq": {
+    "kicker": "よくある質問",
+    "title": "本のスキャンについての質問",
     "items": [
       {
-        "quote": "日曜日に 200 冊スキャンしました。それまでコレクションは謎だったんです。",
-        "author": "Léa",
-        "role": "書店員、パリ"
+        "q": "表紙から本を判別するには？",
+        "a": "Find Book を開き、カメラを表紙、背表紙、または扉ページに向けて撮影します。アプリが文字を読み取り、AI がタイトル、著者、出版社、発行年、ISBN を返します。"
       },
       {
-        "quote": "夜中の 2 時、子どもを抱きながらの音声検索。最高です。",
-        "author": "Daniel",
-        "role": "2 児の親"
+        "q": "バーコードのない本もスキャンできますか？",
+        "a": "はい。AI 本スキャナーはそのためのものです。古い文庫、傷んだカバー、バーコード以前に刷られた版にも対応します。"
       },
       {
-        "quote": "Vision Pro のビューは本当に美しい。自分の本棚の博物館みたい。",
-        "author": "Akira",
-        "role": "デザイナー、東京"
+        "q": "ISBN バーコードスキャナーはありますか？",
+        "a": "あります。裏表紙のバーコードをスキャンすると ISBN で本を検索します。バーコード検索ではクレジットを消費しません。"
+      },
+      {
+        "q": "Find Book は無料ですか？",
+        "a": "ダウンロードは無料で、新規アカウントには 5 クレジットが付きます。表紙スキャンは 1 回 0.5 クレジットです。Plus と Pro のサブスクリプションでは毎月クレジットが付与されます。"
+      },
+      {
+        "q": "どのデバイスで使えますか？",
+        "a": "iPhone、iPad、Mac、Apple Vision Pro です。サブスクリプションに登録すると、ライブラリがデバイス間で同期します。"
+      },
+      {
+        "q": "自宅の蔵書を整理できますか？",
+        "a": "はい。判別した本はお気に入りや履歴とともに本棚に保存できるので、蔵書目録や読書記録としても使えます。"
       }
     ]
   },
@@ -242,7 +241,7 @@
     "secondary": "機能を見る"
   },
   "footer": {
-    "tagline": "すべての Apple デバイスのための AI 書籍カタロガー。",
+    "tagline": "iPhone、iPad、Mac、Vision Pro のための AI 本スキャナーとプライベートな本棚。",
     "product": "プロダクト",
     "company": "会社",
     "legal": "法務",
@@ -255,13 +254,19 @@
       "privacy": "プライバシーポリシー",
       "terms": "利用規約",
       "support": "サポート",
-      "press": "プレスキット"
+      "faq": "よくある質問"
     },
-    "copyright": "© {year} FindBook. すべての読書家のために。"
+    "copyright": "© {year} Find Book. すべての読書家のために。"
   },
   "common": {
-    "appName": "FindBook",
+    "appName": "Find Book",
     "downloadOnAppStore": "App Store でダウンロード",
     "appStoreSubtitle": "App Store で配信中"
+  },
+  "support": {
+    "title": "サポート",
+    "intro": "ご質問や、スキャン・サブスクリプションの問題はメールでお知らせください。メールで返信します。",
+    "email": "サポートにメールする",
+    "faq": "よくある質問を見る"
   }
 }

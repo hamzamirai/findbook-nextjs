@@ -82,7 +82,7 @@ export default function LocaleRedirect({
             }}
           >
             <a href={`/${DEFAULT_LOCALE}${path}`} style={{ color: "#181349" }}>
-              Continue to FindBook
+              Continue to Find Book
             </a>
           </div>
         </>

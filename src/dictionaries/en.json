@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindBook · Identify any book in seconds",
-    "description": "Snap a cover, scan a barcode, or speak the title. AI-powered book identification across iPhone, iPad, Mac, Apple Vision Pro, Apple TV and Apple Watch.",
-    "ogAlt": "FindBook app preview"
+    "title": "Find Book: AI Book Scanner and Book Identifier",
+    "description": "Scan a book cover, spine or ISBN barcode and Find Book identifies it in seconds. A private home library and bookshelf organizer for iPhone, iPad, Mac and Apple Vision Pro.",
+    "ogAlt": "Find Book app preview"
   },
   "navbar": {
     "howItWorks": "How it works",
@@ -14,16 +14,19 @@
   },
   "hero": {
     "badge": "Apple App Store · v1",
-    "titleLead": "Identify any book",
-    "titleHighlight": "in seconds.",
-    "subtitle": "Snap a cover, scan a barcode, or speak the title. FindBook turns any spine, any cover, any whisper into a perfectly catalogued read.",
+    "titleLead": "The AI book scanner",
+    "titleHighlight": "that identifies any book.",
+    "subtitle": "Snap a cover, scan a barcode, or speak the title. Find Book turns any spine, any cover, any whisper into a perfectly catalogued read.",
     "ctaPrimary": "Download on the App Store",
     "ctaSecondary": "See how it works",
     "scanLabel": "Scanning…",
     "wordTitle": "TITLE",
     "wordAuthor": "AUTHOR",
     "wordISBN": "ISBN",
-    "wordPublisher": "PUBLISHER"
+    "wordPublisher": "PUBLISHER",
+    "deviceAltHistory": "Scan history in Find Book",
+    "deviceAltHome": "Find Book home screen",
+    "deviceAltTopList": "Top book list in Find Book"
   },
   "trust": {
     "platformsLine": "Built for every Apple device.",
@@ -31,15 +34,13 @@
       "iPhone",
       "iPad",
       "Mac",
-      "Vision Pro",
-      "Apple TV",
-      "Apple Watch"
+      "Vision Pro"
     ]
   },
   "howItWorks": {
     "kicker": "Three steps. Zero friction.",
     "title": "From a glance to your library.",
-    "subtitle": "FindBook does the boring part, so you can get back to reading.",
+    "subtitle": "Find Book does the boring part, so you can get back to reading.",
     "steps": [
       {
         "number": "01",
@@ -54,7 +55,7 @@
       {
         "number": "03",
         "title": "Sync everywhere",
-        "desc": "Your library lives in iCloud. Pick it up on iPhone, Mac, Vision Pro, even your Apple Watch."
+        "desc": "Your library syncs across iPhone, iPad, Mac and Apple Vision Pro."
       }
     ]
   },
@@ -65,7 +66,7 @@
     "items": [
       {
         "title": "Camera scan",
-        "desc": "On-device Vision OCR reads the title, author, and edition straight off the cover. No cloud upload required.",
+        "desc": "On-device text recognition reads the cover, then AI fills in the title, author, edition and ISBN.",
         "tag": "OCR · On-device"
       },
       {
@@ -88,7 +89,7 @@
   "smartFeatures": {
     "kicker": "Smart, by design",
     "title": "More than a scanner.",
-    "subtitle": "FindBook learns what you read so it can suggest what to read next.",
+    "subtitle": "Find Book learns what you read so it can suggest what to read next.",
     "items": [
       {
         "title": "Personalized recommendations",
@@ -111,14 +112,14 @@
         "desc": "Every scan, every quiz, every recommendation, saved with a beautiful timeline view."
       },
       {
-        "title": "Offline-first",
-        "desc": "OCR runs on-device. Catalog while flying, riding the subway, or off the grid."
+        "title": "Offline library",
+        "desc": "Your library is stored on your device, so you can browse it with no signal. Identifying a new book needs a connection."
       }
     ]
   },
   "platforms": {
     "kicker": "One library. Every screen.",
-    "title": "Native on six Apple platforms.",
+    "title": "Native on iPhone, iPad, Mac and Vision Pro.",
     "subtitle": "Tuned for the gestures, glances, and immersion that make each device feel uniquely yours.",
     "items": [
       {
@@ -135,78 +136,67 @@
       },
       {
         "name": "Vision Pro",
-        "desc": "Walk through your library in spatial space."
-      },
-      {
-        "name": "Apple TV",
-        "desc": "Living-room-friendly view of your reading life."
-      },
-      {
-        "name": "Apple Watch",
-        "desc": "Glanceable next-read suggestions on your wrist."
+        "desc": "Your library in a large window you can place anywhere."
       }
     ]
   },
   "pricing": {
     "kicker": "Pricing",
-    "title": "Free to scan. Unlock more when you need it.",
-    "subtitle": "Start free with a generous monthly credit allowance. Upgrade anytime. Credits are server-authoritative and never expire silently.",
-    "footnote": "Final pricing shown in-app. Subscriptions auto-renew unless cancelled at least 24h before the period ends.",
+    "title": "Start free. Subscribe when you need more.",
+    "subtitle": "New accounts get 5 free credits. A cover scan costs half a credit, and barcode lookups are free.",
+    "footnote": "Credit packs from $1.99 for 150 credits. Prices in USD; the App Store shows your local price. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends.",
     "tiers": [
       {
         "name": "Free",
         "tag": "Get started",
         "price": "$0",
-        "period": "forever",
+        "period": "",
         "features": [
-          "Daily camera + barcode scans",
-          "ISBN lookup",
-          "Personal library + history",
-          "iCloud sync"
+          "5 free credits to start",
+          "Free ISBN barcode lookups",
+          "Personal library and history"
         ],
         "cta": "Download"
       },
       {
-        "name": "Credit packs",
-        "tag": "Pay as you go",
-        "price": "from $1.99",
-        "period": "one-time",
+        "name": "Plus",
+        "tag": "For readers",
+        "price": "$7.99",
+        "period": "/month, or $69.99 a year",
         "features": [
-          "Top up scan credits anytime",
-          "AI-powered recommendations",
-          "Voice search",
-          "Quiz mini-game access"
+          "300 credits every month",
+          "Recommendations, quiz and top lists",
+          "Sync across your devices"
         ],
-        "cta": "Buy credits",
+        "cta": "Get Plus",
         "highlight": true
       },
       {
         "name": "Pro",
-        "tag": "All access",
-        "price": "$4.99",
-        "period": "/month",
+        "tag": "For collectors",
+        "price": "$14.99",
+        "period": "/month, or $129.99 a year",
         "features": [
-          "Unlimited recommendations",
-          "Higher daily scan ceiling",
-          "Priority AI provider routing",
-          "All future Pro features"
+          "600 credits every month",
+          "Everything in Plus",
+          "The highest usage limits"
         ],
-        "cta": "Start Pro"
+        "cta": "Get Pro"
       }
     ]
   },
   "privacy": {
     "kicker": "Privacy by default",
     "title": "Your reading life stays yours.",
-    "subtitle": "FindBook is built around Apple's privacy primitives and audited against the App Store Privacy Manifest.",
+    "subtitle": "What Find Book collects is declared in Apple's privacy manifest and on its App Store privacy label.",
     "points": [
       {
-        "title": "On-device OCR",
-        "desc": "Cover text recognition runs locally with Apple's Vision framework. We never upload your photos."
+        "title": "On-device text recognition",
+        "desc": "Cover text is read on your device first. Identifying the book then uses an AI service, which receives that text and, when needed, the photo."
       },
       {
-        "title": "Apple Privacy Manifest",
-        "desc": "Every domain, every data type, every purpose declared in PrivacyInfo.xcprivacy across all platforms."
+        "title": "No ads",
+        "desc": "There is no ad SDK and no ad network in the app."
       },
       {
         "title": "GDPR data export",
@@ -214,24 +204,33 @@
       }
     ]
   },
-  "testimonials": {
-    "kicker": "Loved by readers",
-    "title": "What people are saying.",
+  "faq": {
+    "kicker": "FAQ",
+    "title": "Questions about scanning books",
     "items": [
       {
-        "quote": "I scanned 200 books in a Sunday. My collection was a mystery before this.",
-        "author": "Léa",
-        "role": "Bookseller, Paris"
+        "q": "How do I identify a book from its cover?",
+        "a": "Open Find Book, point the camera at the cover, spine or title page and take the photo. The app reads the text and AI returns the title, author, publisher, year and ISBN."
       },
       {
-        "quote": "Voice search at 2am with a sleeping kid in my arms. Chef's kiss.",
-        "author": "Daniel",
-        "role": "Parent of two"
+        "q": "Can it scan a book that has no barcode?",
+        "a": "Yes. That is what the AI book scanner is for: old paperbacks, damaged jackets and editions printed before barcodes existed."
       },
       {
-        "quote": "The Vision Pro view is genuinely beautiful. It's a museum of my own shelves.",
-        "author": "Akira",
-        "role": "Designer, Tokyo"
+        "q": "Is there an ISBN barcode scanner?",
+        "a": "Yes. Scan the barcode on the back cover and the book is looked up by its ISBN. Barcode lookups do not use credits."
+      },
+      {
+        "q": "Is Find Book free?",
+        "a": "Downloading is free and new accounts get 5 credits. A cover scan costs half a credit. Plus and Pro subscriptions add a monthly credit allowance."
+      },
+      {
+        "q": "Which devices does it work on?",
+        "a": "iPhone, iPad, Mac and Apple Vision Pro. With a subscription your library syncs between them."
+      },
+      {
+        "q": "Can I organize my home library with it?",
+        "a": "Yes. Every book you identify can be saved to your bookshelf with favorites and history, so it also works as a book tracker and catalog."
       }
     ]
   },
@@ -242,7 +241,7 @@
     "secondary": "Browse features"
   },
   "footer": {
-    "tagline": "AI book cataloguer for every Apple device.",
+    "tagline": "AI book scanner and home library for iPhone, iPad, Mac and Vision Pro.",
     "product": "Product",
     "company": "Company",
     "legal": "Legal",
@@ -255,13 +254,19 @@
       "privacy": "Privacy policy",
       "terms": "Terms of service",
       "support": "Support",
-      "press": "Press kit"
+      "faq": "FAQ"
     },
-    "copyright": "© {year} FindBook. Made for readers, everywhere."
+    "copyright": "© {year} Find Book. Made for readers, everywhere."
   },
   "common": {
-    "appName": "FindBook",
+    "appName": "Find Book",
     "downloadOnAppStore": "Download on the App Store",
     "appStoreSubtitle": "Available on the App Store"
+  },
+  "support": {
+    "title": "Support",
+    "intro": "A question, a problem with a scan or with a subscription? Write to us and we will reply by email.",
+    "email": "Email support",
+    "faq": "Read the FAQ"
   }
 }

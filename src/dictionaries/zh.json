@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindBook · 几秒钟识别任何一本书",
-    "description": "拍摄封面、扫描条码,或说出书名。在 iPhone、iPad、Mac、Apple Vision Pro、Apple TV 和 Apple Watch 上由 AI 驱动的图书识别。",
-    "ogAlt": "FindBook 应用预览"
+    "title": "Find Book：AI 图书扫描与识别",
+    "description": "扫描封面、书脊或 ISBN 条形码，Find Book 几秒内识别这本书。适用于 iPhone、iPad、Mac 和 Apple Vision Pro 的私人书库与书架整理工具。",
+    "ogAlt": "Find Book 应用预览"
   },
   "navbar": {
     "howItWorks": "工作方式",
@@ -14,16 +14,19 @@
   },
   "hero": {
     "badge": "App Store · v1",
-    "titleLead": "识别任何一本书",
-    "titleHighlight": "只需几秒。",
-    "subtitle": "拍封面、扫条码,或说出书名。FindBook 把每一道书脊、每一张封面、每一句呢喃,都变成完美归档的阅读。",
+    "titleLead": "AI 图书扫描器",
+    "titleHighlight": "识别任何一本书。",
+    "subtitle": "拍封面、扫条码,或说出书名。Find Book 把每一道书脊、每一张封面、每一句呢喃,都变成完美归档的阅读。",
     "ctaPrimary": "在 App Store 下载",
     "ctaSecondary": "看看怎么用",
     "scanLabel": "扫描中…",
     "wordTitle": "书名",
     "wordAuthor": "作者",
     "wordISBN": "ISBN",
-    "wordPublisher": "出版社"
+    "wordPublisher": "出版社",
+    "deviceAltHistory": "Find Book 中的扫描历史",
+    "deviceAltHome": "Find Book 主屏幕",
+    "deviceAltTopList": "Find Book 中的热门书单"
   },
   "trust": {
     "platformsLine": "为每一台 Apple 设备而生。",
@@ -31,15 +34,13 @@
       "iPhone",
       "iPad",
       "Mac",
-      "Vision Pro",
-      "Apple TV",
-      "Apple Watch"
+      "Vision Pro"
     ]
   },
   "howItWorks": {
     "kicker": "三步,毫无阻力。",
     "title": "一眼即入库。",
-    "subtitle": "FindBook 替你做枯燥的事，你只管去读。",
+    "subtitle": "Find Book 替你做枯燥的事，你只管去读。",
     "steps": [
       {
         "number": "01",
@@ -54,7 +55,7 @@
       {
         "number": "03",
         "title": "处处同步",
-        "desc": "你的书库在 iCloud。在 iPhone、Mac、Vision Pro 甚至 Apple Watch 上无缝接续。"
+        "desc": "你的书库在 iPhone、iPad、Mac 和 Apple Vision Pro 之间同步。"
       }
     ]
   },
@@ -65,7 +66,7 @@
     "items": [
       {
         "title": "相机扫描",
-        "desc": "本地 Vision OCR 直接从封面读出书名、作者与版本。无需上传云端。",
+        "desc": "设备端文字识别读取封面，再由 AI 补全书名、作者、版本和 ISBN。",
         "tag": "OCR · 设备本地"
       },
       {
@@ -88,7 +89,7 @@
   "smartFeatures": {
     "kicker": "聪明,本来就是设计的一部分",
     "title": "不只是一个扫描器。",
-    "subtitle": "FindBook 学习你读什么,推荐你接下来读什么。",
+    "subtitle": "Find Book 学习你读什么,推荐你接下来读什么。",
     "items": [
       {
         "title": "个性化推荐",
@@ -111,14 +112,14 @@
         "desc": "每一次扫描、每一次答题、每一条推荐，都保存在精美的时间轴里。"
       },
       {
-        "title": "离线优先",
-        "desc": "OCR 在设备上运行。在飞机上、地铁里、无网情境下也能编目。"
+        "title": "离线书库",
+        "desc": "书库保存在你的设备上，没有信号也能浏览。识别新书需要联网。"
       }
     ]
   },
   "platforms": {
     "kicker": "一个书库。每一块屏幕。",
-    "title": "原生支持六大 Apple 平台。",
+    "title": "原生支持 iPhone、iPad、Mac 和 Vision Pro。",
     "subtitle": "为每一台设备独有的手势、注视与沉浸体验精心调校。",
     "items": [
       {
@@ -135,78 +136,67 @@
       },
       {
         "name": "Vision Pro",
-        "desc": "在空间中走过你的书库。"
-      },
-      {
-        "name": "Apple TV",
-        "desc": "客厅里的阅读人生。"
-      },
-      {
-        "name": "Apple Watch",
-        "desc": "腕间一瞥即得的下一本推荐。"
+        "desc": "在一个可随意摆放的大窗口里浏览你的书库。"
       }
     ]
   },
   "pricing": {
     "kicker": "价格",
-    "title": "免费扫描。需要时再解锁更多。",
-    "subtitle": "从慷慨的月度积分起步，需要时随时升级，积分由服务器权威发放，绝不悄悄过期。",
-    "footnote": "最终价格请以应用内为准。订阅会自动续期,除非至少在周期结束前 24 小时取消。",
+    "title": "免费开始，需要时再订阅。",
+    "subtitle": "新账户赠送 5 个免费点数。扫描一次封面消耗半个点数，条形码查询免费。",
+    "footnote": "点数包 $1.99 起，含 150 点数。价格以美元计，App Store 会显示你所在地区的价格。订阅会自动续订，除非在当前周期结束前至少 24 小时取消。",
     "tiers": [
       {
         "name": "免费",
-        "tag": "开始",
-        "price": "¥0",
-        "period": "永久",
+        "tag": "开始使用",
+        "price": "$0",
+        "period": "",
         "features": [
-          "每日相机与条码扫描",
-          "ISBN 查询",
-          "个人书库与历史",
-          "iCloud 同步"
+          "赠送 5 个免费点数",
+          "ISBN 条形码查询免费",
+          "个人书库与历史记录"
         ],
         "cta": "下载"
       },
       {
-        "name": "积分包",
-        "tag": "用多少买多少",
-        "price": "¥12 起",
-        "period": "一次性",
+        "name": "Plus",
+        "tag": "适合读者",
+        "price": "$7.99",
+        "period": "/月, 或每年 $69.99",
         "features": [
-          "随时充值积分",
-          "AI 推荐",
-          "语音搜索",
-          "答题小游戏"
+          "每月 300 点数",
+          "推荐、测验和榜单",
+          "多设备同步"
         ],
-        "cta": "购买积分",
+        "cta": "订阅 Plus",
         "highlight": true
       },
       {
         "name": "Pro",
-        "tag": "全功能",
-        "price": "¥30",
-        "period": "/月",
+        "tag": "适合藏书者",
+        "price": "$14.99",
+        "period": "/月, 或每年 $129.99",
         "features": [
-          "无限推荐",
-          "更高的每日扫描上限",
-          "AI 服务优先路由",
-          "所有未来 Pro 功能"
+          "每月 600 点数",
+          "包含 Plus 的全部功能",
+          "最高的使用额度"
         ],
-        "cta": "开通 Pro"
+        "cta": "订阅 Pro"
       }
     ]
   },
   "privacy": {
     "kicker": "默认隐私保护",
     "title": "你的阅读人生,依然属于你。",
-    "subtitle": "FindBook 基于 Apple 的隐私原语构建,并按照 App Store 隐私清单接受审计。",
+    "subtitle": "Find Book 收集的内容已在 Apple 隐私清单和 App Store 隐私标签中声明。",
     "points": [
       {
-        "title": "本地 OCR",
-        "desc": "封面文字识别使用 Apple 的 Vision 框架在本地完成,我们绝不上传你的照片。"
+        "title": "设备端文字识别",
+        "desc": "封面文字先在你的设备上读取。识别图书时会使用 AI 服务，该服务会收到这些文字，必要时还会收到照片。"
       },
       {
-        "title": "Apple 隐私清单",
-        "desc": "在所有平台的 PrivacyInfo.xcprivacy 中声明每一个域名、数据类型与用途。"
+        "title": "没有广告",
+        "desc": "应用里没有广告 SDK，也没有广告网络。"
       },
       {
         "title": "GDPR 数据导出",
@@ -214,24 +204,33 @@
       }
     ]
   },
-  "testimonials": {
-    "kicker": "深受读者喜爱",
-    "title": "他们怎么说。",
+  "faq": {
+    "kicker": "常见问题",
+    "title": "关于扫描图书的问题",
     "items": [
       {
-        "quote": "我一个周日扫了 200 本书。我的收藏从此不再神秘。",
-        "author": "Léa",
-        "role": "书店店主,巴黎"
+        "q": "怎样通过封面识别一本书？",
+        "a": "打开 Find Book，把相机对准封面、书脊或书名页并拍照。应用读取文字，AI 返回书名、作者、出版社、年份和 ISBN。"
       },
       {
-        "quote": "凌晨两点抱着熟睡的孩子用语音搜索，完美。",
-        "author": "Daniel",
-        "role": "两个孩子的父亲"
+        "q": "没有条形码的书能扫描吗？",
+        "a": "可以。AI 图书扫描器正是为此而设：旧平装书、破损的护封，以及条形码出现之前印刷的版本。"
       },
       {
-        "quote": "Vision Pro 视图是真的美。像我自己书架的博物馆。",
-        "author": "Akira",
-        "role": "设计师,东京"
+        "q": "有 ISBN 条形码扫描器吗？",
+        "a": "有。扫描封底的条形码，就会按 ISBN 查找这本书。条形码查询不消耗点数。"
+      },
+      {
+        "q": "Find Book 免费吗？",
+        "a": "下载免费，新账户赠送 5 个点数。扫描一次封面消耗半个点数。Plus 和 Pro 订阅每月提供点数额度。"
+      },
+      {
+        "q": "支持哪些设备？",
+        "a": "iPhone、iPad、Mac 和 Apple Vision Pro。订阅后，你的书库会在它们之间同步。"
+      },
+      {
+        "q": "可以用它整理家里的藏书吗？",
+        "a": "可以。识别出的每本书都能连同收藏和历史记录存入你的书架，所以它也是图书目录和阅读记录工具。"
       }
     ]
   },
@@ -242,7 +241,7 @@
     "secondary": "浏览功能"
   },
   "footer": {
-    "tagline": "为每一台 Apple 设备而生的 AI 图书编目。",
+    "tagline": "适用于 iPhone、iPad、Mac 和 Vision Pro 的 AI 图书扫描器与私人书库。",
     "product": "产品",
     "company": "关于",
     "legal": "法律",
@@ -255,13 +254,19 @@
       "privacy": "隐私政策",
       "terms": "服务条款",
       "support": "支持",
-      "press": "媒体资料"
+      "faq": "常见问题"
     },
-    "copyright": "© {year} FindBook。为每一位读者而生。"
+    "copyright": "© {year} Find Book。为每一位读者而生。"
   },
   "common": {
-    "appName": "FindBook",
+    "appName": "Find Book",
     "downloadOnAppStore": "在 App Store 下载",
     "appStoreSubtitle": "App Store 上架"
+  },
+  "support": {
+    "title": "支持",
+    "intro": "有疑问，或者扫描、订阅遇到问题？给我们写信，我们会通过邮件回复。",
+    "email": "发邮件给支持团队",
+    "faq": "查看常见问题"
   }
 }

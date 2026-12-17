@@ -13,8 +13,6 @@ const ICONS: { src: string; alt: string; w: number; h: number }[] = [
   { src: "/icons/ipad.svg",       alt: "iPad",        w: 25, h: 34 },
   { src: "/icons/macbook.svg",    alt: "Mac",         w: 43, h: 24 },
   { src: "/icons/visionpro.svg",  alt: "Vision Pro",  w: 28, h: 16 },
-  { src: "/icons/appletv.svg",    alt: "Apple TV",    w: 30, h: 30 },
-  { src: "/icons/applewatch.svg", alt: "Apple Watch", w: 22, h: 32 },
 ];
 
 export default function Platforms({ dict }: { dict: any }) {
@@ -26,7 +24,7 @@ export default function Platforms({ dict }: { dict: any }) {
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <SectionHeader kicker={h.kicker} title={h.title} subtitle={h.subtitle} />
 
-        <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-16 grid gap-4 sm:grid-cols-2">
           {h.items.map((item: any, i: number) => {
             const icon = ICONS[i];
             const featured = i === 3; // Vision Pro highlight

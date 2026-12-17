@@ -39,7 +39,7 @@ The landing page is hosted on Firebase Hosting under the `findmybook-aiscanner` 
 {
   "hosting": {
     "site": "findmybook-aiscanner",
-    "public": "public",
+    "public": "out",
     ...
   }
 }

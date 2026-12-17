@@ -83,7 +83,7 @@ export default function Hero({ dict }: { dict: any }) {
             <DeviceFrame
               size="md"
               screenshot="/screens/home.webp"
-              alt={h.deviceAltHome ?? "FindBook home screen"}
+              alt={h.deviceAltHome ?? "Find Book home screen"}
               priority
             />
           </div>

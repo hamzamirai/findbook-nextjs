@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "FindBook · Identifica qualsiasi libro in pochi secondi",
-    "description": "Fotografa una copertina, scansiona un codice a barre o pronuncia il titolo. Identificazione di libri con IA su iPhone, iPad, Mac, Apple Vision Pro, Apple TV e Apple Watch.",
-    "ogAlt": "Anteprima dell'app FindBook"
+    "title": "Find Book: scanner libri con IA e riconoscimento",
+    "description": "Scansiona copertina, dorso o codice ISBN e Find Book riconosce il libro in pochi secondi. La tua libreria privata per iPhone, iPad, Mac e Apple Vision Pro.",
+    "ogAlt": "Anteprima dell'app Find Book"
   },
   "navbar": {
     "howItWorks": "Come funziona",
@@ -14,16 +14,19 @@
   },
   "hero": {
     "badge": "App Store · v1",
-    "titleLead": "Identifica qualsiasi libro",
-    "titleHighlight": "in pochi secondi.",
-    "subtitle": "Cattura una copertina, scansiona un codice o pronuncia il titolo. FindBook trasforma ogni dorso, ogni copertina, ogni sussurro in una lettura perfettamente catalogata.",
+    "titleLead": "Lo scanner di libri con IA",
+    "titleHighlight": "che riconosce ogni libro.",
+    "subtitle": "Cattura una copertina, scansiona un codice o pronuncia il titolo. Find Book trasforma ogni dorso, ogni copertina, ogni sussurro in una lettura perfettamente catalogata.",
     "ctaPrimary": "Scarica su App Store",
     "ctaSecondary": "Scopri come funziona",
     "scanLabel": "Scansione…",
     "wordTitle": "TITOLO",
     "wordAuthor": "AUTORE",
     "wordISBN": "ISBN",
-    "wordPublisher": "EDITORE"
+    "wordPublisher": "EDITORE",
+    "deviceAltHistory": "Cronologia delle scansioni in Find Book",
+    "deviceAltHome": "Schermata iniziale di Find Book",
+    "deviceAltTopList": "Classifica dei libri in Find Book"
   },
   "trust": {
     "platformsLine": "Pensata per ogni dispositivo Apple.",
@@ -31,15 +34,13 @@
       "iPhone",
       "iPad",
       "Mac",
-      "Vision Pro",
-      "Apple TV",
-      "Apple Watch"
+      "Vision Pro"
     ]
   },
   "howItWorks": {
     "kicker": "Tre passi. Zero attriti.",
     "title": "Da uno sguardo alla tua libreria.",
-    "subtitle": "FindBook si occupa della parte noiosa, così puoi tornare a leggere.",
+    "subtitle": "Find Book si occupa della parte noiosa, così puoi tornare a leggere.",
     "steps": [
       {
         "number": "01",
@@ -54,7 +55,7 @@
       {
         "number": "03",
         "title": "Sincronizzato ovunque",
-        "desc": "La tua libreria vive in iCloud. Riprendi su iPhone, Mac, Vision Pro, anche su Apple Watch."
+        "desc": "La tua libreria si sincronizza tra iPhone, iPad, Mac e Apple Vision Pro."
       }
     ]
   },
@@ -65,7 +66,7 @@
     "items": [
       {
         "title": "Scansione fotocamera",
-        "desc": "L'OCR Vision sul dispositivo legge titolo, autore ed edizione dalla copertina. Niente upload sul cloud.",
+        "desc": "Il riconoscimento del testo sul dispositivo legge la copertina, poi l'IA completa titolo, autore, edizione e ISBN.",
         "tag": "OCR · Sul dispositivo"
       },
       {
@@ -88,7 +89,7 @@
   "smartFeatures": {
     "kicker": "Intelligente per design",
     "title": "Più di uno scanner.",
-    "subtitle": "FindBook impara cosa leggi per suggerirti il prossimo libro.",
+    "subtitle": "Find Book impara cosa leggi per suggerirti il prossimo libro.",
     "items": [
       {
         "title": "Consigli personalizzati",
@@ -111,14 +112,14 @@
         "desc": "Ogni scansione, ogni quiz, ogni consiglio, salvati in una bellissima timeline."
       },
       {
-        "title": "Offline-first",
-        "desc": "L'OCR gira sul dispositivo. Cataloga in aereo, in metro, o senza rete."
+        "title": "Libreria offline",
+        "desc": "La tua libreria è salvata sul dispositivo, quindi puoi sfogliarla senza rete. Per riconoscere un nuovo libro serve una connessione."
       }
     ]
   },
   "platforms": {
     "kicker": "Una libreria. Ogni schermo.",
-    "title": "Nativa su sei piattaforme Apple.",
+    "title": "Nativa su iPhone, iPad, Mac e Vision Pro.",
     "subtitle": "Pensata per i gesti, gli sguardi e l'immersione che rendono unico ogni dispositivo.",
     "items": [
       {
@@ -135,78 +136,67 @@
       },
       {
         "name": "Vision Pro",
-        "desc": "Cammina nella tua libreria nello spazio."
-      },
-      {
-        "name": "Apple TV",
-        "desc": "Vista da soggiorno della tua vita di lettore."
-      },
-      {
-        "name": "Apple Watch",
-        "desc": "Suggerimenti di lettura al polso, in un colpo d'occhio."
+        "desc": "La tua libreria in una grande finestra da posizionare dove vuoi."
       }
     ]
   },
   "pricing": {
     "kicker": "Prezzi",
-    "title": "Gratis per scansionare. Sblocca di più quando serve.",
-    "subtitle": "Inizia gratis con un'ampia dotazione mensile di crediti. Aggiorna quando vuoi. I crediti sono validati lato server e non scadono in silenzio.",
-    "footnote": "Prezzo finale visibile nell'app. Gli abbonamenti si rinnovano automaticamente salvo disdetta almeno 24 h prima della fine del periodo.",
+    "title": "Inizia gratis. Abbonati quando ti serve di più.",
+    "subtitle": "I nuovi account ricevono 5 crediti gratis. Scansionare una copertina costa mezzo credito e le ricerche con codice a barre sono gratuite.",
+    "footnote": "Pacchetti di crediti da $1.99 per 150 crediti. Prezzi in USD; l'App Store mostra il prezzo locale. Gli abbonamenti si rinnovano automaticamente salvo disdetta almeno 24 ore prima della fine del periodo.",
     "tiers": [
       {
         "name": "Gratis",
-        "tag": "Inizia",
-        "price": "0 €",
-        "period": "per sempre",
+        "tag": "Per iniziare",
+        "price": "$0",
+        "period": "",
         "features": [
-          "Scansioni quotidiane fotocamera + codice",
-          "Ricerca ISBN",
-          "Libreria e cronologia personali",
-          "Sync iCloud"
+          "5 crediti gratis all'inizio",
+          "Ricerche con codice ISBN gratuite",
+          "Libreria personale e cronologia"
         ],
         "cta": "Scarica"
       },
       {
-        "name": "Pacchetti crediti",
-        "tag": "Paghi quel che usi",
-        "price": "da 1,99 €",
-        "period": "una tantum",
+        "name": "Plus",
+        "tag": "Per chi legge",
+        "price": "$7.99",
+        "period": "/mese, oppure $69.99 all'anno",
         "features": [
-          "Ricarica i crediti quando vuoi",
-          "Consigli con IA",
-          "Ricerca vocale",
-          "Accesso al mini-quiz"
+          "300 crediti ogni mese",
+          "Consigli, quiz e classifiche",
+          "Sincronizzazione tra i tuoi dispositivi"
         ],
-        "cta": "Acquista crediti",
+        "cta": "Scegli Plus",
         "highlight": true
       },
       {
         "name": "Pro",
-        "tag": "Tutto incluso",
-        "price": "4,99 €",
-        "period": "/mese",
+        "tag": "Per chi colleziona",
+        "price": "$14.99",
+        "period": "/mese, oppure $129.99 all'anno",
         "features": [
-          "Consigli illimitati",
-          "Limite giornaliero più alto",
-          "Routing IA prioritario",
-          "Tutte le future funzioni Pro"
+          "600 crediti ogni mese",
+          "Tutto quello che offre Plus",
+          "I limiti di utilizzo più alti"
         ],
-        "cta": "Inizia Pro"
+        "cta": "Scegli Pro"
       }
     ]
   },
   "privacy": {
     "kicker": "Privacy di base",
     "title": "La tua vita di lettore resta tua.",
-    "subtitle": "FindBook si poggia sulle primitive privacy di Apple e viene auditato sul Privacy Manifest dell'App Store.",
+    "subtitle": "Ciò che Find Book raccoglie è dichiarato nel manifesto sulla privacy di Apple e nell'etichetta privacy dell'App Store.",
     "points": [
       {
-        "title": "OCR sul dispositivo",
-        "desc": "Il riconoscimento del testo sulle copertine avviene localmente con il framework Vision di Apple. Le tue foto non lasciano mai il telefono."
+        "title": "Riconoscimento del testo sul dispositivo",
+        "desc": "Il testo della copertina viene letto prima sul tuo dispositivo. Per riconoscere il libro si usa poi un servizio di IA, che riceve quel testo e, se serve, la foto."
       },
       {
-        "title": "Privacy Manifest Apple",
-        "desc": "Ogni dominio, ogni tipo di dato, ogni finalità dichiarati in PrivacyInfo.xcprivacy su tutte le piattaforme."
+        "title": "Niente pubblicità",
+        "desc": "Nessun SDK pubblicitario e nessun network nell'app."
       },
       {
         "title": "Esportazione GDPR",
@@ -214,24 +204,33 @@
       }
     ]
   },
-  "testimonials": {
-    "kicker": "Amata da chi legge",
-    "title": "Cosa dicono.",
+  "faq": {
+    "kicker": "FAQ",
+    "title": "Domande sulla scansione dei libri",
     "items": [
       {
-        "quote": "Ho scansionato 200 libri in una domenica. La mia collezione era un mistero prima.",
-        "author": "Léa",
-        "role": "Libraia, Parigi"
+        "q": "Come riconosco un libro dalla copertina?",
+        "a": "Apri Find Book, inquadra copertina, dorso o frontespizio e scatta la foto. L'app legge il testo e l'IA restituisce titolo, autore, editore, anno e ISBN."
       },
       {
-        "quote": "Ricerca vocale alle 2 di notte con un bimbo addormentato in braccio. Magia.",
-        "author": "Daniel",
-        "role": "Genitore di due"
+        "q": "Può scansionare un libro senza codice a barre?",
+        "a": "Sì. Lo scanner di libri con IA serve proprio a questo: vecchi tascabili, sovraccoperte rovinate ed edizioni stampate prima dei codici a barre."
       },
       {
-        "quote": "La vista su Vision Pro è davvero bellissima. Un museo dei miei scaffali.",
-        "author": "Akira",
-        "role": "Designer, Tokyo"
+        "q": "C'è uno scanner di codici ISBN?",
+        "a": "Sì. Scansiona il codice a barre sul retro e il libro viene cercato tramite ISBN. Queste ricerche non consumano crediti."
+      },
+      {
+        "q": "Find Book è gratis?",
+        "a": "Il download è gratuito e i nuovi account ricevono 5 crediti. Scansionare una copertina costa mezzo credito. Gli abbonamenti Plus e Pro aggiungono crediti ogni mese."
+      },
+      {
+        "q": "Su quali dispositivi funziona?",
+        "a": "iPhone, iPad, Mac e Apple Vision Pro. Con un abbonamento la libreria si sincronizza tra tutti."
+      },
+      {
+        "q": "Posso organizzare la mia libreria di casa?",
+        "a": "Sì. Ogni libro riconosciuto si può salvare nella tua libreria con preferiti e cronologia, quindi l'app fa anche da catalogo e diario di lettura."
       }
     ]
   },
@@ -242,7 +241,7 @@
     "secondary": "Vedi le funzioni"
   },
   "footer": {
-    "tagline": "Catalogatore di libri con IA per ogni dispositivo Apple.",
+    "tagline": "Scanner di libri con IA e libreria personale per iPhone, iPad, Mac e Vision Pro.",
     "product": "Prodotto",
     "company": "Azienda",
     "legal": "Legale",
@@ -255,13 +254,19 @@
       "privacy": "Informativa privacy",
       "terms": "Termini di servizio",
       "support": "Assistenza",
-      "press": "Press kit"
+      "faq": "FAQ"
     },
-    "copyright": "© {year} FindBook. Pensato per chi legge, ovunque."
+    "copyright": "© {year} Find Book. Pensato per chi legge, ovunque."
   },
   "common": {
-    "appName": "FindBook",
+    "appName": "Find Book",
     "downloadOnAppStore": "Scarica su App Store",
     "appStoreSubtitle": "Disponibile su App Store"
+  },
+  "support": {
+    "title": "Assistenza",
+    "intro": "Una domanda, un problema con una scansione o con un abbonamento? Scrivici e ti risponderemo via email.",
+    "email": "Scrivi all'assistenza",
+    "faq": "Leggi le FAQ"
   }
 }
